@@ -70,7 +70,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
   <a class="marca" href="#inicio">Mateo Jaramillo<span>MJ</span></a>
   <nav class="nav" aria-label="Secciones">
     <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a>
-      <a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="#contacto">Recibila en WhatsApp</a>
+      <a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Recibila en WhatsApp</a>
   </nav>
 </div></header>
 
@@ -390,16 +390,12 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
 <section class="band" id="contacto"><div class="in">
   <div class="sec-t"><span class="fr sm">Hablemos</span><p class="lead">Recibí la píldora en tu WhatsApp y contanos qué está pasando en tu barrio o en tu municipio: muchos de los temas salen de ahí.</p></div>
   <div class="ct">
-    <form class="form" id="fWa" novalidate>
+    <div class="form" id="fWa">
       <h3>La píldora en tu WhatsApp</h3>
-      <p>Tres mensajes por semana, sin cadenas ni spam. Te salís cuando querás.</p>
-      <label>Nombre<input id="waNom" autocomplete="given-name" required></label>
-      <label>Celular<input id="waCel" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required></label>
-      <label>¿Dónde vivís?<select id="waZona"></select></label>
-      <label class="chk"><input type="checkbox" id="waOk" required><span>Autorizo el tratamiento de mis datos para recibir información, según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button> (Ley 1581 de 2012).</span></label>
-      <button class="btn neg" type="submit">Quiero recibirla</button>
-      <div class="msg" id="waMsg" aria-live="polite"></div>
-    </form>
+      <p>Un dato al día sobre Medellín y Antioquia, con su fuente, en el canal de WhatsApp. Lo seguís con un toque y te salís cuando querás.</p>
+      <p>Nadie ve tu número: ni yo ni los demás seguidores del canal.</p>
+      <a class="btn neg" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Seguir el canal en WhatsApp</a>
+    </div>
     <form class="form" id="fBa" novalidate>
       <h3>Contanos qué pasa en tu barrio</h3>
       <p>Una obra quieta, un bus que no pasa, un problema que nadie mira. Si se puede medir, lo investigamos.</p>
@@ -411,7 +407,7 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
       <div class="msg" id="baMsg" aria-live="polite"></div>
     </form>
   </div>
-  <p style="margin-top:16px;font-size:13px;color:var(--ink2)">Página de prueba: los formularios todavía no envían datos a ninguna parte y los videos abren en Instagram.</p>
+  <p style="margin-top:16px;font-size:13px;color:var(--ink2)">El formulario del barrio todavía no envía los mensajes; muy pronto quedará activo.</p>
 </div></section>
 </main>
 
@@ -629,7 +625,6 @@ pintaGal();
 
 /* Formularios */
 const zonas=['Comuna 1 Popular','Comuna 2 Santa Cruz','Comuna 3 Manrique','Comuna 4 Aranjuez','Comuna 5 Castilla','Comuna 6 Doce de Octubre','Comuna 7 Robledo','Comuna 8 Villa Hermosa','Comuna 9 Buenos Aires','Comuna 10 La Candelaria','Comuna 11 Laureles-Estadio','Comuna 12 La América','Comuna 13 San Javier','Comuna 14 El Poblado','Comuna 15 Guayabal','Comuna 16 Belén','San Sebastián de Palmitas','San Cristóbal','Altavista','San Antonio de Prado','Santa Elena','Otro municipio del Valle de Aburrá','Otro municipio de Antioquia'];
-document.getElementById('waZona').innerHTML='<option value="">Escogé tu comuna o municipio</option>'+zonas.map(z=>`<option>${esc(z)}</option>`).join('');
 const envia=(fid,mid,campos,ok)=>document.getElementById(fid).addEventListener('submit',e=>{
  e.preventDefault();const m=document.getElementById(mid);
  const falta=campos.some(c=>!document.getElementById(c).value.trim());
@@ -637,7 +632,6 @@ const envia=(fid,mid,campos,ok)=>document.getElementById(fid).addEventListener('
  if(!document.getElementById(ok).checked){m.textContent='Para seguir necesitamos tu autorización de datos.';m.style.color='var(--rojo)';return}
  m.style.color='';m.textContent='Esta es la página de prueba: todavía no se envía nada. En el sitio real, acá te llega la confirmación.';
 });
-envia('fWa','waMsg',['waNom','waCel'],'waOk');
 envia('fBa','baMsg',['baLug','baTxt'],'baOk');
 const dlg=document.getElementById('dlg');
 document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}});
