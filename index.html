@@ -174,11 +174,14 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 .hoy-n{font-size:13px;color:var(--ink2);margin-top:14px}
 </style>
 <section class="band" id="hoy"><div class="in">
+  <div class="hoy-mast">
+    <h2>Hoy en Medellín y Antioquia</h2>
+    <div class="hoy-f" id="hoyF">Miércoles 9 de diciembre de 2026</div>
+  </div>
   <div class="hoy-h">
-    <div class="sec-t" style="margin:0"><span class="fr am sm">Hoy en Medellín y Antioquia</span><p class="lead">Lo que está pasando, en una línea, con el enlace al medio que lo publicó.</p></div>
+    <p class="lead" style="margin:0">Lo que está pasando, en una línea, con el enlace al medio que lo publicó.</p>
     <div class="pil-bar" id="hoyBar" role="group" aria-label="Filtrar noticias" style="margin:0"></div>
   </div>
-  <div class="hoy-f" id="hoyF">Miércoles 9 de diciembre de 2026</div>
   <div class="nots" id="nots" style="margin-top:12px"></div>
   <p class="hoy-n">Esta sección se actualiza cada mañana. Los titulares son resúmenes propios; la noticia completa está en cada medio.</p>
 </div></section>
@@ -579,20 +582,20 @@ const VIDS=[
 const IMG={polvora:"img/polvora.jpg",propietarios:"img/propietarios.jpg",costoso:"img/costoso.jpg",drogas:"img/drogas.jpg",celulares:"img/celulares.jpg",top10:"img/top10.jpg",colegio:"img/colegio.jpg",ciudadvieja:"img/ciudadvieja.jpg",cirugia:"img/cirugia.jpg",vias:"img/vias.jpg",natalidad:"img/natalidad.jpg",presupuesto:"img/presupuesto.jpg",lleras:"img/lleras.jpg",pot:"img/pot.jpg",alcaldes:"img/alcaldes.jpg"};
 
 const NOT=[
- {z:"Medellín",t:"Van 8 personas lesionadas por pólvora en la ciudad, 25 menos que a esta misma fecha del año pasado",m:"Minuto30",u:"https://www.minuto30.com/polvora-en-medellin-8-lesionados-al-9-de-diciembre-25-menos-que-hace-un-ano/1739060/"},
- {z:"Medellín",t:"El Concejo avanza en el proyecto que pasaría $450.000 millones de EPM al Distrito para educación",m:"Minuto30",u:"https://www.minuto30.com/concejo-de-medellin-avanza-en-el-proyecto-para-trasladar-450-000-millones-de-epm-al-distrito-para-educacion/1739085/"},
- {z:"Medellín",t:"El jueves en la noche se va el agua en sectores de Robledo y San Cristóbal por lavado de un tanque de EPM",m:"Minuto30",u:"https://www.minuto30.com/epm-interrumpira-el-acueducto-en-sectores-de-robledo-y-san-cristobal-la-noche-del-10-de-diciembre/1739093/"},
- {z:"Medellín",t:"Volvió el pico y placa después del festivo: hoy no circulan las placas terminadas en 0 y 2",m:"Minuto30",u:"https://www.minuto30.com/pico-y-placa-en-medellin-para-el-miercoles-9-de-diciembre-estas-son-las-placas-restringidas/1738989/"},
- {z:"Medellín",t:"Se espera un aguacero fuerte hacia la 1:00 p. m. y sigue la alerta por crecientes de quebradas",m:"Minuto30",u:"https://www.minuto30.com/clima-en-medellin-para-el-miercoles-9-de-diciembre-neblina-al-amanecer-y-aguacero-hacia-la-100-p-m/1738990/"},
- {z:"Medellín",t:"La Fundación Rockefeller firmó con Eafit para acompañar el proyecto Energy Valley",m:"Minuto30",u:"https://www.minuto30.com/fundacion-rockefeller-medellin-energia/1739054/"},
- {z:"Medellín",t:"Parchemos cierra el año con 150 muestras de los niños y jóvenes en todas las comunas y corregimientos",m:"Minuto30",u:"https://www.minuto30.com/parchemos-en-medellin-cierra-el-ano-con-150-muestras-5-200-ninos-y-jovenes-mostraran-su-talento/1739047/"},
- {z:"Antioquia",t:"La Fuerza Aérea bombardeó en zona rural de Valdivia; el balance de muertos todavía es preliminar",m:"El Colombiano",u:"https://elcolombiano.com/colombia/abelardo-de-la-espriella-anuncia-bombardeo-en-antioquia-MG44608455"},
- {z:"Antioquia",t:"La Gobernación ofrece hasta $500 millones por información sobre el hombre más buscado del departamento",m:"Infobae",u:"https://www.infobae.com/colombia/2026/12/09/quien-es-alias-matias-o-pantera-el-hombre-mas-buscado-en-antioquia-la-gobernacion-ofrece-hasta-500-millones-por-informacion-para-su-captura/"}
+ {z:"Medellín",t:"Van 8 personas lesionadas por pólvora en la ciudad, 25 menos que a esta misma fecha del año pasado",m:"Minuto30",u:"https://www.minuto30.com/polvora-en-medellin-8-lesionados-al-9-de-diciembre-25-menos-que-hace-un-ano/1739060/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/6-polvora-portada-bengalas.jpg"},
+ {z:"Medellín",t:"El Concejo avanza en el proyecto que pasaría $450.000 millones de EPM al Distrito para educación",m:"Minuto30",u:"https://www.minuto30.com/concejo-de-medellin-avanza-en-el-proyecto-para-trasladar-450-000-millones-de-epm-al-distrito-para-educacion/1739085/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/concejo-perdomo-epm-fondo.webp"},
+ {z:"Medellín",t:"El jueves en la noche se va el agua en sectores de Robledo y San Cristóbal por lavado de un tanque de EPM",m:"Minuto30",u:"https://www.minuto30.com/epm-interrumpira-el-acueducto-en-sectores-de-robledo-y-san-cristobal-la-noche-del-10-de-diciembre/1739093/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/epm-grifo-acueducto-robledo.webp"},
+ {z:"Medellín",t:"Volvió el pico y placa después del festivo: hoy no circulan las placas terminadas en 0 y 2",m:"Minuto30",u:"https://www.minuto30.com/pico-y-placa-en-medellin-para-el-miercoles-9-de-diciembre-estas-son-las-placas-restringidas/1738989/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/pyp-med-0912-v.webp"},
+ {z:"Medellín",t:"Se espera un aguacero fuerte hacia la 1:00 p. m. y sigue la alerta por crecientes de quebradas",m:"Minuto30",u:"https://www.minuto30.com/clima-en-medellin-para-el-miercoles-9-de-diciembre-neblina-al-amanecer-y-aguacero-hacia-la-100-p-m/1738990/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/clima-med-0912-v.webp"},
+ {z:"Medellín",t:"La Fundación Rockefeller firmó con Eafit para acompañar el proyecto Energy Valley",m:"Minuto30",u:"https://www.minuto30.com/fundacion-rockefeller-medellin-energia/1739054/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/7-rock-grupal2.jpg"},
+ {z:"Medellín",t:"Parchemos cierra el año con 150 muestras de los niños y jóvenes en todas las comunas y corregimientos",m:"Minuto30",u:"https://www.minuto30.com/parchemos-en-medellin-cierra-el-ano-con-150-muestras-5-200-ninos-y-jovenes-mostraran-su-talento/1739047/",i:"https://staticprd.minuto30.com/wp-content/uploads/2026/12/7-parchemos-grupo.jpg"},
+ {z:"Antioquia",t:"La Fuerza Aérea bombardeó en zona rural de Valdivia; el balance de muertos todavía es preliminar",m:"El Colombiano",u:"https://elcolombiano.com/colombia/abelardo-de-la-espriella-anuncia-bombardeo-en-antioquia-MG44608455",i:"https://estaticos.elcolombiano.com/binrepository/1281x854/0c21/1280d720/none/11101/RDAP/abelardo-de-la-espriella-anuncia-bom_52333196_20261209061315.jpg"},
+ {z:"Antioquia",t:"La Gobernación ofrece hasta $500 millones por información sobre el hombre más buscado del departamento",m:"Infobae",u:"https://www.infobae.com/colombia/2026/12/09/quien-es-alias-matias-o-pantera-el-hombre-mas-buscado-en-antioquia-la-gobernacion-ofrece-hasta-500-millones-por-informacion-para-su-captura/",i:"https://www.infobae.com/resizer/v2/2IRIRVNPXZCL3H7LTR6URJOL2Q.jpg?auth=0d35130db0165238cd5fd33620166e1fc93b95416df7b396da764583d3f54db7&smart=true&width=1200&height=630&quality=85"}
 ];
 let zSel='Todas';
 const hoyBar=document.getElementById('hoyBar');
 hoyBar.innerHTML=['Todas','Medellín','Antioquia'].map(z=>`<button class="chip" data-z="${z}" aria-pressed="${z==='Todas'}">${z}</button>`).join('');
-const pintaHoy=()=>{document.getElementById('nots').innerHTML=NOT.filter(n=>zSel==='Todas'||n.z===zSel).map(n=>`<a class="no" data-z="${esc(n.z)}" href="${esc(n.u)}"><small>${esc(n.z)}</small><b>${esc(n.t)}</b><span>Leer en ${esc(n.m)}</span></a>`).join('');hoyBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===zSel))};
+const pintaHoy=()=>{document.getElementById('nots').innerHTML=NOT.filter(n=>zSel==='Todas'||n.z===zSel).map(n=>`<a class="no" data-z="${esc(n.z)}" href="${esc(n.u)}" target="_blank" rel="noopener"><span class="no-i"><em>${esc(n.m)}</em>${n.i?`<img src="${esc(n.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span><span class="no-t"><small>${esc(n.z)} | ${esc(n.m)}</small><b>${esc(n.t)}</b><span>Leer la noticia</span></span></a>`).join('');hoyBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===zSel))};
 hoyBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){zSel=b.dataset.z;pintaHoy()}});
 pintaHoy();
 
@@ -719,6 +722,37 @@ const una=c=>{const r='carruseles/'+c.id+'/';const L=[];for(let i=1;i<=c.n;i++){
 const pinta=()=>{w.innerHTML=(todos?CARR:CARR.slice(0,1)).map(una).join('');const mw=document.getElementById('crMasW');mw.hidden=todos||CARR.length<2;document.getElementById('crN').textContent=CARR.length-1};
 mas.onclick=()=>{todos=true;pinta()};pinta();})();
 </script>
+<style>
+/* Secciones delimitadas */
+.band:not(.hero){border-top:6px solid var(--negro)}
+#carta{border-top:0}
+#hoy{background:#FFFFFF;padding-bottom:clamp(40px,6vw,72px)}
+#pildora{background:#FFF3C4}
+#temas{background:#E8F3EC;border-block:0;border-top:6px solid var(--verde)}
+#videos{background:var(--negro);color:#F1EEE6;border-top-color:var(--amarillo)}
+#videos .lead{color:#C9CDD2}#videos .vid{color:#F1EEE6}#videos .mini{background:transparent;color:#F1EEE6;border-color:#F1EEE6}
+#carruseles{background:var(--card)}
+#recorrido{background:var(--bg)}
+#contacto{background:#FFF3C4}
+/* Noticias como periódico */
+.hoy-mast{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--negro);color:#fff;padding:14px 20px;border-bottom:4px solid var(--amarillo)}
+.hoy-mast h2{font:400 clamp(26px,4vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
+.hoy-mast .hoy-f{color:var(--amarillo);font:700 15px Montserrat,sans-serif}
+#hoy .hoy-h{margin:16px 0 6px;padding-bottom:14px;border-bottom:1px solid var(--negro)}
+#hoy .nots{gap:0 28px;margin-top:0!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
+#hoy .no{color:var(--ink);flex-direction:row;gap:14px;align-items:flex-start;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;min-height:0}
+#hoy .no:hover b{color:var(--verde2)}
+.no-i{position:relative;flex:0 0 104px;height:104px;border-radius:4px;overflow:hidden;background:var(--negro);display:flex;align-items:center;justify-content:center}
+.no-i em{font:800 12px/1.2 Montserrat,sans-serif;font-style:normal;color:var(--amarillo);text-align:center;padding:6px}
+.no-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#hoy .no-t,#hoy .no-i{margin-top:0;color:var(--ink);font-size:inherit;font-weight:inherit}
+.no-t{display:flex;flex-direction:column;gap:6px;min-height:104px}
+#hoy .no-t small{font-size:12px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.04em}
+#hoy .no-t b{font:600 16.5px/1.33 "Source Serif 4",Georgia,serif}
+#hoy .no-t>span{margin-top:auto;font-size:13px;font-weight:700;color:var(--verde2)}
+@media (max-width:480px){.no-i{flex-basis:84px;height:84px}.no-t{min-height:84px}}
+
+</style>
 <script data-goatcounter="https://mateojaramillo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
