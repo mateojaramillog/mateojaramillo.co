@@ -179,7 +179,6 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
     <div class="hoy-f" id="hoyF">Miércoles 9 de diciembre de 2026</div>
   </div>
   <div class="hoy-h">
-    <p class="lead" style="margin:0">Lo que está pasando, en una línea, con el enlace al medio que lo publicó.</p>
     <div class="pil-bar" id="hoyBar" role="group" aria-label="Filtrar noticias" style="margin:0"></div>
   </div>
   <div class="nots" id="nots" style="margin-top:12px"></div>
@@ -218,7 +217,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 <section class="band" id="pildora"><div class="in">
   <div class="sec-t">
     <span class="fr ve sm">Píldora diaria</span>
-    <p class="lead">Un dato de Medellín o de Antioquia cada mañana, explicado en palabras sencillas y con el enlace a la fuente. Abajo están las anteriores.</p>
+    <p class="lead">Un dato de Medellín o de Antioquia cada mañana, explicado en palabras sencillas. Abajo están las anteriores.</p>
   </div>
   <div class="pil-bar" id="pilBar" role="group" aria-label="Escoger edición"></div>
   <div class="pil-head">
@@ -317,7 +316,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 <section class="band" id="carruseles"><div class="in">
   <div class="sec-t">
     <span class="fr am sm">Carruseles</span>
-    <p class="lead">Cada video tiene su carrusel con más cifras del tema. Miralo acá, descargalo y compartilo: todas las láminas llevan su fuente.</p>
+    <p class="lead">Cada video tiene su carrusel con más cifras del tema. Miralo acá, descargalo y compartilo.</p>
   </div>
   <div id="crs"></div>
   <div class="cr-mas-w" id="crMasW" hidden><p>Hay <span id="crN"></span> carruseles más de videos anteriores</p><button class="btn neg cr-mas" id="crMas">Ver los carruseles anteriores</button></div>
@@ -346,7 +345,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
   <div>
     <div class="sec-t"><span class="fr ve sm">Quién soy</span></div>
     <p class="quote">«Lo público solo funciona cuando alguien construye la confianza entre las instituciones y las personas. A eso le he dedicado mi vida.»</p>
-    <p class="lead">Nací en Medellín, tengo 37 años y soy papá de dos niñas, Emi y Gabi. Toda mi vida profesional ha sido servicio público, y casi siempre en la calle, con la gente: escuchando, buscando soluciones, fracasando a veces y celebrando triunfos que duraban poco. Lo que queda de todo eso son las enseñanzas, y esta página es mi manera de compartirlas.</p>
+    <p class="lead">Nací en Medellín, tengo 38 años y soy papá de dos niñas, Emi y Gabi. Toda mi vida profesional ha sido servicio público, y casi siempre en la calle, con la gente: escuchando, buscando soluciones, fracasando a veces y celebrando triunfos que duraban poco. Lo que queda de todo eso son las enseñanzas, y esta página es mi manera de compartirlas.</p>
     <p class="lead">Soy politólogo y especialista en derechos humanos y derecho internacional humanitario de la Universidad de Antioquia, tengo un MBA y estudio una maestría en Paz y Gestión de Crisis. Pero lo que más me ha formado ha sido el territorio.</p>
     <div class="redes">
       <a href="https://www.instagram.com/jaramillomateo_/">Instagram <em>@jaramillomateo_</em></a>
@@ -606,7 +605,7 @@ pilBar.innerHTML=PIL.map((p,i)=>`<button class="chip" data-i="${i}" aria-pressed
 const cardTxt=(p,c)=>[c.k, c.num?c.num+' '+c.bajo:'', c.filas?c.filas.map(f=>f[0]+': '+String(f[1]).replace('.',',')).join(' / '):'', c.cita||'', c.txt, 'Fuente: '+c.f.map(x=>x.t).join('; '), 'mateojaramillo.co'].filter(Boolean).join('\n\n');
 const vis=c=>{
  if(c.tipo==='num')return `<div class="tj-num">${esc(c.num)}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
- if(c.tipo==='cita')return `<div class="cita">«${esc(c.cita)}»</div><div class="mano">Mateo</div>`;
+ if(c.tipo==='cita')return `<div class="cita">«${esc(c.cita)}»</div><div class="mano">Mateo Jaramillo</div>`;
  const mx=Math.max(...c.filas.map(f=>f[1]));
  return `<div class="cmp">${c.filas.map(f=>`<div class="cmp-r"><span>${esc(f[0])}</span><b>${esc(String(f[1]).replace('.',','))}</b><div class="cmp-b"><i style="width:${(f[1]/mx*100).toFixed(1)}%"></i></div></div>`).join('')}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
 };
@@ -667,9 +666,7 @@ const FOTOS=[
  ["concejo","Los municipios","En el recinto de un concejo municipal de Antioquia.","Girardota, Antioquia"],
  ["circasia","Los municipios","Taller de cartografía social en Circasia, Quindío.","Circasia, Quindío"],
  ["entrevista","Contarlo","Respondiendo preguntas en la calle.","Calarcá, Quindío"],
- ["tv","Contarlo","En el set de «Más allá de la noticia».","Medellín"],
- ["raices1","Mis raíces","De niño, disfrazados de arrieros con los amigos.","La Mota, comuna 16, Medellín"],
- ["raices2","Mis raíces","De niño, en la Feria de las Flores.","La Mota, comuna 16, Medellín"]
+ ["tv","Contarlo","En el set de «Más allá de la noticia».","Medellín"]
 ];
 let gSel='Todas',gList=[],gI=0;
 const galBar=document.getElementById('galBar'),gal=document.getElementById('gal'),lb=document.getElementById('lb');
