@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mateo Jaramillo · sitio de prueba</title>
+<meta name="claude:search" content="Maqueta navegable de un sitio web personal de un politólogo de Medellín. Abre con una carta de invitación, y tiene noticias del día de Medellín y Antioquia, galería de fotos, píldora diaria con datos y fuentes, fichas de temas de ciudad en cuatro escalas, videos, biografía y formularios de suscripción. Estilo de papel con franjas de color verde, amarillo y negro, como un afiche o un recorte de periódico.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Montserrat:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+/* VOICE  occasion: sitio personal de alguien dedicado a lo público, cercano y serio a la vez
+   IDEA   el feed de sus redes hecho página: papel arrugado, franjas de color apiladas, polaroid con cinta, notas a mano
+   PICTURE su foto en polaroid sobre el papel verde, con el titular en franjas negras y amarillas
+   COLOUR papel hueso, verde Antioquia dominante, amarillo de apoyo, rojo solo como acento, tinta casi negra
+   TYPE   Anton para las franjas, Montserrat (equivalente libre de Gotham) para todo lo demás, Caveat para lo escrito a mano, Source Serif para leer
+   LAYOUT barra de navegación; portada a todo lo ancho; píldora; temas; videos en carrusel; quién soy; contacto; pie */
+:root{color-scheme:light dark;--bg:light-dark(#F3EFE6,#141619);--card:light-dark(#FFFDF8,#1D2024);--ink:light-dark(#16181C,#F1EEE6);--ink2:light-dark(#4A4F57,#B4BAC2);--line:light-dark(#DCD5C4,#30353C);--verde:#01954A;--verde2:light-dark(#017A3D,#3CC782);--amarillo:#FFC702;--rojo:#E03034;--negro:#16181C}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .35 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+main,header,footer{position:relative;z-index:1}
+h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--verde2)}
+.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+.fr{display:inline-block;font:400 clamp(30px,5.4vw,58px)/1.02 Anton,Impact,sans-serif;text-transform:uppercase;padding:.06em .22em .02em;background:var(--negro);color:#fff;transform:rotate(-1.2deg);box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.fr.am{background:var(--amarillo);color:var(--negro);transform:rotate(.8deg)}
+.fr.ve{background:var(--verde);color:#fff;transform:rotate(-.4deg)}
+.fr.bl{background:#fff;color:var(--negro);transform:rotate(.6deg)}
+.fr.sm{font-size:clamp(24px,3.6vw,38px)}
+.mano{font:600 clamp(22px,2.6vw,28px)/1.1 Caveat,cursive}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font:700 15px Montserrat,sans-serif;text-decoration:none;border:2px solid var(--negro);cursor:pointer}
+.btn.neg{background:var(--negro);color:#fff}.btn.am{background:var(--amarillo);color:var(--negro)}.btn.cl{background:transparent;color:var(--ink);border-color:currentColor}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
+.sec-t{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:22px}
+.lead{font-size:17px;color:var(--ink2);max-width:62ch;margin-top:10px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top .in{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);max-width:none}
+.marca{font:400 22px/1 Anton,sans-serif;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
+.marca span{background:var(--amarillo);color:var(--negro);padding:0 6px;margin-left:4px}
+.nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
+.nav::-webkit-scrollbar{display:none}
+.nav a{flex:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
+.nav a:hover{background:var(--card)}
+.nav a.wa{background:var(--verde);color:#fff}
+@media(max-width:700px){.top .in{flex-wrap:wrap;gap:4px}.nav{margin-left:0;width:100%}}
+</style>
+<header class="top"><div class="in">
+  <a class="marca" href="#inicio">Mateo Jaramillo<span>MJ</span></a>
+  <nav class="nav" aria-label="Secciones">
+    <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="#contacto">Recibila en WhatsApp</a>
+  </nav>
+</div></header>
+
+<main>
+<style>
+.hero{background:var(--verde);color:#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;background:radial-gradient(120% 80% at 80% 10%,rgba(255,255,255,.18),transparent 60%),radial-gradient(90% 70% at 10% 100%,rgba(0,0,0,.22),transparent 60%)}
+.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
+.h-tit{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
+.h-tit .fr{font-size:clamp(36px,6.4vw,76px)}
+.h-txt{font-size:18px;max-width:46ch;margin-top:22px;color:#F2FBF5}
+.h-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
+.h-btn .cl{color:#fff;border-color:#fff}
+.pol{position:relative;justify-self:center;width:min(100%,380px);background:#fff;padding:14px 14px 58px;transform:rotate(2.4deg);box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
+.pol img{display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:50% 30%}
+.pol .cinta{position:absolute;top:-14px;left:50%;width:120px;height:32px;margin-left:-60px;background:rgba(255,199,2,.82);transform:rotate(-4deg)}
+.pol .mano{position:absolute;left:18px;right:18px;bottom:12px;color:var(--negro);text-align:center}
+.nota{position:absolute;right:-10px;bottom:70px;background:var(--amarillo);color:var(--negro);padding:10px 14px;transform:rotate(-5deg);box-shadow:0 8px 18px -10px rgba(0,0,0,.5);max-width:180px}
+.nota b{display:block;font:400 30px/1 Anton,sans-serif}
+.nota small{display:block;font-size:12px;line-height:1.3;font-weight:600}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.pol{width:min(86%,340px);margin-top:10px}.nota{right:-4px}}
+</style>
+<section class="band hero" id="inicio"><div class="in">
+  <div>
+    <div class="h-tit">
+      <span class="fr bl">Construyamos</span>
+      <span class="fr">la Medellín</span>
+      <span class="fr am">del presente</span>
+    </div>
+    <p class="h-txt">Soy Mateo Jaramillo, politólogo, papá de Emi y Gabi. Acá les cuento con datos lo que pasa en la ciudad y en el departamento, y cada cifra lleva su fuente para que la revisés vos mismo.</p>
+    <div class="h-btn">
+      <a class="btn am" href="#carta">Leer mi carta</a>
+      <a class="btn cl" href="#pildora">La píldora de hoy</a>
+    </div>
+  </div>
+  <figure class="pol" style="margin:0">
+    <span class="cinta"></span>
+    <img src="img/hero.jpg" alt="Mateo Jaramillo con Medellín de fondo">
+    <span class="mano">con datos, con fuentes y sin rodeos</span>
+    <div class="nota"><b>2.528.343</b><small>habitantes: el año más poblado de Medellín fue 2025 (DANE)</small></div>
+  </figure>
+</div></section>
+
+<style>
+#carta{background:var(--bg)}
+.carta{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);padding:clamp(22px,5vw,56px);box-shadow:0 18px 40px -26px rgba(0,0,0,.45);position:relative;transform:rotate(-.3deg)}
+.carta::before{content:"";position:absolute;top:-14px;left:40px;width:110px;height:30px;background:rgba(255,199,2,.8);transform:rotate(-3deg)}
+.carta h2{font:400 clamp(28px,4vw,40px)/1.05 Anton,sans-serif;text-transform:uppercase;margin-bottom:18px}
+.carta p,.carta li{font:400 17.5px/1.7 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.carta p+p{margin-top:14px}
+.carta ol{margin:14px 0 14px;padding-left:24px;display:grid;gap:8px}
+.carta li::marker{font-weight:700;color:var(--verde2)}
+.firma{margin-top:26px}
+.firma .mano{font-size:34px;color:var(--verde2)}
+.firma b{display:block;font:700 15px Montserrat,sans-serif}
+.lema{display:inline-block;margin-top:22px;background:var(--verde);color:#fff;font:400 22px/1.1 Anton,sans-serif;text-transform:uppercase;padding:8px 14px;transform:rotate(-1deg)}
+.nota-f{font-size:13px;color:var(--ink2);margin-top:18px;border-top:1px dashed var(--line);padding-top:10px}
+.carta-acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
+</style>
+<section class="band" id="carta"><div class="in">
+  <article class="carta">
+    <h2>Una invitación</h2>
+    <p>Les escribo como lo que soy: un medellinense de 37 años, papá de dos niñas, que ha pasado casi toda su vida profesional en la calle, escuchando a la gente de los barrios, buscando soluciones que a veces funcionaron y a veces no, y aprendiendo, sobre todo, que a esta ciudad le sobran diagnósticos y le falta un acuerdo.</p>
+    <p>Cada tanto alguien en Medellín propone un acuerdo sobre lo fundamental; la frase es vieja y prestada, y casi siempre termina igual, pues se queda en un salón con las mismas personas de siempre y al día siguiente seguimos igual de divididos. Yo quiero proponer otro, uno que baje de la sala de juntas a la cocina, ya que en nuestras casas, cuando nos sentamos a repartir la vida, nadie pregunta por quién votó el otro, qué religión tiene ni a quién quiere; lo que se acuerda es quién lava los platos, quién saca la basura, quién cocina y a qué hora se apaga la música.</p>
+    <p>Medellín es nuestra otra casa, con una diferencia que lo cambia todo: esta casa no la escogimos, y a la gente con la que la compartimos tampoco. Ahora bien, si el acuerdo es tan sencillo, ¿por qué nos cuesta tanto? Mi respuesta es que hace décadas los gobiernos no se ocupan de lavar los platos; se ocupan de dejar un legado, una obra grande y costosa con una placa que lleve su nombre, mientras lo de todos los días sigue esperando.</p>
+    <p>A mi generación no le tocó la Tacita de Plata, ni la bonanza textil, ni el letrero de Coltejer prendido; tampoco le tocó la ciudad de las bombas ni el miedo de no poder salir a la esquina. De esas dos historias vivimos, una para enorgullecernos y otra para asustarnos, y ninguna de las dos es la nuestra. Lo que sí nos tocó es una ciudad al límite: al límite las vías, el relleno sanitario y la vivienda (hoy 45 de cada 100 familias de Medellín pagan arriendo), y al límite las laderas que, en cada temporada de lluvias, nos vuelven a poner a contar damnificados.</p>
+    <p>Por eso digo que Medellín no necesita gobernantes que vivan del pasado ni que prometan una ciudad del futuro que nunca llega; necesita gente que viva la Medellín del presente, que camine la ciudad y sepa lo que le duele a quien la habita. Así pues, les propongo cinco cosas tan básicas que nadie, de ningún partido, pueda decir que está en contra:</p>
+    <ol>
+      <li>Que nadie en Medellín se acueste sin haber comido tres veces.</li>
+      <li>Que nadie se acueste sin un techo.</li>
+      <li>Que se pueda caminar la ciudad sin miedo, a cualquier hora y en cualquier comuna.</li>
+      <li>Que la ciudad esté limpia y sin huecos, con parques de los que podamos presumir.</li>
+      <li>Que el agua, la basura y el aire nunca se nos revienten.</li>
+    </ol>
+    <p>Para estar de acuerdo con esto no hay que ser de izquierda ni de derecha; basta con vivir aquí. Se dice fácil, y por eso mismo llevamos tanto tiempo sin hacerlo.</p>
+    <p>Si compartís este acuerdo, te invito a quedarte: leé la píldora de cada día, revisá las cifras con sus fuentes y contame qué pasa en tu barrio, pues de ahí salen los temas que trabajamos. Hemos atravesado momentos mucho más difíciles y siempre hemos sabido reponernos; esta vez tampoco vamos a ser inferiores al momento, con una sola premisa: no nos toca sobrevivir al cambio, nos toca liderarlo.</p>
+    <span class="lema">Construyamos la Medellín del presente</span>
+    <div class="firma"><span class="mano">Mateo</span><b>Mateo Jaramillo Gallego</b></div>
+    <div class="carta-acc"><a class="btn neg" href="#contacto">Contame qué pasa en tu barrio</a><a class="btn cl" href="#pildora">Leer la píldora de hoy</a></div>
+    <p class="nota-f">Cifra de arriendo: Alcaldía de Medellín, Encuesta de Calidad de Vida 2025.</p>
+  </article>
+</div></section>
+
+<style>
+#hoy{padding-bottom:0}
+.hoy-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
+.hoy-f{font-weight:700;color:var(--verde2)}
+.nots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
+.no{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--verde);padding:16px 16px 14px;text-decoration:none;color:var(--ink);min-height:150px}
+.no[data-z=Antioquia]{border-top-color:var(--amarillo)}
+.no:hover{border-color:var(--ink)}
+.no small{font-size:12.5px;font-weight:700;color:var(--ink2)}
+.no b{font:600 17px/1.35 "Source Serif 4",Georgia,serif}
+.no span{margin-top:auto;font-size:13px;font-weight:700;color:var(--verde2)}
+.hoy-n{font-size:13px;color:var(--ink2);margin-top:14px}
+</style>
+<section class="band" id="hoy"><div class="in">
+  <div class="hoy-h">
+    <div class="sec-t" style="margin:0"><span class="fr am sm">Hoy en Medellín y Antioquia</span><p class="lead">Lo que está pasando, en una línea, con el enlace al medio que lo publicó.</p></div>
+    <div class="pil-bar" id="hoyBar" role="group" aria-label="Filtrar noticias" style="margin:0"></div>
+  </div>
+  <div class="hoy-f" id="hoyF">Martes 8 de diciembre de 2026 · festivo</div>
+  <div class="nots" id="nots" style="margin-top:12px"></div>
+  <p class="hoy-n">Esta sección se actualiza cada mañana. Los titulares son resúmenes propios; la noticia completa está en cada medio.</p>
+</div></section>
+
+<style>
+.pil-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--negro);border-color:var(--negro);color:#fff}
+.pil-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:18px}
+.pil-fecha{font-weight:700;color:var(--verde2)}
+.pil-tit{font:600 clamp(22px,2.6vw,30px)/1.25 "Source Serif 4",Georgia,serif;margin-top:6px;max-width:40ch}
+.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.tj{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;box-shadow:0 10px 26px -20px rgba(0,0,0,.5)}
+.tj-vis{padding:22px 20px 20px;color:#fff;position:relative;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
+.tj-vis.v{background:var(--verde)}.tj-vis.a{background:var(--amarillo);color:var(--negro)}.tj-vis.n{background:var(--negro)}.tj-vis.r{background:var(--rojo)}
+.tj-k{font-size:12.5px;font-weight:700;line-height:1.35;opacity:.92}
+.tj-num{font:400 clamp(48px,7vw,72px)/.95 Anton,sans-serif}
+.tj-bajo{font-weight:600;font-size:15px;line-height:1.35}
+.cmp{display:grid;gap:10px}
+.cmp-r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;font-weight:600;font-size:14px}
+.cmp-b{height:14px;background:rgba(255,255,255,.35);grid-column:1/-1}
+.cmp-b i{display:block;height:100%;background:#fff}
+.tj-vis.a .cmp-b{background:rgba(0,0,0,.15)}.tj-vis.a .cmp-b i{background:var(--negro)}
+.cmp-r b{font:400 26px/1 Anton,sans-serif;white-space:nowrap}
+.cita{font:600 clamp(19px,2.2vw,22px)/1.35 "Source Serif 4",Georgia,serif}
+.tj-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
+.tj-body p{color:var(--ink2);font-size:15px}
+.tj-f{font-size:13px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
+.tj-f b{color:var(--ink)}
+.tj-acc{display:flex;gap:8px;flex-wrap:wrap}
+.mini{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 13px Montserrat,sans-serif;cursor:pointer}
+.mini.ok{background:var(--verde);border-color:var(--verde);color:#fff}
+</style>
+<section class="band" id="pildora"><div class="in">
+  <div class="sec-t">
+    <span class="fr ve sm">Píldora diaria</span>
+    <p class="lead">Un dato de Medellín o de Antioquia cada mañana, explicado en palabras sencillas y con el enlace a la fuente. Abajo están las anteriores.</p>
+  </div>
+  <div class="pil-bar" id="pilBar" role="group" aria-label="Escoger edición"></div>
+  <div class="pil-head">
+    <div><div class="pil-fecha" id="pilFecha"></div><h2 class="pil-tit" id="pilTit"></h2></div>
+  </div>
+  <div class="tarjetas" id="pilCards"></div>
+</div></section>
+
+<style>
+#temas{background:var(--card);border-block:1px solid var(--line)}
+.t-ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
+.t-ctrl input{flex:1 1 240px;min-height:46px;padding:10px 14px;font:500 16px Montserrat,sans-serif;border:2px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink)}
+.fichas{display:grid;gap:18px}
+.fi{background:var(--bg);border:1px solid var(--line);padding:clamp(16px,2.4vw,26px)}
+.fi-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;font-weight:700}
+.tema{background:var(--amarillo);color:var(--negro);padding:3px 10px}
+.fi-top time{color:var(--ink2);font-weight:600}
+.fi h3{font:600 clamp(20px,2.3vw,26px)/1.25 "Source Serif 4",Georgia,serif;margin-top:10px;max-width:52ch}
+.esc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:16px;border:2px solid var(--ink)}
+.esc div{padding:12px;border-right:1px solid var(--line)}
+.esc div:last-child{border-right:0}
+.esc div:first-child{background:var(--verde);color:#fff}
+.esc small{display:block;font-size:12px;font-weight:700;opacity:.85}
+.esc b{display:block;font-size:15px;line-height:1.35;margin-top:4px}
+@media(max-width:700px){.esc{grid-template-columns:repeat(2,minmax(0,1fr))}.esc div:nth-child(2){border-right:0}.esc div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
+.fi-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:16px}
+@media(max-width:760px){.fi-g{grid-template-columns:1fr}}
+.fi-g h4{margin:0 0 6px;font-size:14px}
+.fi-g p{color:var(--ink2);font-size:15px}
+.dice{border-left:5px solid var(--amarillo);padding-left:14px;font:400 17px/1.5 "Source Serif 4",Georgia,serif;color:var(--ink)}
+.fi details{margin-top:14px;font-size:14px;color:var(--ink2)}
+.fi summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
+.fi ul{margin:6px 0 0;padding-left:18px;display:grid;gap:6px}
+.vacio{padding:20px;color:var(--ink2)}
+</style>
+<section class="band" id="temas"><div class="in">
+  <div class="sec-t">
+    <span class="fr sm">Temas de ciudad</span>
+    <p class="lead">Las cuentas completas de cada tema: el mismo indicador en Medellín, en Antioquia, en Colombia y en el mundo, qué mide, qué no mide y de dónde sale.</p>
+  </div>
+  <div class="t-ctrl">
+    <div class="pil-bar" id="tBar" role="group" aria-label="Filtrar por tema" style="margin:0"></div>
+    <label for="tBus" class="vh" style="position:absolute;left:-9999px">Buscar un tema</label>
+    <input id="tBus" type="search" placeholder="Buscá: arriendo, deuda, pólvora…">
+  </div>
+  <div class="fichas" id="fichas"></div>
+</div></section>
+
+<style>
+.car-w{position:relative}
+.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
+.vid{flex:0 0 clamp(200px,24vw,250px);scroll-snap-align:start;text-decoration:none;color:var(--ink)}
+.vid figure{margin:0;background:#000;aspect-ratio:9/13.5;overflow:hidden;position:relative}
+.vid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.vid:hover img{transform:scale(1.03)}
+.vid figure::after{content:"";position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat}
+.vid p{font-weight:600;font-size:14px;line-height:1.35;margin-top:8px}
+.car-n{display:flex;gap:8px;margin-top:12px}
+</style>
+<section class="band" id="videos"><div class="in">
+  <div class="sec-t">
+    <span class="fr am sm">Videos</span>
+    <p class="lead">Los reels con los datos que más conversación han generado. Cada uno abre en Instagram.</p>
+  </div>
+  <div class="car-w">
+    <div class="car" id="car" tabindex="0" aria-label="Videos"></div>
+    <div class="car-n"><button class="mini" id="carP" aria-label="Videos anteriores">Anterior</button><button class="mini" id="carS" aria-label="Más videos">Siguiente</button></div>
+  </div>
+</div></section>
+
+<style>
+#quien{background:var(--negro);color:#F1EEE6}
+#quien .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
+@media(max-width:760px){#quien .in{grid-template-columns:1fr}}
+.quote{font:600 clamp(20px,2.4vw,26px)/1.35 "Source Serif 4",Georgia,serif;color:#fff;border-left:5px solid var(--amarillo);padding-left:16px;margin-bottom:16px}
+#quien .lead+.lead{margin-top:14px}
+.mom{display:grid;gap:14px}
+.mom article{border-top:1px solid #33373e;padding-top:14px}
+.mom small{display:block;font-weight:800;color:var(--amarillo);font-size:15px;margin-bottom:6px}
+.mom p{color:#D5D9DE;font-size:15.5px}
+.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;border-top:1px solid #33373e;padding-top:12px}
+.tl small{font-weight:700;color:var(--amarillo)}
+.tl span{color:#D5D9DE}
+.redes{display:grid;gap:10px;margin-top:26px}
+.redes a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:52px;padding:10px 16px;border:2px solid #3a3f47;color:#fff;text-decoration:none;font-weight:700}
+.redes a:hover{border-color:var(--amarillo)}
+.redes em{font-style:normal;color:#AEB4BD;font-weight:500;font-size:14px}
+#quien .lead{color:#C9CED4}
+</style>
+<section class="band" id="quien"><div class="in">
+  <div>
+    <div class="sec-t"><span class="fr ve sm">Quién soy</span></div>
+    <p class="quote">«Lo público solo funciona cuando alguien construye la confianza entre las instituciones y las personas. A eso le he dedicado mi vida.»</p>
+    <p class="lead">Nací en Medellín, tengo 37 años y soy papá de dos niñas, Emi y Gabi. Toda mi vida profesional ha sido servicio público, y casi siempre en la calle, con la gente: escuchando, buscando soluciones, fracasando a veces y celebrando triunfos que duraban poco. Lo que queda de todo eso son las enseñanzas, y esta página es mi manera de compartirlas.</p>
+    <p class="lead">Soy politólogo y especialista en derechos humanos y derecho internacional humanitario de la Universidad de Antioquia, tengo un MBA y estudio una maestría en Paz y Gestión de Crisis. Pero lo que más me ha formado ha sido el territorio.</p>
+    <div class="redes">
+      <a href="https://www.instagram.com/jaramillomateo_/">Instagram <em>@jaramillomateo_</em></a>
+      <a href="https://www.tiktok.com/@jaramillomateo_">TikTok <em>@jaramillomateo_</em></a>
+    </div>
+  </div>
+  <div class="mom">
+    <article><small>Escuchar cuando nadie quería hacerlo</small><p>En el estallido social de 2021 fui, durante tres meses, el mediador permanente entre los líderes de las protestas, la fuerza pública, los organismos de control y los organismos internacionales en Medellín, con un equipo de cerca de 200 personas. Salimos adelante sin la fuerza, escuchando a todas las partes y sosteniendo el diálogo.</p></article>
+    <article><small>Las víctimas me enseñaron el país</small><p>He trabajado con comunidades en Antioquia, el Cauca, el Putumayo, el Amazonas y Tumaco. Acompañé a familias que buscan a sus desaparecidos, junto a ellas y a la Fiscalía, y llevé la ley de víctimas a municipios donde el Estado casi no llega.</p></article>
+    <article><small>Lo que enseña la calle de Medellín</small><p>Dicen que el mayor problema de la ciudad es el crimen. Quienes hemos trabajado años en los barrios sabemos que lo que más pesa en la vida diaria es el ruido, las basuras, el mal parqueo, el aire que se respira y las lluvias. Y que detrás de casi todo eso hay una ciudad mal planeada y poco concertada con su gente.</p></article>
+    <article><small>Lo que me mueve</small><p>Soy un apasionado por el servicio y por ayudar a los demás. Quiero seguir aportando a la ciudad y al departamento, con datos, con rigor y con la gente, para que las soluciones duren más que un gobierno.</p></article>
+  </div>
+</div></section>
+
+<style>
+.gal-bar{margin-bottom:20px}
+.gal{columns:3 165px;column-gap:12px}
+.gi{break-inside:avoid;margin:0 0 14px;background:var(--card);border:1px solid var(--line);padding:8px 8px 10px;cursor:zoom-in;display:block;width:100%;text-align:left;font:inherit;color:inherit}
+.gi:nth-child(3n+1){transform:rotate(-.6deg)}.gi:nth-child(3n+2){transform:rotate(.5deg)}
+.gi img{display:block;width:100%;height:auto}
+.gi span{display:block;font-size:14px;line-height:1.4;margin-top:8px;color:var(--ink2)}
+.gi b{display:block;font-size:12.5px;color:var(--verde2);margin-top:8px}
+#lb{max-width:min(96vw,1000px);padding:12px;background:var(--card)}
+#lb img{display:block;max-width:100%;max-height:72vh;margin:0 auto}
+#lb p{margin:10px 4px;font-size:15px;color:var(--ink)}
+.lb-n{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
+</style>
+<section class="band" id="recorrido"><div class="in">
+  <div class="sec-t"><span class="fr am sm">Mi recorrido</span><p class="lead">Fotos de mis años en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.</p></div>
+  <div class="pil-bar gal-bar" id="galBar" role="group" aria-label="Filtrar fotos"></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+<dialog id="lb"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="lb-n"><button class="mini" id="lbP">Anterior</button><button class="mini" id="lbS">Siguiente</button><form method="dialog"><button class="mini">Cerrar</button></form></div></dialog>
+
+<style>
+.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+@media(max-width:760px){.ct{grid-template-columns:1fr}}
+.form{background:var(--card);border:1px solid var(--line);padding:clamp(18px,2.6vw,28px);display:grid;gap:14px;align-content:start}
+.form h3{font:400 28px/1.05 Anton,sans-serif;text-transform:uppercase}
+.form p{color:var(--ink2);font-size:15px}
+.form label{font-weight:700;font-size:14px;display:grid;gap:6px}
+.form input,.form select,.form textarea{min-height:46px;padding:10px 12px;font:500 16px Montserrat,sans-serif;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;width:100%}
+.form textarea{min-height:110px;resize:vertical}
+.chk{display:flex!important;grid-template-columns:none;gap:10px;align-items:flex-start;font-weight:500!important;font-size:13.5px!important;color:var(--ink2)}
+.chk input{min-height:0;width:22px;height:22px;flex:none;margin-top:1px}
+.msg{font-weight:600;font-size:14px;color:var(--verde2);min-height:1.4em}
+.lnk{background:none;border:0;padding:0;color:var(--verde2);font:inherit;text-decoration:underline;cursor:pointer}
+dialog{max-width:min(92vw,560px);border:2px solid var(--negro);padding:24px;background:var(--card);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.5)}
+dialog h3{font:400 26px Anton,sans-serif;text-transform:uppercase;margin-bottom:10px}
+dialog p,dialog li{font-size:14.5px;color:var(--ink2)}
+dialog ul{padding-left:18px;display:grid;gap:6px}
+</style>
+<section class="band" id="contacto"><div class="in">
+  <div class="sec-t"><span class="fr sm">Hablemos</span><p class="lead">Recibí la píldora en tu WhatsApp y contanos qué está pasando en tu barrio o en tu municipio: muchos de los temas salen de ahí.</p></div>
+  <div class="ct">
+    <form class="form" id="fWa" novalidate>
+      <h3>La píldora en tu WhatsApp</h3>
+      <p>Tres mensajes por semana, sin cadenas ni spam. Te salís cuando querás.</p>
+      <label>Nombre<input id="waNom" autocomplete="given-name" required></label>
+      <label>Celular<input id="waCel" type="tel" inputmode="tel" autocomplete="tel" placeholder="300 123 4567" required></label>
+      <label>¿Dónde vivís?<select id="waZona"></select></label>
+      <label class="chk"><input type="checkbox" id="waOk" required><span>Autorizo el tratamiento de mis datos para recibir información, según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button> (Ley 1581 de 2012).</span></label>
+      <button class="btn neg" type="submit">Quiero recibirla</button>
+      <div class="msg" id="waMsg" aria-live="polite"></div>
+    </form>
+    <form class="form" id="fBa" novalidate>
+      <h3>Contanos qué pasa en tu barrio</h3>
+      <p>Una obra quieta, un bus que no pasa, un problema que nadie mira. Si se puede medir, lo investigamos.</p>
+      <label>Barrio o municipio<input id="baLug" required></label>
+      <label>¿Qué está pasando?<textarea id="baTxt" required></textarea></label>
+      <label>Celular o correo, si querés que te escribamos<input id="baCon"></label>
+      <label class="chk"><input type="checkbox" id="baOk" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button>.</span></label>
+      <button class="btn am" type="submit">Enviar</button>
+      <div class="msg" id="baMsg" aria-live="polite"></div>
+    </form>
+  </div>
+  <p style="margin-top:16px;font-size:13px;color:var(--ink2)">Página de prueba: los formularios todavía no envían datos a ninguna parte y los videos abren en Instagram.</p>
+</div></section>
+</main>
+
+<style>
+.pie{background:var(--verde);color:#fff}
+.pie .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center}
+.logo{background:#fff;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
+.logo span{font:400 34px/1 Anton,sans-serif;color:var(--verde)}
+.pie p{font-size:14px;color:#E8F6EE}
+.pie b{font:400 22px Anton,sans-serif;text-transform:uppercase;display:block;color:#fff}
+.pie a{color:#fff;font-weight:700}
+@media(max-width:700px){.pie .in{grid-template-columns:auto minmax(0,1fr)}.pie .der{grid-column:1/-1}}
+</style>
+<footer class="band pie"><div class="in">
+  <div class="logo"><span>MJ</span></div>
+  <div><b>Mateo Jaramillo Gallego</b><p>Medellín, Antioquia · mateojaramillo.co</p></div>
+  <div class="der"><p><button type="button" class="lnk" data-dlg style="color:#fff">Política de datos</button></p></div>
+</div></footer>
+
+<dialog id="dlg">
+  <h3>Tratamiento de datos</h3>
+  <p>Borrador para la versión de prueba. El texto definitivo se publica antes de abrir el sitio.</p>
+  <ul>
+    <li>Responsable: Mateo Jaramillo Gallego.</li>
+    <li>Para qué: enviarte la píldora y la información que pidas, y leer lo que nos contés de tu barrio.</li>
+    <li>Tus derechos: conocer, actualizar, corregir y pedir que se borren tus datos, y retirar la autorización cuando querás.</li>
+    <li>No se venden ni se ceden a terceros.</li>
+  </ul>
+  <form method="dialog" style="margin-top:16px"><button class="btn neg">Cerrar</button></form>
+</dialog>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fuente=f=>f.map(x=>x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)).join(' · ');
+
+const PIL=[
+{id:"2026-12-07",dia:"Lunes 7 de diciembre de 2026",tit:"Noche de velitas: hay menos quemados por pólvora que el año pasado, pero las camas de quemados están casi llenas",cards:[
+ {tipo:"cmp",col:"r",k:"Antioquia · personas lesionadas por pólvora · misma fecha, misma fuente",filas:[["6 de diciembre de 2025",33],["6 de diciembre de 2026",12]],bajo:"63,6 % menos",
+  txt:"Seis de esos 12 casos son de Medellín. Diez son adultos y dos son menores de edad, y hasta ese corte no había amputaciones. La temporada de vigilancia va hasta mediados de enero, así que la cifra se sigue actualizando.",
+  f:[{t:"Gobernación de Antioquia, boletín 7 de vigilancia intensificada, corte del 6 de diciembre de 2026"}]},
+ {tipo:"num",col:"n",k:"Antioquia · ocupación de las unidades de quemados",num:"91 y 93",bajo:"por ciento de ocupación en adultos y en pediatría",
+  txt:"Una unidad de quemados atiende todas las quemaduras, no solo las de pólvora: cocina, electricidad, accidentes de trabajo. La pregunta que importa en diciembre no es cuántos quemados hay, sino cuántas camas quedan libres.",
+  f:[{t:"Gobernación de Antioquia, boletín 7 de vigilancia intensificada, corte del 6 de diciembre de 2026"}]},
+ {tipo:"cita",col:"a",k:"Lo que les digo hoy",cita:"Esta noche de velitas no le pido al Gobierno que haga nada. Se lo pido a usted: que la pólvora no esté donde haya un niño. Eso no lo decreta la Alcaldía, lo decide un adulto.",
+  txt:"En la temporada pasada, 29 de las 82 personas quemadas por pólvora en Medellín eran menores de edad: 35 de cada 100.",
+  f:[{t:"Gobernación de Antioquia y Secretaría de Salud, validado por el INS, vía Minuto30",u:"https://www.minuto30.com/polvora-medellin-llamado-fico/1727781/"}]}
+]},
+{id:"2026-12-05",dia:"Sábado 5 de diciembre de 2026",tit:"Medellín tiene más del doble de viviendas turísticas registradas por habitante que el resto del país",cards:[
+ {tipo:"num",col:"v",k:"Medellín · viviendas turísticas en el Registro Nacional de Turismo",num:"8.761",bajo:"registros al 29 de octubre de 2026: por lo menos 3,47 por cada mil habitantes",
+  txt:"En Antioquia son 2,11 por cada mil y en Colombia 1,34, con corte a 2025. Como el registro crece mes a mes y los cortes no son iguales, la comparación exacta todavía no se puede hacer: por eso decimos «por lo menos».",
+  f:[{t:"El Armadillo con datos del Registro Nacional de Turismo",u:"https://elarmadillo.co/investigaciones/el-2-de-los-operadores-de-vivienda-turistica-controla-mas-de-una-cuarta-parte-de-las-rentas-cortas-en-medellin/"},{t:"Corficolombiana vía vivienda.com.co"},{t:"DANE, proyecciones de población"}]},
+ {tipo:"cmp",col:"a",k:"¿En manos de quién están esos registros?",filas:[["De quien tiene uno solo",41],["De 95 operadores (el 2 %)",27]],bajo:"de cada 100 registros",
+  txt:"Cuatro de cada diez son de familias que arriendan un solo apartamento para completar el sueldo. Más de la cuarta parte está en manos de 95 operadores. Una regla que no distinga entre los dos le pega al que menos tiene.",
+  f:[{t:"El Armadillo, 7 de noviembre de 2026",u:"https://elarmadillo.co/investigaciones/el-2-de-los-operadores-de-vivienda-turistica-controla-mas-de-una-cuarta-parte-de-las-rentas-cortas-en-medellin/"}]}
+]},
+{id:"2026-12-04",dia:"Viernes 4 de diciembre de 2026",tit:"Medellín ya dejó de crecer: su año más poblado fue 2025",cards:[
+ {tipo:"num",col:"v",k:"Medellín · año de su población máxima",num:"2025",bajo:"con 2.528.343 habitantes, según la proyección vigente del DANE",
+  txt:"Antioquia llega a su máximo en 2039 y Colombia en 2043. El mundo, no antes de mediados de la década de 2080. Medellín llegó al final de su crecimiento unos sesenta años antes que el planeta.",
+  f:[{t:"DANE, Proyecciones de Población, actualización 2025",u:"https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion"},{t:"Naciones Unidas, World Population Prospects 2024"}]},
+ {tipo:"cmp",col:"n",k:"Medellín · cuánto crecieron entre 2018 y 2026",filas:[["Familias",12],["Población",4]],bajo:"por ciento",
+  txt:"Somos casi los mismos, pero vivimos repartidos en más casas, porque las familias son más pequeñas. Por eso que la ciudad deje de crecer no quiere decir que ya no haga falta construir vivienda.",
+  f:[{t:"Medellín Cómo Vamos, Informe de Calidad de Vida 2026"}]}
+]},
+{id:"2026-12-01",dia:"Martes 1 de diciembre de 2026",tit:"De cada cien quemados por pólvora en Medellín, 35 eran menores de edad",cards:[
+ {tipo:"cmp",col:"r",k:"Menores de edad entre los lesionados por pólvora · temporada 2025-2026",filas:[["Medellín (29 de 82)",35.4],["Antioquia (65 de 203)",32.0],["Colombia (507 de 1.691)",30.0]],bajo:"de cada 100",
+  txt:"Es una parte sobre su propio total, así que no depende del tamaño de cada territorio. Medellín tiene la proporción más alta de las tres.",
+  f:[{t:"Gobernación de Antioquia y Secretaría de Salud, vía Minuto30",u:"https://www.minuto30.com/polvora-medellin-llamado-fico/1727781/"},{t:"Instituto Nacional de Salud"}]}
+]}
+];
+
+const FICHAS=[
+{tema:"Vivienda",fecha:"5 de diciembre de 2026",preg:"¿Cuántas viviendas turísticas registradas hay por cada mil habitantes?",
+ esc:[["Medellín","3,47 por mil · 8.761 registros (oct. 2026)"],["Antioquia","2,11 por mil · 14.619 (2025)"],["Colombia","1,34 por mil · 70.894 (2025)"],["Mundo","No hay un registro comparable"]],
+ mide:"Cuántos inmuebles inscritos como vivienda turística en el Registro Nacional de Turismo hay por cada mil habitantes. Es un registro público obligatorio, dividido por la población oficial del DANE.",
+ nomide:["No cuenta los anuncios en plataformas, que siempre son más.","No dice cuántos están operando de verdad ni cuántos operan sin registro.","No mide el efecto sobre el precio del arriendo: esa cifra independiente no existe."],
+ dice:"Antes de pedir una sola regla digo la parte que no me conviene: cuatro de cada diez de esas viviendas son de alguien que tiene una sola, y a esas familias no hay que tocarlas. El problema está en el otro extremo: 95 operadores controlan más de la cuarta parte del registro. Y desde 2024 la ciudad inspeccionó 408 y suspendió 105.",
+ f:[{t:"El Armadillo, 7 de noviembre de 2026",u:"https://elarmadillo.co/investigaciones/el-2-de-los-operadores-de-vivienda-turistica-controla-mas-de-una-cuarta-parte-de-las-rentas-cortas-en-medellin/"},{t:"Alcaldía de Medellín, Secretaría de Turismo, 25 de septiembre de 2026"},{t:"Corficolombiana vía vivienda.com.co, 31 de julio de 2026"}]},
+{tema:"Ciudad",fecha:"4 de diciembre de 2026",preg:"¿En qué año llega cada territorio a su población máxima?",
+ esc:[["Medellín","2025 · 2.528.343 habitantes"],["Antioquia","2039 · 7.175.129"],["Colombia","2043 · 56.048.194"],["Mundo","Mediados de la década de 2080 · unos 10.300 millones"]],
+ mide:"El año en que la población total deja de crecer y empieza a bajar, según la proyección oficial vigente de cada escala.",
+ nomide:["Es una proyección, no un conteo de personas censadas.","No mide hogares ni viviendas, que siguen creciendo después del pico.","No dice por qué pasa: nacimientos, muertes y migración pesan las tres."],
+ dice:"Medellín ya dejó de crecer, y no en 2040: en 2025. Eso no es una tragedia y no la voy a vender como tragedia, porque es el resultado de que la gente viva más y decida tener menos hijos. El problema es otro: estamos gobernando una ciudad que se encoge con el presupuesto de una ciudad que crece.",
+ f:[{t:"DANE, Proyecciones de Población, actualización 2025",u:"https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-poblacion"},{t:"Naciones Unidas, World Population Prospects 2024"},{t:"Medellín Cómo Vamos, 24 de noviembre de 2026"}]},
+{tema:"Seguridad",fecha:"1 de diciembre de 2026",preg:"De cada cien personas quemadas por pólvora en una temporada, ¿cuántas eran menores de edad?",
+ esc:[["Medellín","35,4 % · 29 de 82"],["Antioquia","32,0 % · 65 de 203"],["Colombia","30,0 % · 507 de 1.691"],["Mundo","No se publica esta proporción"]],
+ mide:"Qué parte de las personas lesionadas por pólvora en la temporada 2025-2026 tenía menos de 18 años. Como es una parte sobre su propio total, se puede comparar entre territorios de distinto tamaño.",
+ nomide:["No es una tasa por habitantes.","No mide la gravedad de las lesiones.","No dice si el menor manipulaba la pólvora o solo estaba mirando."],
+ dice:"Hay una cifra de pólvora que casi nadie mira, y no es cuántos quemados hubo: es qué parte eran niños. En Medellín, treinta y cinco de cada cien, la proporción más alta de las tres. Un adulto que prende un tote decide por el niño que está en el andén.",
+ f:[{t:"Minuto30, 6 de noviembre de 2026",u:"https://www.minuto30.com/polvora-medellin-llamado-fico/1727781/"},{t:"Instituto Nacional de Salud, temporada 2025-2026"}]},
+{tema:"Ciudad",fecha:"25 de noviembre de 2026",preg:"¿Cuántas de cada cien personas tienen 60 años o más?",
+ esc:[["Medellín","18 %"],["Antioquia","16 % hoy, hacia 28 % en 25 años"],["Colombia","13,9 % (2021) · 17,5 % (2030)"],["Mundo","12 % (2015) · 22 % (2050)"]],
+ mide:"La proporción de personas de 60 años o más dentro de toda la población. El corte de edad es el mismo en las cuatro escalas; los años no, y por eso cada cifra va con el suyo.",
+ nomide:["No es el índice de envejecimiento, que compara mayores contra menores de 15.","No dice cuántas personas están pensionadas ni cuántas necesitan cuidado."],
+ dice:"En Medellín, dieciocho de cada cien personas ya tienen 60 años o más, y en más de la mitad de las viviendas vive por lo menos una persona mayor. El mundo entero no llega a una de cada seis personas sino hasta 2030: nosotros ya estamos ahí. Eso es un logro, pero un logro sin plan se vuelve un problema.",
+ f:[{t:"Medellín Cómo Vamos, Informe de Calidad de Vida 2026, reseñado por IFM Noticias"},{t:"Antioquia Cómo Vamos, 19 de agosto de 2026"},{t:"DANE, nota estadística de personas mayores",u:"https://www.dane.gov.co/files/investigaciones/notas-estadisticas/oct-2022-nota-estadistica-personas-mayores-en-colombia.pdf"},{t:"Organización Mundial de la Salud, 2025"}]},
+{tema:"Presupuesto",fecha:"21 de noviembre de 2026",preg:"¿Cuánto pesa la deuda frente a los ingresos con que la ley mide la capacidad de pago?",
+ esc:[["Medellín","80,0 % proyectado para 2027 · tope legal 100 %"],["Antioquia","69,4 % proyectado para 2027 · tope 100 %"],["Colombia","No aplica: la regla es para departamentos y municipios"],["Mundo","No hay un equivalente comparable"]],
+ mide:"El indicador de sostenibilidad de la Ley 358 de 1997: el saldo de la deuda dividido por los ingresos con que la ley mide si una entidad puede pagar. El tope subió a 100 % con la Ley 2155 de 2021.",
+ nomide:["No es cuánto se paga cada año: eso es el servicio de la deuda.","No es una calificación de riesgo ni dice si la plata se invirtió bien.","Las cifras de 2025 en adelante son proyecciones de un plan financiero."],
+ dice:"La deuda de Medellín no es ilegal y no voy a decir que lo es: la propia ciudad la proyecta en 80 % para 2027, con un tope de 100 %. La discusión es otra: el presupuesto de 2027 destina 1,02 billones a pagar deuda, el plan financiero de la ciudad había proyectado 843.952 millones para ese año, y la cuota más alta del decenio llega en 2028 y 2029.",
+ f:[{t:"Distrito de Medellín, Marco Fiscal de Mediano Plazo 2025-2034",u:"https://www.medellin.gov.co/es/wp-content/uploads/2022/12/20241211-MFMP-2025-2034.pdf"},{t:"Departamento de Antioquia, Marco Fiscal de Mediano Plazo 2025-2034"},{t:"Alcaldía de Medellín, 21 de noviembre de 2026"}]}
+];
+
+const VIDS=[
+ ["polvora","DgtDbL2J9d2","Anoche, en Antioquia, 5 niños se quemaron con pólvora"],
+ ["propietarios","DgoLAGipEiq","Medellín ya no es una ciudad de propietarios"],
+ ["costoso","Dgi0cf2pKBG","¿Qué tan costoso es vivir en Medellín?"],
+ ["drogas","DgdTyonpAuQ","1 de cada 4 probó su primera droga ilegal con 13 años o menos"],
+ ["celulares","DgWMWmcJpgp","En Medellín se roban 17 celulares al día"],
+ ["top10","DgQxvIQp1v-","Lo que cabía en $1.323.000.000.000"]
+];
+const IMG={polvora:"img/polvora.jpg",propietarios:"img/propietarios.jpg",costoso:"img/costoso.jpg",drogas:"img/drogas.jpg",celulares:"img/celulares.jpg",top10:"img/top10.jpg"};
+
+const NOT=[
+ {z:"Medellín",t:"Hoy es el Desfile de Mitos y Leyendas: horario, recorrido y vías cerradas",m:"Minuto30",u:"https://www.minuto30.com/hoy-es-desfile-de-mitos-y-leyendas-en-medellin-horario-recorrido-y-cierres-viales/1738932/"},
+ {z:"Medellín",t:"Por el festivo, hoy no rige el pico y placa",m:"Minuto30",u:"https://www.minuto30.com/pilas-hoy-no-hay-pico-y-placa-en-medellin-la-restriccion-se-suspende-por-el-festivo/1738786/"},
+ {z:"Medellín",t:"El Gaula capturó a los cabecillas de dos bandas de extorsión de la comuna 8",m:"Minuto30",u:"https://www.minuto30.com/cayeron-los-cabecillas-el-gaula-golpeo-a-dos-bandas-de-extorsionistas-de-la-comuna-8-de-medellin/1738811/"},
+ {z:"Medellín",t:"Una mujer de 50 años resultó herida con pólvora en la Noche de Velitas",m:"Minuto30",u:"https://www.minuto30.com/ojo-una-mujer-de-50-anos-resulto-lesionada-por-polvora-en-medellin-en-plena-noche-de-velitas/1738798/"},
+ {z:"Medellín",t:"Habrá 1.500 becas de inglés con inteligencia artificial para estudiantes de colegios oficiales",m:"Minuto30",u:"https://www.minuto30.com/que-oportunidad-estudiantes-de-colegios-oficiales-de-medellin-tendran-1-500-becas-de-ingles-con-ia/1738613/"},
+ {z:"Antioquia",t:"Antes de la Noche de Velitas ya iban 12 personas quemadas con pólvora en el departamento",m:"El Colombiano",u:"https://www.elcolombiano.com/antioquia/quemados-polvora-antioquia-medellin-noche-de-velitas-2026-EA44551489"},
+ {z:"Antioquia",t:"Magistrados de la Corte Suprema alertan por la crisis de Jericó con Quebradona y piden conciliar",m:"El Colombiano",u:"https://www.elcolombiano.com/antioquia/magistrados-de-la-corte-suprema-emiten-alerta-sobre-crisis-de-jerico-por-quebradona-LG44604681"},
+ {z:"Antioquia",t:"El Ejército llegó a veredas de Yarumal después del desplazamiento de 524 personas",m:"El Colombiano",u:"https://www.elcolombiano.com/antioquia/ejercito-nacional-llego-a-yarumal-antioquia-por-desplazamiento-de-personas-BN44581527"},
+ {z:"Antioquia",t:"El Hospital San Rafael de Itagüí recibió $2.000 millones para pagar parte de sus deudas",m:"El Colombiano",u:"https://www.elcolombiano.com/antioquia/hospital-san-rafael-de-itagui-recibio-giro-dos-mil-millones-CM44590130"}
+];
+let zSel='Todas';
+const hoyBar=document.getElementById('hoyBar');
+hoyBar.innerHTML=['Todas','Medellín','Antioquia'].map(z=>`<button class="chip" data-z="${z}" aria-pressed="${z==='Todas'}">${z}</button>`).join('');
+const pintaHoy=()=>{document.getElementById('nots').innerHTML=NOT.filter(n=>zSel==='Todas'||n.z===zSel).map(n=>`<a class="no" data-z="${esc(n.z)}" href="${esc(n.u)}"><small>${esc(n.z)}</small><b>${esc(n.t)}</b><span>Leer en ${esc(n.m)}</span></a>`).join('');hoyBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===zSel))};
+hoyBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){zSel=b.dataset.z;pintaHoy()}});
+pintaHoy();
+
+/* Píldora */
+const pilBar=document.getElementById('pilBar');
+pilBar.innerHTML=PIL.map((p,i)=>`<button class="chip" data-i="${i}" aria-pressed="${i===0}">${esc(i===0?'Hoy':p.dia.split(' de 2026')[0].replace(/^\S+ /,''))}</button>`).join('');
+const cardTxt=(p,c)=>[c.k, c.num?c.num+' '+c.bajo:'', c.filas?c.filas.map(f=>f[0]+': '+String(f[1]).replace('.',',')).join(' / '):'', c.cita||'', c.txt, 'Fuente: '+c.f.map(x=>x.t).join('; '), 'mateojaramillo.co'].filter(Boolean).join('\n\n');
+const vis=c=>{
+ if(c.tipo==='num')return `<div class="tj-num">${esc(c.num)}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
+ if(c.tipo==='cita')return `<div class="cita">«${esc(c.cita)}»</div><div class="mano">Mateo</div>`;
+ const mx=Math.max(...c.filas.map(f=>f[1]));
+ return `<div class="cmp">${c.filas.map(f=>`<div class="cmp-r"><span>${esc(f[0])}</span><b>${esc(String(f[1]).replace('.',','))}</b><div class="cmp-b"><i style="width:${(f[1]/mx*100).toFixed(1)}%"></i></div></div>`).join('')}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
+};
+const pinta=i=>{
+ const p=PIL[i];
+ document.getElementById('pilFecha').textContent=p.dia;
+ document.getElementById('pilTit').textContent=p.tit;
+ document.getElementById('pilCards').innerHTML=p.cards.map((c,j)=>`<article class="tj"><div class="tj-vis ${c.col}"><div class="tj-k">${esc(c.k)}</div>${vis(c)}</div><div class="tj-body"><p>${esc(c.txt)}</p><div class="tj-f"><b>Fuente:</b> ${fuente(c.f)}</div><div class="tj-acc"><button class="mini" data-cp="${i}-${j}">Copiar para WhatsApp</button></div></div></article>`).join('');
+ pilBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
+};
+pilBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pinta(+b.dataset.i)});
+document.getElementById('pilCards').addEventListener('click',async e=>{
+ const b=e.target.closest('[data-cp]');if(!b)return;
+ const [i,j]=b.dataset.cp.split('-').map(Number);
+ try{await navigator.clipboard.writeText(cardTxt(PIL[i],PIL[i].cards[j]));b.textContent='Copiado';b.classList.add('ok')}catch(err){b.textContent='No se pudo copiar'}
+ setTimeout(()=>{b.textContent='Copiar para WhatsApp';b.classList.remove('ok')},2200);
+});
+pinta(0);
+
+/* Temas */
+const temas=['Todos',...new Set(FICHAS.map(f=>f.tema))];
+let tSel='Todos';
+const tBar=document.getElementById('tBar'),tBus=document.getElementById('tBus');
+tBar.innerHTML=temas.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${t==='Todos'}">${esc(t)}</button>`).join('');
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
+const fichas=()=>{
+ const q=norm(tBus.value.trim());
+ const L=FICHAS.filter(f=>(tSel==='Todos'||f.tema===tSel)&&(!q||norm(JSON.stringify(f)).includes(q)));
+ document.getElementById('fichas').innerHTML=L.length?L.map(f=>`<article class="fi"><div class="fi-top"><span class="tema">${esc(f.tema)}</span><time>Actualizada el ${esc(f.fecha)}</time></div><h3>${esc(f.preg)}</h3><div class="esc">${f.esc.map(e=>`<div><small>${esc(e[0])}</small><b>${esc(e[1])}</b></div>`).join('')}</div><div class="fi-g"><div><h4>Qué mide</h4><p>${esc(f.mide)}</p><details><summary>Qué no mide</summary><ul>${f.nomide.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details></div><div><h4>Lo que digo</h4><p class="dice">${esc(f.dice)}</p></div></div><p class="tj-f" style="margin-top:16px"><b>Fuentes:</b> ${fuente(f.f)}</p></article>`).join(''):`<p class="vacio">No hay temas con esa palabra todavía. Probá con otra o contanos qué tema querés que investiguemos.</p>`;
+ tBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tSel));
+};
+tBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){tSel=b.dataset.t;fichas()}});
+tBus.addEventListener('input',fichas);
+fichas();
+
+/* Videos */
+const car=document.getElementById('car');
+car.innerHTML=VIDS.map(v=>`<a class="vid" href="https://www.instagram.com/jaramillomateo_/reel/${v[1]}/"><figure><img src="${IMG[v[0]]}" alt="Portada del reel: ${esc(v[2])}"></figure><p>${esc(v[2])}</p></a>`).join('');
+const mov=d=>car.scrollBy({left:d*car.clientWidth*.8,behavior:'smooth'});
+document.getElementById('carP').onclick=()=>mov(-1);
+document.getElementById('carS').onclick=()=>mov(1);
+car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mov(1);if(e.key==='ArrowLeft')mov(-1)});
+
+/* Galería */
+const FOTOS=[
+ ["aranjuez","Escuchar","Mesa de Derechos Humanos de la comuna 4, Aranjuez."],
+ ["seguridad","Escuchar","Consejo de seguridad con la comunidad y la Policía."],
+ ["auditorio","Escuchar","Conversación abierta en un auditorio."],
+ ["paro2021","La calle","2021: mediación entre manifestantes e instituciones en el estallido social."],
+ ["dia35","La calle","2021: día 35 acompañando las protestas, casi 500 kilómetros recorridos."],
+ ["panaderia1","La calle","Conversación con vecinos en una panadería de barrio."],
+ ["panaderia2","La calle","Los temas del barrio, contados por los vecinos."],
+ ["panaderia3","La calle","Reunión de vecinos, a puerta abierta y en la calle."],
+ ["mapa1","El territorio","Taller de cartografía social para el Plan de Ordenamiento Territorial."],
+ ["mapa2","El territorio","Mapas sobre la mesa: la gente dice dónde están los problemas."],
+ ["mapa3","El territorio","Planear el territorio con quienes lo viven."],
+ ["barbosa","Los municipios","En el Concejo Municipal de Barbosa."],
+ ["concejo","Los municipios","En el recinto de un concejo municipal de Antioquia."],
+ ["circasia","Los municipios","Taller de cartografía social en Circasia, Quindío."],
+ ["entrevista","Contarlo","Respondiendo preguntas en la calle."],
+ ["tv","Contarlo","En el set de «Más allá de la noticia», cuando trabajaba en la Alcaldía de Medellín."]
+];
+let gSel='Todas',gList=[],gI=0;
+const galBar=document.getElementById('galBar'),gal=document.getElementById('gal'),lb=document.getElementById('lb');
+galBar.innerHTML=['Todas',...new Set(FOTOS.map(f=>f[1]))].map(g=>`<button class="chip" data-g="${g}" aria-pressed="${g==='Todas'}">${g}</button>`).join('');
+const pintaGal=()=>{gList=FOTOS.filter(f=>gSel==='Todas'||f[1]===gSel);gal.innerHTML=gList.map((f,i)=>`<button class="gi" data-i="${i}"><img src="img/g/${f[0]}.jpg" alt="${esc(f[2])}" loading="lazy"><b>${esc(f[1])}</b><span>${esc(f[2])}</span></button>`).join('');galBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===gSel))};
+const ver=i=>{gI=(i+gList.length)%gList.length;const f=gList[gI];document.getElementById('lbImg').src='img/g/'+f[0]+'.jpg';document.getElementById('lbImg').alt=f[2];document.getElementById('lbTxt').textContent=f[2];if(!lb.open){try{lb.showModal()}catch(err){lb.setAttribute('open','')}}};
+galBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){gSel=b.dataset.g;pintaGal()}});
+gal.addEventListener('click',e=>{const b=e.target.closest('.gi');if(b)ver(+b.dataset.i)});
+document.getElementById('lbP').onclick=()=>ver(gI-1);
+document.getElementById('lbS').onclick=()=>ver(gI+1);
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')ver(gI+1);if(e.key==='ArrowLeft')ver(gI-1)});
+pintaGal();
+
+/* Formularios */
+const zonas=['Comuna 1 Popular','Comuna 2 Santa Cruz','Comuna 3 Manrique','Comuna 4 Aranjuez','Comuna 5 Castilla','Comuna 6 Doce de Octubre','Comuna 7 Robledo','Comuna 8 Villa Hermosa','Comuna 9 Buenos Aires','Comuna 10 La Candelaria','Comuna 11 Laureles-Estadio','Comuna 12 La América','Comuna 13 San Javier','Comuna 14 El Poblado','Comuna 15 Guayabal','Comuna 16 Belén','San Sebastián de Palmitas','San Cristóbal','Altavista','San Antonio de Prado','Santa Elena','Otro municipio del Valle de Aburrá','Otro municipio de Antioquia'];
+document.getElementById('waZona').innerHTML='<option value="">Escogé tu comuna o municipio</option>'+zonas.map(z=>`<option>${esc(z)}</option>`).join('');
+const envia=(fid,mid,campos,ok)=>document.getElementById(fid).addEventListener('submit',e=>{
+ e.preventDefault();const m=document.getElementById(mid);
+ const falta=campos.some(c=>!document.getElementById(c).value.trim());
+ if(falta){m.textContent='Faltan datos: revisá los campos.';m.style.color='var(--rojo)';return}
+ if(!document.getElementById(ok).checked){m.textContent='Para seguir necesitamos tu autorización de datos.';m.style.color='var(--rojo)';return}
+ m.style.color='';m.textContent='Esta es la página de prueba: todavía no se envía nada. En el sitio real, acá te llega la confirmación.';
+});
+envia('fWa','waMsg',['waNom','waCel'],'waOk');
+envia('fBa','baMsg',['baLug','baTxt'],'baOk');
+const dlg=document.getElementById('dlg');
+document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}});
+}
+</script>
+</body>
+</html>
