@@ -437,7 +437,7 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
 
 <dialog id="dlg" aria-labelledby="dlgT">
   <h3 id="dlgT">Política de tratamiento de datos personales</h3>
-  <p class="dlg-v">Vigente desde el 9 de diciembre de 2026, actualizada ese mismo día para incluir los mensajes de WhatsApp. Se rige por la Ley 1581 de 2012 y por el Decreto 1074 de 2015.</p>
+  <p class="dlg-v">Vigente desde el 9 de diciembre de 2026, actualizada ese mismo día para incluir los mensajes de WhatsApp y el conteo de visitas. Se rige por la Ley 1581 de 2012 y por el Decreto 1074 de 2015.</p>
 
   <h4>Quién responde por tus datos</h4>
   <p>El responsable del tratamiento soy yo, Mateo Jaramillo Gallego, con domicilio en Medellín, Antioquia. Para cualquier asunto sobre tus datos podés escribirme a <a href="mailto:mateojaramillog@gmail.com">mateojaramillog@gmail.com</a>, llamar o escribir al <a href="tel:+573332471489">333 247 1489</a> o enviar correspondencia a la carrera 27 # 20 Sur - 181.</p>
@@ -461,6 +461,9 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
 
   <h4>Dónde se guardan y cuánto tiempo</h4>
   <p>Los mensajes del formulario llegan a una hoja de cálculo privada de mi cuenta de Google, a la cual solo yo tengo acceso; los de WhatsApp quedan en la aplicación WhatsApp Business de esa línea. Google y WhatsApp actúan como encargados del almacenamiento y pueden guardar la información en servidores fuera de Colombia, bajo sus propias medidas de seguridad. Tu número no lo agrego a grupos, listas de difusión ni envíos masivos sin que me lo pidás. Conservo cada mensaje mientras sirva para estudiar y responder lo que contaste, y como máximo dos años desde que lo recibo; si antes me pedís que lo borre, lo borro.</p>
+
+  <h4>Conteo de visitas</h4>
+  <p>Para saber cuánta gente lee la página y desde dónde llega, uso GoatCounter, un contador de visitas que no instala cookies ni guarda tu dirección IP, de manera que no puede identificar a nadie; lo que registra es la página visitada, el sitio desde el cual llegaste, el navegador, el tamaño de la pantalla y el país, siempre en cifras agregadas.</p>
 
   <h4>Tus derechos</h4>
   <p>Podés conocer qué datos tuyos tengo, actualizarlos y corregirlos; pedir prueba de la autorización que diste; saber para qué los he usado; retirar tu autorización y pedir que borre tus datos cuando querás; y presentar quejas ante la Superintendencia de Industria y Comercio, una vez hayas hecho tu solicitud ante mí. Consultar tus datos no tiene ningún costo.</p>
@@ -707,5 +710,6 @@ const una=c=>{const r='carruseles/'+c.id+'/';const L=[];for(let i=1;i<=c.n;i++){
 const pinta=()=>{w.innerHTML=(todos?CARR:CARR.slice(0,1)).map(una).join('');const mw=document.getElementById('crMasW');mw.hidden=todos||CARR.length<2;document.getElementById('crN').textContent=CARR.length-1};
 mas.onclick=()=>{todos=true;pinta()};pinta();})();
 </script>
+<script data-goatcounter="https://mateojaramillo.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
