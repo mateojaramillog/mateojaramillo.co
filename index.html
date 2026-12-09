@@ -42,6 +42,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 .sec-t{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:22px}
 .lead{font-size:17px;color:var(--ink2);max-width:62ch;margin-top:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+.gi .gl{display:block;font-size:.75em;opacity:.75;margin-top:2px}
 </style>
 </head>
 <body>
@@ -557,28 +558,30 @@ car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mov(1);if(e.key==='Ar
 
 /* Galería */
 const FOTOS=[
- ["aranjuez","Escuchar","Mesa de Derechos Humanos de la comuna 4, Aranjuez."],
- ["seguridad","Escuchar","Consejo de seguridad con la comunidad y la Policía."],
- ["auditorio","Escuchar","Conversación abierta en un auditorio."],
- ["paro2021","La calle","2021: mediación entre manifestantes e instituciones en el estallido social."],
- ["dia35","La calle","2021: día 35 acompañando las protestas, casi 500 kilómetros recorridos."],
- ["panaderia1","La calle","Conversación con vecinos en una panadería de barrio."],
- ["panaderia2","La calle","Los temas del barrio, contados por los vecinos."],
- ["panaderia3","La calle","Reunión de vecinos, a puerta abierta y en la calle."],
- ["mapa1","El territorio","Taller de cartografía social para el Plan de Ordenamiento Territorial."],
- ["mapa2","El territorio","Mapas sobre la mesa: la gente dice dónde están los problemas."],
- ["mapa3","El territorio","Planear el territorio con quienes lo viven."],
- ["barbosa","Los municipios","En el Concejo Municipal de Barbosa."],
- ["concejo","Los municipios","En el recinto de un concejo municipal de Antioquia."],
- ["circasia","Los municipios","Taller de cartografía social en Circasia, Quindío."],
- ["entrevista","Contarlo","Respondiendo preguntas en la calle."],
- ["tv","Contarlo","En el set de «Más allá de la noticia», cuando trabajaba en la Alcaldía de Medellín."]
+ ["aranjuez","Escuchar","Mesa de Derechos Humanos de la comuna 4, Aranjuez.","Aranjuez, comuna 4, Medellín"],
+ ["seguridad","Escuchar","Reunión con la Federación de Comerciantes de Medellín.","Comuna 7, Medellín"],
+ ["auditorio","Escuchar","Actualización del PBOT (Plan Básico de Ordenamiento Territorial) en Copacabana.","Copacabana, Antioquia"],
+ ["paro2021","La calle","Mediación entre manifestantes e instituciones.","Medellín"],
+ ["prensa","La calle","Hablando con la prensa en medio de las protestas.","Medellín"],
+ ["panaderia1","La calle","Conversación con vecinos en la panadería del barrio.","Colinas de Calasanz, comuna 12"],
+ ["panaderia2","La calle","Los temas del barrio, contados por los vecinos.","Colinas de Calasanz, comuna 12"],
+ ["panaderia3","La calle","Reunión de vecinos, a puerta abierta y en la calle.","Colinas de Calasanz, comuna 12"],
+ ["mapa2","El territorio","Mapas sobre la mesa: la gente dice dónde están los problemas.","Calarcá, Quindío"],
+ ["mapa3","El territorio","Planear el territorio con quienes lo viven.","Calarcá, Quindío"],
+ ["yolombo","El territorio","Camino a una vereda, después de una trocha de barro.","Yolombó, Antioquia"],
+ ["barbosa","Los municipios","En el Concejo Municipal de Barbosa.","Barbosa, Antioquia"],
+ ["concejo","Los municipios","En el recinto de un concejo municipal de Antioquia.","Girardota, Antioquia"],
+ ["circasia","Los municipios","Taller de cartografía social en Circasia, Quindío.","Circasia, Quindío"],
+ ["entrevista","Contarlo","Respondiendo preguntas en la calle.","Calarcá, Quindío"],
+ ["tv","Contarlo","En el set de «Más allá de la noticia».","Medellín"],
+ ["raices1","Mis raíces","De niño, disfrazados de arrieros con los amigos.","La Mota, comuna 16, Medellín"],
+ ["raices2","Mis raíces","De niño, en la Feria de las Flores.","La Mota, comuna 16, Medellín"]
 ];
 let gSel='Todas',gList=[],gI=0;
 const galBar=document.getElementById('galBar'),gal=document.getElementById('gal'),lb=document.getElementById('lb');
 galBar.innerHTML=['Todas',...new Set(FOTOS.map(f=>f[1]))].map(g=>`<button class="chip" data-g="${g}" aria-pressed="${g==='Todas'}">${g}</button>`).join('');
-const pintaGal=()=>{gList=FOTOS.filter(f=>gSel==='Todas'||f[1]===gSel);gal.innerHTML=gList.map((f,i)=>`<button class="gi" data-i="${i}"><img src="img/g/${f[0]}.jpg" alt="${esc(f[2])}" loading="lazy"><b>${esc(f[1])}</b><span>${esc(f[2])}</span></button>`).join('');galBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===gSel))};
-const ver=i=>{gI=(i+gList.length)%gList.length;const f=gList[gI];document.getElementById('lbImg').src='img/g/'+f[0]+'.jpg';document.getElementById('lbImg').alt=f[2];document.getElementById('lbTxt').textContent=f[2];if(!lb.open){try{lb.showModal()}catch(err){lb.setAttribute('open','')}}};
+const pintaGal=()=>{gList=FOTOS.filter(f=>gSel==='Todas'||f[1]===gSel);gal.innerHTML=gList.map((f,i)=>`<button class="gi" data-i="${i}"><img src="img/g/${f[0]}.jpg" alt="${esc(f[2])}" loading="lazy"><b>${esc(f[1])}</b><span>${esc(f[2])}</span><small class="gl">${esc(f[3]||"")}</small></button>`).join('');galBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===gSel))};
+const ver=i=>{gI=(i+gList.length)%gList.length;const f=gList[gI];document.getElementById('lbImg').src='img/g/'+f[0]+'.jpg';document.getElementById('lbImg').alt=f[2];document.getElementById('lbTxt').textContent=f[2]+(f[3]?' ('+f[3]+')':'');if(!lb.open){try{lb.showModal()}catch(err){lb.setAttribute('open','')}}};
 galBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){gSel=b.dataset.g;pintaGal()}});
 gal.addEventListener('click',e=>{const b=e.target.closest('.gi');if(b)ver(+b.dataset.i)});
 document.getElementById('lbP').onclick=()=>ver(gI-1);
