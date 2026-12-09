@@ -402,12 +402,13 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
       <label>Barrio o municipio<input id="baLug" required></label>
       <label>¿Qué está pasando?<textarea id="baTxt" required></textarea></label>
       <label>Celular o correo, si querés que te escribamos<input id="baCon"></label>
+      <label style="position:absolute;left:-9999px" aria-hidden="true">No llenar<input id="baWeb" tabindex="-1" autocomplete="off"></label>
       <label class="chk"><input type="checkbox" id="baOk" required><span>Autorizo el tratamiento de mis datos según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button>.</span></label>
       <button class="btn am" type="submit">Enviar</button>
       <div class="msg" id="baMsg" aria-live="polite"></div>
     </form>
   </div>
-  <p style="margin-top:16px;font-size:13px;color:var(--ink2)">El formulario del barrio todavía no envía los mensajes; muy pronto quedará activo.</p>
+  
 </div></section>
 </main>
 
@@ -625,14 +626,19 @@ pintaGal();
 
 /* Formularios */
 const zonas=['Comuna 1 Popular','Comuna 2 Santa Cruz','Comuna 3 Manrique','Comuna 4 Aranjuez','Comuna 5 Castilla','Comuna 6 Doce de Octubre','Comuna 7 Robledo','Comuna 8 Villa Hermosa','Comuna 9 Buenos Aires','Comuna 10 La Candelaria','Comuna 11 Laureles-Estadio','Comuna 12 La América','Comuna 13 San Javier','Comuna 14 El Poblado','Comuna 15 Guayabal','Comuna 16 Belén','San Sebastián de Palmitas','San Cristóbal','Altavista','San Antonio de Prado','Santa Elena','Otro municipio del Valle de Aburrá','Otro municipio de Antioquia'];
-const envia=(fid,mid,campos,ok)=>document.getElementById(fid).addEventListener('submit',e=>{
- e.preventDefault();const m=document.getElementById(mid);
- const falta=campos.some(c=>!document.getElementById(c).value.trim());
- if(falta){m.textContent='Faltan datos: revisá los campos.';m.style.color='var(--rojo)';return}
- if(!document.getElementById(ok).checked){m.textContent='Para seguir necesitamos tu autorización de datos.';m.style.color='var(--rojo)';return}
- m.style.color='';m.textContent='Esta es la página de prueba: todavía no se envía nada. En el sitio real, acá te llega la confirmación.';
+const FORM_URL='https://script.google.com/macros/s/AKfycbyLKjpfwqXiaacjIO_Hqequ7GNPGc6nSHxhwORn0A5LMuyuJijqv-EahoHURPMdC48H/exec';
+document.getElementById('fBa').addEventListener('submit',async e=>{
+ e.preventDefault();const m=document.getElementById('baMsg'),btn=e.target.querySelector('button[type=submit]');
+ const v=id=>document.getElementById(id).value.trim();
+ if(!v('baLug')||!v('baTxt')){m.textContent='Faltan datos: contanos el barrio o municipio y qué está pasando.';m.style.color='var(--rojo)';return}
+ if(!document.getElementById('baOk').checked){m.textContent='Para enviarlo necesitamos tu autorización de datos.';m.style.color='var(--rojo)';return}
+ btn.disabled=true;m.style.color='';m.textContent='Enviando...';
+ try{
+  await fetch(FORM_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({lugar:v('baLug'),texto:v('baTxt'),contacto:v('baCon'),autoriza:'si',web:v('baWeb')})});
+  e.target.reset();m.textContent='Recibido. Gracias por contarnos: lo leemos todo y, si se puede medir, lo investigamos.';
+ }catch(err){m.style.color='var(--rojo)';m.textContent='No se pudo enviar. Revisá tu conexión e intentá de nuevo.'}
+ btn.disabled=false;
 });
-envia('fBa','baMsg',['baLug','baTxt'],'baOk');
 const dlg=document.getElementById('dlg');
 document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}});
 }
