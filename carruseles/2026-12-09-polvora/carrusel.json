@@ -1,0 +1,50 @@
+{
+  "id": "2026-12-09-polvora",
+  "fecha": "9 de diciembre de 2026",
+  "titulo": "Velitas ya pasó, lo más peligroso de la pólvora viene ahora",
+  "resumen": "Lo que dejó la temporada pasada, quiénes se queman aunque no tengan la pólvora en la mano y qué pasa en Año Nuevo.",
+  "video": "DgtDbL2J9d2",
+  "acento": "rojo",
+  "laminas": [
+    {"tipo": "portada", "antes": "Pólvora en diciembre",
+     "titulo": ["Velitas ya pasó.", "Lo más peligroso", "viene ahora"],
+     "bajo": "La temporada pasada, la mayoría de los quemados llegó después del 8 de diciembre. Estas son las cifras que hay que tener en la cabeza para Navidad y Año Nuevo."},
+    {"tipo": "cifras", "antes": "La temporada pasada (diciembre de 2025 a enero de 2026)",
+     "titulo": "Así terminó",
+     "items": [
+       {"num": "82", "txt": "personas quemadas con pólvora en Medellín.", "f": "Secretaría de Salud, vía Publimetro"},
+       {"num": "182", "txt": "en Antioquia al 2 de enero, de ellas 59 menores de edad.", "f": "Gobernación de Antioquia, vía Asuntos Legales"},
+       {"num": "1.691", "txt": "en todo el país, de ellas 507 menores de edad.", "f": "INS, vía Publimetro"}
+     ]},
+    {"tipo": "cifras", "antes": "Una sola noche",
+     "titulo": "Solo en Año Nuevo",
+     "items": [
+       {"num": "35", "txt": "personas se quemaron en Antioquia solo en las celebraciones de Año Nuevo de la temporada pasada.", "f": "Gobernación de Antioquia, vía Asuntos Legales, 2 de enero de 2026"}
+     ]},
+    {"tipo": "comparacion", "antes": "No tenían la pólvora en la mano",
+     "titulo": "Se quemaron mirando",
+     "filas": [["Medellín, temporada pasada", "43,9 %", true], ["Colombia, este año al 6 de dic.", "46,6 %", false]],
+     "nota": "Casi la mitad de los quemados no manipulaba la pólvora: estaban mirando o pasaban cerca. Salir a ver no es estar a salvo.",
+     "f": "Medellín: Secretaría de Salud, vía Publimetro. Colombia: INS, corte del 6 de diciembre de 2026, vía Blu Radio."},
+    {"tipo": "cifras", "antes": "Los niños",
+     "titulo": "Uno de cada tres",
+     "items": [
+       {"num": "35 %", "txt": "de los quemados de Medellín en la temporada pasada eran menores de edad: 29 de 82.", "f": "Gobernación y Secretaría de Salud, validado por el INS, vía Minuto30"},
+       {"num": "30", "txt": "menores entre los 101 lesionados del país al 6 de diciembre de este año.", "f": "INS, vía Blu Radio"}
+     ]},
+    {"tipo": "cierre", "titulo": "Lo que pedimos",
+     "puntos": [
+       "Que el control no se afloje después de Velitas.",
+       "Que llegue también a los municipios, no solo a Medellín.",
+       "Y a las familias: no salgamos a mirar, y menos con los niños."
+     ],
+     "pregunta": "¿En tu cuadra sonó más o menos pólvora este año?"}
+  ],
+  "fuentes": [
+    {"t": "Publimetro, 1 de diciembre de 2026: Medellín, temporada 2025-2026", "u": "https://www.publimetro.co/medellin/2026/12/01/estaba-en-el-balcon-de-su-casa-y-termino-quemado-por-un-volador-en-plena-alborada-de-medellin/"},
+    {"t": "Publimetro, 1 de diciembre de 2026: Colombia, temporada 2025-2026 (INS)", "u": "https://www.publimetro.co/noticias/2026/12/01/primer-balance-de-polvora-en-colombia-deja-26-quemados-11-son-menores-y-casi-todos-eran-espectadores/"},
+    {"t": "Asuntos Legales, 2 de enero de 2026: Antioquia y Año Nuevo (Gobernación)", "u": "https://www.asuntoslegales.com.co/actualidad/antioquia-lidera-el-numero-de-quemados-por-el-uso-de-polvora-4299633"},
+    {"t": "Blu Radio: INS, corte del 6 de diciembre de 2026", "u": "https://www.bluradio.com/salud/ins-reporta-mas-de-100-lesionados-por-polvora-y-advierte-sobre-riesgos-durante-el-dia-de-las-velitas-rg10"},
+    {"t": "Minuto30: menores quemados en Medellín, temporada pasada", "u": "https://www.minuto30.com/polvora-medellin-llamado-fico/1727781/"}
+  ]
+}

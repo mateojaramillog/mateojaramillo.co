@@ -1,0 +1,20 @@
+# Carruseles del sitio
+
+Cada video (reel) tiene su carrusel: 6 láminas de 1080 x 1350 con cifras del mismo tema que el video no alcanzó a contar. Se publican en la sección «Carruseles» de mateojaramillo.co, donde la gente las puede ver y descargar. Si además se suben a Instagram o TikTok se decide aparte.
+
+## Cómo se arma uno
+
+1. Crear la carpeta `carruseles/AAAA-MM-DD-tema/` (fecha en que se publica el carrusel).
+2. Escribir `carrusel.json` copiando la estructura de `carruseles/2026-12-09-polvora/carrusel.json`:
+   - `id` (igual al nombre de la carpeta), `fecha` en palabras, `titulo`, `resumen` de una línea, `video` (código del reel en Instagram, si ya está publicado; si no, cadena vacía), `acento` (rojo, verde o amarillo) y `fuentes` con título y enlace real.
+   - `laminas`: una portada, de tres a cuatro láminas de cifras o comparaciones y un cierre con lo que pedimos y una pregunta para comentar. Los tipos y sus campos están al comienzo de `render.py`.
+3. Correr `python3 herramientas/carrusel/render.py carruseles/AAAA-MM-DD-tema/carrusel.json`. Eso crea 01.png a 06.png y carrusel.pdf, sin metadatos.
+4. Mirar las láminas (que nada se salga ni se corte) y agregar la entrada a `CARR` en index.html, justo debajo de `/* === NUEVO CARRUSEL AQUÍ === */`, con los campos id, fecha, titulo, resumen, video, fuentes y n (número de láminas).
+
+## Reglas
+
+- Solo cifras verificadas, cada una con su fuente en la lámina y con enlace en `fuentes`. Nada de cifras pendientes o que se contradigan entre fuentes sin decirlo.
+- Cuidado con el lenguaje: un conteo no es una tasa, «el que más subió» no es «el más caro», y todo promedio dice qué se promedia.
+- Sitio personal: nada de partidos, logos de partido ni la palabra candidato.
+- Ni nombres ni fotos de menores o de víctimas. En suicidio, nunca método ni lugar; en consumo, nunca nombres de colegios.
+- Español colombiano, voseo al lector, sin rayas largas, punto medio ni comillas curvas.

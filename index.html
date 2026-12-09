@@ -69,7 +69,8 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 <header class="top"><div class="in">
   <a class="marca" href="#inicio">Mateo Jaramillo<span>MJ</span></a>
   <nav class="nav" aria-label="Secciones">
-    <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="#contacto">Recibila en WhatsApp</a>
+    <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a>
+      <a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="#contacto">Recibila en WhatsApp</a>
   </nav>
 </div></header>
 
@@ -280,6 +281,32 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
     <div class="car" id="car" tabindex="0" aria-label="Videos"></div>
     <div class="car-n"><button class="mini" id="carP" aria-label="Videos anteriores">Anterior</button><button class="mini" id="carS" aria-label="Más videos">Siguiente</button></div>
   </div>
+</div></section>
+
+<style>
+#carruseles{background:var(--card)}
+.cr{border-top:3px solid var(--ink);padding-top:18px;margin-top:8px}
+.cr+.cr{margin-top:34px}
+.cr h3{font:400 clamp(26px,3.4vw,38px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:4px 0 8px}
+.cr time{font-weight:700;font-size:13px;color:var(--ink2)}
+.cr .res{color:var(--ink2);max-width:640px;margin-bottom:14px}
+.lams{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
+.lam{flex:0 0 min(78%,340px);scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
+.lam img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 8px 22px -12px rgba(0,0,0,.45)}
+.lam a{font-weight:700;font-size:13px;color:var(--ink);text-decoration:underline}
+.cr-acc{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 8px}
+.cr details summary{cursor:pointer;font-weight:700;font-size:14px}
+.cr details ul{margin:8px 0 0 18px;font-size:14px;line-height:1.5}
+.cr details a{color:var(--ink)}
+.cr-mas{margin-top:22px}
+</style>
+<section class="band" id="carruseles"><div class="in">
+  <div class="sec-t">
+    <span class="fr am sm">Carruseles</span>
+    <p class="lead">Cada video tiene su carrusel con más cifras del tema. Miralo acá, descargalo y compartilo: todas las láminas llevan su fuente.</p>
+  </div>
+  <div id="crs"></div>
+  <button class="mini cr-mas" id="crMas" hidden>Ver carruseles anteriores</button>
 </div></section>
 
 <style>
@@ -619,6 +646,16 @@ try{const n=new Date(1988,9,11),h=new Date();let e=h.getFullYear()-n.getFullYear
 const abreCarta=()=>{if(location.hash==='#carta'){const d=document.getElementById('cartaMas');if(d)d.open=true}};
 document.querySelectorAll('a[href="#carta"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('cartaMas');if(d)d.open=true}));
 abreCarta();
+/* Carruseles: cada objeto sale de carruseles/<id>/carrusel.json; el más reciente va de primero */
+const CARR=[
+/* === NUEVO CARRUSEL AQUÍ === */
+{"id": "2026-12-09-polvora", "fecha": "9 de diciembre de 2026", "titulo": "Velitas ya pasó, lo más peligroso de la pólvora viene ahora", "resumen": "Lo que dejó la temporada pasada, quiénes se queman aunque no tengan la pólvora en la mano y qué pasa en Año Nuevo.", "video": "DgtDbL2J9d2", "fuentes": [{"t": "Publimetro, 1 de diciembre de 2026: Medellín, temporada 2025-2026", "u": "https://www.publimetro.co/medellin/2026/12/01/estaba-en-el-balcon-de-su-casa-y-termino-quemado-por-un-volador-en-plena-alborada-de-medellin/"}, {"t": "Publimetro, 1 de diciembre de 2026: Colombia, temporada 2025-2026 (INS)", "u": "https://www.publimetro.co/noticias/2026/12/01/primer-balance-de-polvora-en-colombia-deja-26-quemados-11-son-menores-y-casi-todos-eran-espectadores/"}, {"t": "Asuntos Legales, 2 de enero de 2026: Antioquia y Año Nuevo (Gobernación)", "u": "https://www.asuntoslegales.com.co/actualidad/antioquia-lidera-el-numero-de-quemados-por-el-uso-de-polvora-4299633"}, {"t": "Blu Radio: INS, corte del 6 de diciembre de 2026", "u": "https://www.bluradio.com/salud/ins-reporta-mas-de-100-lesionados-por-polvora-y-advierte-sobre-riesgos-durante-el-dia-de-las-velitas-rg10"}, {"t": "Minuto30: menores quemados en Medellín, temporada pasada", "u": "https://www.minuto30.com/polvora-medellin-llamado-fico/1727781/"}], "n": 6},
+];
+(()=>{const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const w=document.getElementById('crs'),mas=document.getElementById('crMas');let todos=false;
+const una=c=>{const r='carruseles/'+c.id+'/';const L=[];for(let i=1;i<=c.n;i++){const f=String(i).padStart(2,'0')+'.png';L.push(`<div class="lam"><img src="${r+f}" alt="Lámina ${i} de ${c.n}: ${esc(c.titulo)}" loading="lazy"><a href="${r+f}" download="${esc(c.id)}-${f}">Descargar lámina ${i}</a></div>`)}
+ return `<article class="cr"><time>${esc(c.fecha)}</time><h3>${esc(c.titulo)}</h3><p class="res">${esc(c.resumen)}</p><div class="lams">${L.join('')}</div><div class="cr-acc"><a class="btn am" href="${r}carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn cl" href="https://www.instagram.com/jaramillomateo_/reel/${esc(c.video)}/">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details></article>`};
+const pinta=()=>{w.innerHTML=(todos?CARR:CARR.slice(0,1)).map(una).join('');mas.hidden=todos||CARR.length<2};
+mas.onclick=()=>{todos=true;pinta()};pinta();})();
 </script>
 </body>
 </html>
