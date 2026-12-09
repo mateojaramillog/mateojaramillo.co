@@ -1,0 +1,100 @@
+{
+ "id": "2026-12-03-drogas",
+ "fecha": "3 de diciembre de 2026",
+ "titulo": "1 de cada 4 probó su primera droga ilegal con 13 años o menos",
+ "resumen": "Cómo empieza el consumo en el colegio y cómo llega la ciudad cuando ya es tarde.",
+ "video": "DgdTyonpAuQ",
+ "acento": "rojo",
+ "laminas": [
+  {
+   "tipo": "portada",
+   "antes": "Consumo en Antioquia",
+   "titulo": [
+    "1 de cada 4",
+    "probó su primera droga ilegal",
+    "con 13 años o menos"
+   ],
+   "bajo": "Trece años es sexto o séptimo grado. Deslizá: cómo empieza y dónde termina."
+  },
+  {
+   "tipo": "cifras",
+   "antes": "Un salón cualquiera de sexto",
+   "titulo": "Empieza en el colegio",
+   "items": [
+    {
+     "num": "7 de 10",
+     "txt": "hombres que llegan a tratamiento en Medellín empezaron a consumir entre los 12 y los 17 años (68,2 %). En las mujeres, 61,7 %.",
+     "f": "SUICAD 2023, Alcaldía de Medellín"
+    }
+   ]
+  },
+  {
+   "tipo": "cifras",
+   "antes": "Así empieza",
+   "titulo": "Primero el trago y el vapeador",
+   "items": [
+    {
+     "num": "13,4",
+     "txt": "años: edad promedio del primer trago en escolares de Colombia (2022).",
+     "f": "Estudio Nacional de Consumo en Población Escolar 2022"
+    },
+    {
+     "num": "40 %",
+     "txt": "de los estudiantes de Medellín usó vapeador; empiezan hacia los 14.",
+     "f": "Secretaría de Salud de Medellín"
+    },
+    {
+     "num": "15,3",
+     "txt": "años: edad promedio de la primera droga ilegal en Antioquia.",
+     "f": "Escuela contra la Drogadicción, Gobernación de Antioquia"
+    }
+   ]
+  },
+  {
+   "tipo": "comparacion",
+   "antes": "Y la ciudad llega tarde",
+   "titulo": "Atenciones por drogas",
+   "filas": [
+    [
+     "2012",
+     "7.030",
+     false
+    ],
+    [
+     "2022",
+     "15.040",
+     true
+    ]
+   ],
+   "nota": "Las atenciones por trastornos mentales asociados a drogas se duplicaron en diez años. Y en 2026 las intoxicaciones subieron 18 % (de 505 a 596), la mayoría en la casa.",
+   "f": "RIPS, Secretaría de Salud de Medellín; intoxicaciones: Secretaría de Salud, julio de 2026."
+  },
+  {
+   "tipo": "cierre",
+   "titulo": "Propongo",
+   "puntos": [
+    "Prevención desde sexto, no desde once.",
+    "Volver a medir el consumo por comuna: el último estudio con ese detalle es de 2019.",
+    "Si necesitás ayuda: Línea Amiga 106 o (604) 444 44 48, gratis, las 24 horas."
+   ],
+   "pregunta": "Papá, mamá, profe: ¿a qué edad vio el primer caso cerca? Cuéntelo sin nombres."
+  }
+ ],
+ "fuentes": [
+  {
+   "t": "Escuela contra la Drogadicción, Gobernación de Antioquia, estudio departamental publicado en mayo de 2022"
+  },
+  {
+   "t": "SUICAD 2023, Alcaldía de Medellín"
+  },
+  {
+   "t": "Estudio Nacional de Consumo en Población Escolar, Colombia 2022"
+  },
+  {
+   "t": "Secretaría de Salud de Medellín: vapeadores, atenciones (RIPS) e intoxicaciones de 2026"
+  },
+  {
+   "t": "Estudio de Salud Mental Medellín 2019, Universidad CES y Alcaldía"
+  }
+ ]
+}

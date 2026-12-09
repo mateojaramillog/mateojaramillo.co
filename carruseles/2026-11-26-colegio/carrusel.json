@@ -1,0 +1,14 @@
+{
+ "id":"2026-11-26-colegio","fecha":"26 de noviembre de 2026",
+ "titulo":"De 100 niños que entran a primero, 70 terminan el colegio",
+ "resumen":"Dónde se van quedando los jóvenes de Medellín, del colegio a la universidad y al trabajo.",
+ "video":"","acento":"verde",
+ "laminas":[
+  {"tipo":"portada","antes":"Educación en Medellín","titulo":["De 100 niños","que entran a primero,","70 terminan el colegio"],"bajo":"Pensá en un salón de primero de 40 niños: 12 no van a llegar a once."},
+  {"tipo":"cifras","antes":"En el colegio","titulo":"Se van quedando","items":[{"num":"86","txt":"de cada 100 llegan a sexto.","f":"Medellín Cómo Vamos, ICV 2026"},{"num":"70","txt":"de cada 100 llegan a once.","f":"Medellín Cómo Vamos, ICV 2026"}]},
+  {"tipo":"comparacion","antes":"Bachilleres de 2025","titulo":"Menos de la mitad sigue","filas":[["Se graduaron","23.535",false],["Entraron a educación superior","11.820",true]],"nota":"El 49 % siguió estudiando al año siguiente.","f":"Medellín Cómo Vamos, ICV 2026, con datos del SNIES."},
+  {"tipo":"cifras","antes":"Después del colegio","titulo":"El camino al trabajo se cierra","items":[{"num":"57.550","txt":"estudiantes de técnico y tecnólogo en 2025; en 2015 eran 77.446.","f":"Medellín Cómo Vamos, ICV 2026"},{"num":"153.074","txt":"jóvenes ni estudian ni trabajan, casi uno de cada cinco, a julio de 2026.","f":"Medellín Cómo Vamos, ICV 2026, con datos del DANE"},{"num":"15,4 %","txt":"de desempleo juvenil; antes era 13,3 %.","f":"Medellín Cómo Vamos, ICV 2026, con datos del DANE"}]},
+  {"tipo":"cierre","titulo":"La deserción bajó. Ahora pedimos","puntos":["Seguimiento a cada joven en sexto y séptimo, que es donde más se van.","Más cupos técnicos y tecnológicos amarrados a empleos de verdad."],"pregunta":"¿Cuántos de tu salón no siguieron estudiando?"}
+ ],
+ "fuentes":[{"t":"Medellín Cómo Vamos, Informe de Calidad de Vida 2026 (diapositivas 27, 28, 31, 32 y 33), con datos del SNIES y del DANE"}]
+}

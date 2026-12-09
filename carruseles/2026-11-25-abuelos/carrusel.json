@@ -1,0 +1,14 @@
+{
+ "id":"2026-11-25-abuelos","fecha":"25 de noviembre de 2026",
+ "titulo":"Medellín ya tiene casi tantos abuelos como niños",
+ "resumen":"Cuántas personas mayores hay, cuántas habrá en 2035 y cuántos cupos de cuidado tiene hoy la ciudad.",
+ "video":"","acento":"verde",
+ "laminas":[
+  {"tipo":"portada","antes":"Una ciudad que envejece","titulo":["Por cada 100 niños","hay casi 100","mayores de 60"],"bajo":"En 1985 eran 23. Hoy son 99,6. Deslizá para ver qué tan preparados estamos."},
+  {"tipo":"cifras","antes":"El domingo en la mesa","titulo":"Casi tantos abuelos como nietos","items":[{"num":"492.000","txt":"personas mayores de 60 viven hoy en Medellín, casi cinco veces más que en 1985.","f":"El Colombiano, 4 de abril de 2026"}]},
+  {"tipo":"comparacion","antes":"Proyección para 2035","titulo":"Lo que viene","filas":[["Mayores de 60","22 %",true],["Niños menores de 15","14 %",false]],"nota":"En diez años, las personas mayores serán una parte más grande de la ciudad que los niños.","f":"Proyección de Medellín Cómo Vamos, vía El Colombiano."},
+  {"tipo":"cifras","antes":"Cuidado","titulo":"Centros Vida","items":[{"num":"2.860","txt":"cupos tienen este año los Centros Vida para casi medio millón de personas mayores.","f":"Alcaldía de Medellín"},{"num":"1 de 172","txt":"Un cupo por cada 172 personas mayores de 60.","f":"Cálculo propio con las cifras anteriores"}]},
+  {"tipo":"cierre","titulo":"Necesitamos un plan con metas y fecha","puntos":["Cuidado cerca de la casa.","Aceras por las que se pueda caminar sin correr peligro.","Salud en el barrio."],"pregunta":"¿Quién cuida a los abuelos en tu familia: vos, tus hermanos o nadie?"}
+ ],
+ "fuentes":[{"t":"El Colombiano, 4 de abril de 2026: envejecimiento en Medellín"},{"t":"Medellín Cómo Vamos: proyección de población a 2035"},{"t":"Alcaldía de Medellín: cupos de Centros Vida 2026"}]
+}

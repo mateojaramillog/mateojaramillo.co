@@ -38,7 +38,7 @@ h2{font-size:92px;margin-bottom:50px}
 .solo .n{font-size:260px;min-width:0}.solo{flex-direction:column;gap:10px}.solo .t{font-size:44px}
 .it{display:flex;gap:34px;align-items:flex-start;padding:30px 0;border-top:4px solid #16181C}
 .it:last-child{border-bottom:4px solid #16181C}
-.n{white-space:nowrap;font-family:Anton,sans-serif;font-size:132px;line-height:.95;color:var(--a);min-width:300px}
+.n{white-space:nowrap;font-family:Anton,sans-serif;font-size:132px;line-height:.95;color:var(--a);min-width:250px;flex-shrink:0}
 .t{font-size:36px;line-height:1.33;font-weight:600;padding-top:8px}
 .t small{display:block;font-size:22px;font-weight:500;color:#4A4F57;margin-top:10px}
 .fila{display:flex;justify-content:space-between;align-items:center;font-size:40px;font-weight:700;padding:26px 34px;margin-bottom:14px;background:#fff}
@@ -97,6 +97,10 @@ def main(ruta):
             doc = f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body style="--a:{a};--a2:{a2}"><div class="top"></div>{lamina(l, i, len(L))}</body></html>'
             pg.set_content(doc)
             pg.evaluate("document.fonts.ready")
+            # Ajustar renglones de portada y números grandes para que nada se salga
+            pg.evaluate("""()=>{const W=900;document.querySelectorAll('.fr').forEach(e=>{let f=parseFloat(getComputedStyle(e).fontSize);while(e.getBoundingClientRect().width>W&&f>40){f-=2;e.style.fontSize=f+'px'}});
+            document.querySelectorAll('.it').forEach(it=>{const n=it.querySelector('.n');let f=parseFloat(getComputedStyle(n).fontSize);while(n.scrollWidth>520&&f>60){f-=4;n.style.fontSize=f+'px'}});
+            const w=document.querySelector('.wrap');if(w){let k=1;while(w.scrollHeight>w.clientHeight+2&&k>0.7){k-=0.04;w.style.zoom=k}}}""")
             pg.wait_for_timeout(250)
             f = salida / f"{i:02d}.png"
             pg.screenshot(path=str(f))
