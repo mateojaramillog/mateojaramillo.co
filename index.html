@@ -49,6 +49,10 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 .carta-mas .ce,.carta-mas[open] .ab{display:none}
 .carta-mas[open] .ce{display:inline}
 .carta-mas[open] summary{margin-bottom:14px}
+.afondo{margin:0 0 26px}.af-t{font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin-bottom:8px}
+.af{display:block;max-width:640px;background:var(--card);border:2px solid var(--negro);border-left:10px solid var(--verde);border-radius:6px;padding:14px 18px;text-decoration:none;color:var(--ink)}
+.af b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}.af span{font-size:14.5px;color:var(--ink2)}.af:hover b{color:var(--verde2)}
+.af-m{font-size:14px;margin-top:10px}
 </style>
 </head>
 <body>
@@ -252,6 +256,11 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
     <span class="fr sm">Temas de ciudad</span>
     <p class="lead">Las cuentas completas de cada tema: el mismo indicador en Medellín, en Antioquia, en Colombia y en el mundo, qué mide, qué no mide y de dónde sale.</p>
   </div>
+  <div class="afondo">
+    <p class="af-t">Temas a fondo</p>
+    <a class="af" href="/temas/vivienda/"><b>Arriendos, casa propia y vivienda turística en Medellín</b><span>La versión larga de los videos, donde las fuentes no coinciden y lo que propongo.</span></a>
+    <p class="af-m"><a href="/como-trabajo/">Cómo trabajo los datos</a> | <a href="/correcciones/">Correcciones</a></p>
+  </div>
   <div class="t-ctrl">
     <div class="pil-bar" id="tBar" role="group" aria-label="Filtrar por tema" style="margin:0"></div>
     <label for="tBus" class="vh" style="position:absolute;left:-9999px">Buscar un tema</label>
@@ -431,7 +440,7 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
 </style>
 <footer class="band pie"><div class="in">
   <div class="logo"><span>MJ</span></div>
-  <div><b>Mateo Jaramillo Gallego</b><p>Medellín, Antioquia · mateojaramillo.co</p></div>
+  <div><b>Mateo Jaramillo Gallego</b><p>Medellín, Antioquia | mateojaramillo.co | <a href="/como-trabajo/" style="color:#fff">Cómo trabajo</a> | <a href="/correcciones/" style="color:#fff">Correcciones</a></p></div>
   <div class="der"><p><button type="button" class="lnk" data-dlg style="color:#fff">Política de datos</button></p></div>
 </div></footer>
 
