@@ -43,6 +43,13 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 .lead{font-size:17px;color:var(--ink2);max-width:62ch;margin-top:10px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 .gi .gl{display:block;font-size:.75em;opacity:.75;margin-top:2px}
+.carta-intro{font-size:1.12em;line-height:1.5}
+.carta-mas summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:6px 0 4px;padding:11px 18px;border-radius:999px;background:var(--amarillo,#FFCC00);color:#16181C;font-weight:700}
+.carta-mas summary::-webkit-details-marker{display:none}
+.carta-mas summary small{font-weight:400;opacity:.8}
+.carta-mas .ce,.carta-mas[open] .ab{display:none}
+.carta-mas[open] .ce{display:inline}
+.carta-mas[open] summary{margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -125,7 +132,9 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 <section class="band" id="carta"><div class="in">
   <article class="carta">
     <h2>Una invitación</h2>
-    <p>Les escribo como lo que soy: un medellinense de 37 años, papá de dos niñas, que ha pasado casi toda su vida profesional en la calle, escuchando a la gente de los barrios, buscando soluciones que a veces funcionaron y a veces no, y aprendiendo, sobre todo, que a esta ciudad le sobran diagnósticos y le falta un acuerdo.</p>
+    <p class="carta-intro">A Medellín le sobran diagnósticos y le falta un acuerdo. Te propongo uno sencillo, de cinco puntos tan básicos que nadie, de ningún partido, pueda decir que está en contra.</p>
+    <details class="carta-mas" id="cartaMas"><summary><span class="ab">Leer la carta completa</span><span class="ce">Cerrar la carta</span> <small>(3 minutos)</small></summary>
+    <p>Les escribo como lo que soy: un medellinense de <span id="edad">38</span> años, papá de dos niñas, que ha pasado casi toda su vida profesional en la calle, escuchando a la gente de los barrios, buscando soluciones que a veces funcionaron y a veces no, y aprendiendo, sobre todo, que a esta ciudad le sobran diagnósticos y le falta un acuerdo.</p>
     <p>Cada tanto alguien en Medellín propone un acuerdo sobre lo fundamental; la frase es vieja y prestada, y casi siempre termina igual, pues se queda en un salón con las mismas personas de siempre y al día siguiente seguimos igual de divididos. Yo quiero proponer otro, uno que baje de la sala de juntas a la cocina, ya que en nuestras casas, cuando nos sentamos a repartir la vida, nadie pregunta por quién votó el otro, qué religión tiene ni a quién quiere; lo que se acuerda es quién lava los platos, quién saca la basura, quién cocina y a qué hora se apaga la música.</p>
     <p>Medellín es nuestra otra casa, con una diferencia que lo cambia todo: esta casa no la escogimos, y a la gente con la que la compartimos tampoco. Ahora bien, si el acuerdo es tan sencillo, ¿por qué nos cuesta tanto? Mi respuesta es que hace décadas los gobiernos no se ocupan de lavar los platos; se ocupan de dejar un legado, una obra grande y costosa con una placa que lleve su nombre, mientras lo de todos los días sigue esperando.</p>
     <p>A mi generación no le tocó la Tacita de Plata, ni la bonanza textil, ni el letrero de Coltejer prendido; tampoco le tocó la ciudad de las bombas ni el miedo de no poder salir a la esquina. De esas dos historias vivimos, una para enorgullecernos y otra para asustarnos, y ninguna de las dos es la nuestra. Lo que sí nos tocó es una ciudad al límite: al límite las vías, el relleno sanitario y la vivienda (hoy 45 de cada 100 familias de Medellín pagan arriendo), y al límite las laderas que, en cada temporada de lluvias, nos vuelven a poner a contar damnificados.</p>
@@ -143,6 +152,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
     <div class="firma"><span class="mano">Mateo</span><b>Mateo Jaramillo Gallego</b></div>
     <div class="carta-acc"><a class="btn neg" href="#contacto">Contame qué pasa en tu barrio</a><a class="btn cl" href="#pildora">Leer la píldora de hoy</a></div>
     <p class="nota-f">Cifra de arriendo: Alcaldía de Medellín, Encuesta de Calidad de Vida 2025.</p>
+    </details>
   </article>
 </div></section>
 
@@ -604,6 +614,11 @@ envia('fBa','baMsg',['baLug','baTxt'],'baOk');
 const dlg=document.getElementById('dlg');
 document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}});
 }
+/* Edad y carta */
+try{const n=new Date(1988,9,11),h=new Date();let e=h.getFullYear()-n.getFullYear();if(h<new Date(h.getFullYear(),9,11))e--;document.getElementById('edad').textContent=e}catch(err){}
+const abreCarta=()=>{if(location.hash==='#carta'){const d=document.getElementById('cartaMas');if(d)d.open=true}};
+document.querySelectorAll('a[href="#carta"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('cartaMas');if(d)d.open=true}));
+abreCarta();
 </script>
 </body>
 </html>
