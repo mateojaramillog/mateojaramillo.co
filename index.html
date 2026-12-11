@@ -718,9 +718,12 @@ const CARR=[
 ];
 (()=>{const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const w=document.getElementById('crs'),mas=document.getElementById('crMas');let todos=false;
 const una=c=>{const r='carruseles/'+c.id+'/';const L=[];for(let i=1;i<=c.n;i++){const f=String(i).padStart(2,'0')+'.'+(c.ext||'png');L.push(`<div class="lam"><img src="${r+f}" alt="Lámina ${i} de ${c.n}: ${esc(c.titulo)}" loading="lazy"><a href="${r+f}" download="${esc(c.id)}-${f}">Descargar lámina ${i}</a></div>`)}
- return `<article class="cr"><time>${esc(c.fecha)}</time><h3>${esc(c.titulo)}</h3><p class="res">${esc(c.resumen)}</p><div class="lams">${L.join('')}</div><div class="cr-acc"><a class="btn am" href="${r}carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn cl" href="https://www.instagram.com/jaramillomateo_/reel/${esc(c.video)}/">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details></article>`};
+ return `<article class="cr" id="c-${esc(c.id)}"><time>${esc(c.fecha)}</time><h3>${esc(c.titulo)}</h3><p class="res">${esc(c.resumen)}</p><div class="lams">${L.join('')}</div><div class="cr-acc"><a class="btn am" href="${r}carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn cl" href="https://www.instagram.com/jaramillomateo_/reel/${esc(c.video)}/">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details></article>`};
 const pinta=()=>{w.innerHTML=(todos?CARR:CARR.slice(0,1)).map(una).join('');const mw=document.getElementById('crMasW');mw.hidden=todos||CARR.length<2;document.getElementById('crN').textContent=CARR.length-1};
-mas.onclick=()=>{todos=true;pinta()};pinta();})();
+mas.onclick=()=>{todos=true;pinta()};
+/* Enlace directo a un carrusel (por ejemplo mateojaramillo.co/motos lleva a #c-2026-12-10-motos): se muestran todos y se baja hasta ese */
+const ve=()=>{const h=decodeURIComponent(location.hash||'');if(h.indexOf('#c-')!==0)return;if(!CARR.some(c=>'#c-'+c.id===h))return;todos=true;pinta();const el=document.getElementById(h.slice(1));if(el){setTimeout(()=>el.scrollIntoView({block:'start'}),60);if(document.readyState!=='complete')window.addEventListener('load',()=>el.scrollIntoView({block:'start'}),{once:true})}};
+window.addEventListener('hashchange',ve);pinta();ve();})();
 </script>
 <style>
 /* Secciones delimitadas */
