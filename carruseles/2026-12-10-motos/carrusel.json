@@ -1,0 +1,46 @@
+{
+  "id": "2026-12-10-motos",
+  "fecha": "10 de diciembre de 2026",
+  "titulo": "En Medellín se roban 13 motos al día",
+  "resumen": "Cómo se las roban, en qué comunas, a dónde van a parar y por qué casi nadie responde por ellas.",
+  "video": "DgyZPNbpCH1",
+  "acento": "rojo",
+  "laminas": [
+    {"tipo": "portada", "antes": "Hurto de motos en Medellín",
+     "titulo": ["Se roban", "13 motos", "al día"],
+     "bajo": "Y al ladrón le toma 23 segundos llevarse la tuya. Van 4.362 denuncias entre el 1 de enero y el 27 de noviembre de 2026."},
+    {"tipo": "cifras", "antes": "Así se las roban", "titulo": "Sin que nadie lo note",
+     "items": [
+       {"num": "79 %", "txt": "por halado: la moto estaba parqueada y el dueño no estaba.", "f": "Secretaría de Seguridad de Medellín, balance semana 48 (corte 27 nov. 2026)"},
+       {"num": "75 %", "txt": "de los robos pasan de noche o de madrugada, y más de la mitad de los ladrones llega caminando.", "f": "Alcaldía de Medellín, 12 de mayo de 2026"},
+       {"num": "93 %", "txt": "de las motos robadas no tenía ninguna marca ni protección.", "f": "Alcaldía de Medellín, 12 de mayo de 2026"}
+     ]},
+    {"tipo": "comparacion", "antes": "Denuncias por comuna, 1 ene. a 27 nov. de 2026", "titulo": "Dónde más se las roban",
+     "filas": [["Robledo", "416", true], ["La Candelaria", "415", false], ["Belén", "287", false], ["Castilla", "279", false]],
+     "nota": "Siguen Aranjuez (271) y Buenos Aires (270). Y mientras en casi toda la ciudad baja, en Belén sube 13 % y en Guayabal 16 %.",
+     "f": "Secretaría de Seguridad de Medellín, balance semana 48, tabla de hurto de motos por comuna."},
+    {"tipo": "cifras", "antes": "A dónde van a parar", "titulo": "Desarmadas o lejos",
+     "items": [
+       {"num": "+2.000", "txt": "piezas y 24 motores robados aparecieron en un solo taller del Doce de Octubre. Las piezas terminan en talleres, como si fueran de motos chocadas.", "f": "Blu Radio y El Colombiano, enero de 2026"},
+       {"num": "Urabá", "txt": "otras salen de noche por la vía a Urabá, a municipios como Santa Fe de Antioquia, Dabeiba, Mutatá, Apartadó o Turbo, donde las usan grupos armados.", "f": "El Colombiano, con Policía de Antioquia y el colectivo Motos Robadas y Encontradas (agosto de 2025)"}
+     ]},
+    {"tipo": "comparacion", "antes": "1 de enero a 27 de noviembre, 2025 frente a 2026", "titulo": "Bajó el robo, bajaron más las capturas",
+     "filas": [["Denuncias", "5.074 → 4.362", false], ["Motos recuperadas", "1.746 → 1.739", false], ["Capturas", "159 → 125", true]],
+     "nota": "Las denuncias bajaron 14 % y eso hay que reconocerlo. Las capturas bajaron 21 %. Las motos recuperadas pueden ser de otros años o de otros municipios.",
+     "f": "Secretaría de Seguridad de Medellín, balance semana 48 (corte 27 nov. 2026)."},
+    {"tipo": "cierre", "titulo": "Lo que pedimos",
+     "puntos": [
+       "Que digan a dónde llegan las motos que se recuperan: cuántas desarmadas, cuántas gemeleadas y cuántas por fuera del Valle de Aburrá.",
+       "Que la Fiscalía diga cuántos casos de robo de motos y de venta de piezas robadas terminan en condena."
+     ],
+     "pregunta": "¿A vos o a alguien de tu casa le robaron la moto? ¿La recuperaron?"}
+  ],
+  "fuentes": [
+    {"t": "Secretaría de Seguridad de Medellín, balance delictivo y operativo semana 48 (corte 27 de noviembre de 2026)", "u": "https://www.medellin.gov.co/es/wp-content/uploads/2026/11/Balance-delictivo-y-operativo-semana-48-2026.pdf"},
+    {"t": "Alcaldía de Medellín, 12 de mayo de 2026: 23 segundos, noche o madrugada, a pie y sin marcas", "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/el-hurto-de-motos-en-medellin-bajo-casi-un-60-gracias-a-inteligencia-tecnologia-y-presencia-institucional/"},
+    {"t": "Blu Radio, enero de 2026: taller del Doce de Octubre", "u": "https://www.bluradio.com/regiones/antioquia/desmantelan-taller-clandestino-dedicado-al-hurto-y-despiece-de-motocicletas-en-medellin-rg10"},
+    {"t": "El Colombiano, enero de 2026: mercado de partes robadas", "u": "https://www.elcolombiano.com/medellin/mercado-venta-motos-partes-robadas-operacion-medellin-LH33076049"},
+    {"t": "Alcaldía de Medellín: red que legalizaba motos robadas con papeles falsos", "u": "https://www.medellin.gov.co/es/?p=484490"},
+    {"t": "El Colombiano, agosto de 2025: regalo con condición, vía a Urabá y grupos armados", "u": "https://www.elcolombiano.com/medellin/se-roban-1-de-cada-5-motos-para-el-clan-del-golfo-PL28673378"}
+  ]
+}
