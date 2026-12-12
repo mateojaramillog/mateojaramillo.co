@@ -1,0 +1,114 @@
+/* Marca personal de Mateo Jaramillo Gallego: paleta Noche de ciudad.
+   Anybody para titulares, Familjen Grotesk para el resto. Fuentes alojadas en el sitio.
+   Los nombres Anton, Montserrat, Source Serif 4 y Caveat se reasignan a las fuentes nuevas
+   para que las reglas anteriores tomen la marca sin reescribirlas. */
+@font-face{font-family:"Anybody";src:url(/fonts/anybody.woff2) format("woff2");font-weight:700 900;font-display:swap}
+@font-face{font-family:"Anton";src:url(/fonts/anybody.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Familjen Grotesk";src:url(/fonts/familjen.woff2) format("woff2");font-weight:400 700;font-display:swap}
+@font-face{font-family:"Montserrat";src:url(/fonts/familjen.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Serif 4";src:url(/fonts/familjen.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Caveat";src:url(/fonts/familjen.woff2) format("woff2");font-weight:100 900;font-display:swap}
+
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;
+  --bg:#0E1A2B;--card:#16263C;--ink:#EEF2F7;--ink2:#C3CDDA;--line:#26384F;
+  --verde:#1B2B42;--verde2:#C6F432;--amarillo:#C6F432;--rojo:#FF7A45;--negro:#0A1422;
+  --lima:#C6F432;--noche:#0E1A2B;--tenue:#9FB0C6}
+body{background:var(--bg);color:var(--ink)}
+body::before{display:none}
+a{color:var(--lima)}
+.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:var(--lima)}
+
+/* Encabezado */
+.top{background:color-mix(in srgb,var(--noche) 94%,transparent);border-bottom-color:var(--line)}
+.marca{display:flex;align-items:center}
+.marca img{display:block;height:46px;width:auto}
+.nav a{color:var(--ink)}
+.nav a:hover{background:var(--card)}
+.nav a.wa,.top nav a.wa{background:var(--lima);color:var(--noche);border-radius:6px}
+.top nav a{color:var(--ink)}
+
+/* Titulares: Anybody angosta, sin giros */
+.fr{font-stretch:62%;font-weight:900;transform:none;box-shadow:none;background:var(--lima);color:var(--noche)}
+.fr.am{background:var(--lima);color:var(--noche);transform:none}
+.fr.ve{background:var(--card);color:var(--ink);transform:none}
+.fr.bl{background:var(--ink);color:var(--noche);transform:none}
+h1,h2,h3{font-stretch:62%}
+.btn{border-radius:6px;border-color:var(--ink)}
+.btn.neg{background:var(--ink);color:var(--noche);border-color:var(--ink)}
+.btn.am{background:var(--lima);color:var(--noche);border-color:var(--lima)}
+.btn.cl{color:var(--ink);border-color:var(--ink)}
+
+/* Portada */
+.hero{background:var(--noche);color:var(--ink)}
+.hero::after{display:none}
+.h-tit{gap:0}
+.h-tit .ln{display:block;font:900 clamp(30px,4.6vw,60px)/.92 Anybody,"Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;color:var(--ink2)}
+.h-tit .med{position:relative;display:inline-block;font:900 clamp(76px,12vw,168px)/.9 Anybody,"Arial Narrow",sans-serif;font-stretch:62%;text-transform:uppercase;color:var(--ink);margin-top:.42em}
+.h-tit .med svg{position:absolute;left:-.03em;top:-.46em;width:.56em;height:.4em;overflow:visible}
+.h-txt{color:var(--ink2)}
+.h-btn .cl{color:var(--ink);border-color:var(--ink)}
+.pol{background:#fff;transform:rotate(2deg)}
+.pol .cinta{display:none}
+.pol .mano{color:var(--noche);font-weight:700;font-size:18px}
+.nota{background:var(--lima);color:var(--noche);transform:rotate(-3deg)}
+
+/* Secciones: fondos alternos, sin bordes gruesos */
+.band:not(.hero){border-top:1px solid var(--line)}
+#carta,#hoy,#temas,#quien,#contacto{background:var(--noche)}
+#pildora,#carruseles,#recorrido{background:var(--card)}
+#videos{background:var(--negro);color:var(--ink);border-top-color:var(--line)}
+#videos .lead{color:var(--ink2)}#videos .vid{color:var(--ink)}#videos .mini{color:var(--ink);border-color:var(--ink)}
+#temas{border-top:1px solid var(--line)}
+.carta{background:var(--card);transform:none;box-shadow:none}
+.carta::before{display:none}
+.carta-mas summary{background:var(--lima);color:var(--noche)}
+.lema{background:var(--lima);color:var(--noche);transform:none}
+.firma .mano{color:var(--lima)}
+
+/* Noticias */
+.hoy-mast{background:var(--negro);color:var(--ink);border-bottom-color:var(--lima)}
+.hoy-mast .hoy-f{color:var(--lima)}
+#hoy .hoy-h{border-bottom-color:var(--line)}
+#hoy .no{border-bottom-color:var(--line)}
+#hoy .no:hover b{color:var(--lima)}
+#hoy .no-t>span{color:var(--lima)}
+.no{background:var(--card);border-top-color:var(--lima)}
+.no-i{background:var(--card)}
+.no-i em{color:var(--lima)}
+
+/* Píldora, temas, tarjetas */
+.chip{background:var(--card);color:var(--ink);border-color:var(--line)}
+.chip[aria-pressed=true]{background:var(--lima);border-color:var(--lima);color:var(--noche)}
+.tj{background:var(--noche);box-shadow:none}
+.tj-vis.v{background:#1B2B42}
+.tj-vis.n{background:var(--negro)}
+.tj-vis.a{background:var(--lima);color:var(--noche)}
+.tj-vis.r{background:#5B7090}
+.tema{background:var(--lima);color:var(--noche)}
+.fi{background:var(--card)}
+.af{background:var(--card);border-color:var(--line);border-left:1px solid var(--line);color:var(--ink)}
+.af:hover b{color:var(--lima)}
+.mini.ok{background:var(--lima);border-color:var(--lima);color:var(--noche)}
+.esc div:first-child{background:#1B2B42;color:var(--ink)}
+
+/* Quién soy y contacto */
+#quien{color:var(--ink)}
+.quote{color:var(--ink);border-left-color:var(--lima)}
+.mom small{color:var(--lima)}
+.redes a{border-color:var(--line);color:var(--ink)}
+.form{background:var(--card)}
+.form input,.form select,.form textarea,.t-ctrl input{background:var(--noche);color:var(--ink);border-color:var(--line)}
+dialog{background:var(--card);color:var(--ink);border-color:var(--line)}
+.gi{background:var(--noche)}
+
+/* Pie */
+.pie{background:var(--negro);color:var(--ink);border-top:1px solid var(--line)}
+.logo{background:var(--noche);box-shadow:none;border:1px solid var(--line)}
+.logo img{width:56px;height:56px;display:block}
+.pie p{color:var(--ink2)}
+.pie b{color:var(--ink)}
+.pie a{color:var(--lima)}
+
+/* Páginas internas (temas a fondo, cómo trabajo, correcciones) */
+.art{color:var(--ink)}
+.miga{color:var(--ink2)}

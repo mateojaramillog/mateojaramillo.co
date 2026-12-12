@@ -16,9 +16,8 @@
 <meta property="og:locale" content="es_CO">
 <meta name="twitter:card" content="summary_large_image">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mateo Jaramillo Gallego","url":"https://mateojaramillo.co/","image":"https://mateojaramillo.co/img/hero.jpg","jobTitle":"Politólogo","homeLocation":{"@type":"Place","name":"Medellín, Antioquia, Colombia"},"sameAs":["https://www.instagram.com/jaramillomateo_/","https://www.tiktok.com/@jaramillomateo_","https://www.facebook.com/profile.php?id=61580214434905"]}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Caveat:wght@600&family=Montserrat:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 /* VOICE  occasion: sitio personal de alguien dedicado a lo público, cercano y serio a la vez
    IDEA   el feed de sus redes hecho página: papel arrugado, franjas de color apiladas, polaroid con cinta, notas a mano
@@ -77,7 +76,7 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
 @media(max-width:700px){.top .in{flex-wrap:wrap;gap:4px}.nav{margin-left:0;width:100%}}
 </style>
 <header class="top"><div class="in">
-  <a class="marca" href="#inicio">Mateo Jaramillo<span>MJ</span></a>
+  <a class="marca" href="#inicio"><img src="img/isologo.svg" alt="Mateo Jaramillo Gallego" width="117" height="46"></a>
   <nav class="nav" aria-label="Secciones">
     <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a>
       <a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Recibila en WhatsApp</a>
@@ -108,9 +107,9 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
   <div>
     <h1 class="h-tit">
       <span class="vh">Mateo Jaramillo Gallego: </span>
-      <span class="fr bl">Construyamos</span>
-      <span class="fr">la Medellín</span>
-      <span class="fr am">del presente</span>
+      <span class="ln">Construyamos la</span>
+      <span class="med"><svg viewBox="-9 -9 163 118" aria-hidden="true" focusable="false"><polyline points="0,100 34.9,43.75 57.6,78.1 90,0 145,100" fill="none" stroke="#C6F432" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/></svg>Medellín</span>
+      <span class="ln">del presente</span>
     </h1>
     <p class="h-txt">Soy Mateo Jaramillo, politólogo, papá de Emi y Gabi. Acá les cuento con datos lo que pasa en la ciudad y en el departamento, y lo que podemos hacer para cambiarlo.</p>
     <div class="h-btn">
@@ -450,7 +449,7 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
 @media(max-width:700px){.pie .in{grid-template-columns:auto minmax(0,1fr)}.pie .der{grid-column:1/-1}}
 </style>
 <footer class="band pie"><div class="in">
-  <div class="logo"><span>MJ</span></div>
+  <div class="logo"><img src="img/isotipo.svg" alt="" width="56" height="56"></div>
   <div><b>Mateo Jaramillo Gallego</b><p>Medellín, Antioquia | mateojaramillo.co | <a href="/como-trabajo/" style="color:#fff">Cómo trabajo</a> | <a href="/correcciones/" style="color:#fff">Correcciones</a></p></div>
   <div class="der"><p><button type="button" class="lnk" data-dlg style="color:#fff">Política de datos</button></p></div>
 </div></footer>
@@ -788,5 +787,6 @@ window.addEventListener('hashchange',ve);pinta();ve();})();
 
 </style>
 <script data-goatcounter="https://mateojaramillo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<link rel="stylesheet" href="/css/marca.css">
 </body>
 </html>
