@@ -1,0 +1,146 @@
+{
+  "id": "2026-12-14-trancon",
+  "fecha": "14 de diciembre de 2026",
+  "titulo": "153 horas al año en trancón",
+  "resumen": "Cuánto tiempo pierde Medellín en la hora pico, cómo queda frente a otras ciudades del mundo y cuántos vehículos más hay en la calle.",
+  "video": "Dg597jFB_u4",
+  "acento": "rojo",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Trancones en Medellín, 2025",
+      "titulo": [
+        "153 horas",
+        "al año",
+        "en trancón"
+      ],
+      "bajo": "Es lo que perdió en hora pico quien maneja en Medellín: 6 días y 9 horas del año, unos 40 minutos por cada día de trabajo."
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que mide TomTom",
+      "titulo": "Más del doble del mundo",
+      "items": [
+        {
+          "num": "66,9 %",
+          "txt": "fue la congestión promedio de Medellín en 2025; la del mundo fue 25 %. Un viaje se demora 67 % más que con la vía sola.",
+          "f": "TomTom Traffic Index 2025, vía El Colombiano (11 feb. 2026)"
+        },
+        {
+          "num": "11",
+          "txt": "es el puesto de Medellín entre las ciudades más congestionadas del mundo.",
+          "f": "TomTom Traffic Index 2025"
+        },
+        {
+          "num": "15,9",
+          "txt": "kilómetros por hora: a esa velocidad se movieron los carros en hora pico.",
+          "f": "TomTom Traffic Index 2025, vía El Colombiano"
+        }
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Horas perdidas en hora pico, 2025",
+      "titulo": "Más que en Londres o París",
+      "filas": [
+        [
+          "Bogotá",
+          "153",
+          false
+        ],
+        [
+          "Medellín",
+          "153",
+          true
+        ],
+        [
+          "Londres",
+          "141",
+          false
+        ],
+        [
+          "Nueva York",
+          "120",
+          false
+        ],
+        [
+          "París",
+          "109",
+          false
+        ]
+      ],
+      "nota": "Tokio perdió 100 y Madrid 98. Ciudad de México, 184: es la más congestionada del mundo.",
+      "f": "TomTom Traffic Index 2025, mismo método para todas las ciudades."
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Recorrer 10 kilómetros en Medellín",
+      "titulo": "La tarde es la peor",
+      "items": [
+        {
+          "num": "29 min",
+          "txt": "en promedio; 31 en la hora pico de la mañana.",
+          "f": "TomTom Traffic Index 2025, Medellín"
+        },
+        {
+          "num": "43 min",
+          "txt": "en la hora pico de la tarde, a la salida del trabajo.",
+          "f": "TomTom Traffic Index 2025, Medellín"
+        },
+        {
+          "num": "206 %",
+          "txt": "de congestión a las 5 de la tarde del jueves 4 de diciembre de 2025, el día más trancado del año. Octubre y diciembre fueron los peores meses.",
+          "f": "TomTom, vía El Colombiano (11 feb. 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Los vehículos no paran de llegar",
+      "titulo": "Cada vez más motos",
+      "items": [
+        {
+          "num": "2,6 mill.",
+          "txt": "de vehículos matriculados en el Valle de Aburrá en 2024; en 2000 eran 330.000. Subió 709 % en 24 años.",
+          "f": "Secretaría de Movilidad de Medellín, vía Telemedellín (23 ene. 2025)"
+        },
+        {
+          "num": "6 de 10",
+          "txt": "vehículos son motos (59,9 %). Hay 120 motos por cada mil habitantes; en 2000 eran 23.",
+          "f": "Encuesta Origen-Destino 2025 del Área Metropolitana, vía El Colombiano (16 jun. 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que la Secretaría de Movilidad diga cuánto le cuesta a Medellín el tiempo perdido en trancón. Hoy no hay una cifra pública para la ciudad.",
+        "Que el Metro y Movilidad digan cuántas rutas de bus todavía no están integradas con la Cívica."
+      ],
+      "pregunta": "¿Cuánto te demorás en llegar al trabajo?"
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "TomTom Traffic Index 2025: Medellín",
+      "u": "https://www.tomtom.com/traffic-index/city/medellin"
+    },
+    {
+      "t": "TomTom Traffic Index 2025: clasificación mundial",
+      "u": "https://tomtom.com/traffic-index/ranking"
+    },
+    {
+      "t": "El Colombiano, 11 de febrero de 2026: Medellín, puesto 11, 153 horas, 66,9 % y peor día del año",
+      "u": "https://www.elcolombiano.com/medellin/medellin-ciudad-peor-trafico-2025-trancones-ID33473748"
+    },
+    {
+      "t": "Telemedellín, 23 de enero de 2025: parque automotor matriculado, de 330.000 a 2,6 millones",
+      "u": "https://telemedellin.tv/?p=117923"
+    },
+    {
+      "t": "El Colombiano, 16 de junio de 2026: Encuesta Origen-Destino 2025, motos y tasa por habitante",
+      "u": "https://www.elcolombiano.com/medellin/motos-60-parque-automotor-del-valle-de-aburra-LA37734971"
+    }
+  ]
+}
