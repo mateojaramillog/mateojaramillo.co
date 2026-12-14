@@ -4,7 +4,7 @@
   "titulo": "153 horas al año en trancón",
   "resumen": "Cuánto tiempo pierde Medellín en la hora pico, cómo queda frente a otras ciudades del mundo y cuántos vehículos más hay en la calle.",
   "video": "Dg597jFB_u4",
-  "acento": "rojo",
+  "color": "lima",
   "laminas": [
     {
       "tipo": "portada",
@@ -14,7 +14,8 @@
         "al año",
         "en trancón"
       ],
-      "bajo": "Es lo que perdió en hora pico quien maneja en Medellín: 6 días y 9 horas del año, unos 40 minutos por cada día de trabajo."
+      "bajo": "Es lo que perdió en hora pico quien maneja en Medellín: 6 días y 9 horas del año, unos 40 minutos por cada día de trabajo.",
+      "f": "TomTom Traffic Index 2025"
     },
     {
       "tipo": "cifras",

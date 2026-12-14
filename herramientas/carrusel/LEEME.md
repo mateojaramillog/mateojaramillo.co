@@ -5,10 +5,10 @@ Cada video (reel) tiene su carrusel: 6 láminas de 1080 x 1350 con cifras del mi
 ## Cómo se arma uno
 
 1. Crear la carpeta `carruseles/AAAA-MM-DD-tema/` (fecha en que se publica el carrusel).
-2. Escribir `carrusel.json` copiando la estructura de `carruseles/2026-12-09-polvora/carrusel.json`:
-   - `id` (igual al nombre de la carpeta), `fecha` en palabras, `titulo`, `resumen` de una línea, `video` (código del reel en Instagram, si ya está publicado; si no, cadena vacía), `acento` (rojo, verde o amarillo) y `fuentes` con título y enlace real.
-   - `laminas`: una portada, de tres a cuatro láminas de cifras o comparaciones y un cierre con lo que pedimos y una pregunta para comentar. Los tipos y sus campos están al comienzo de `render.py`.
-3. Correr `python3 herramientas/carrusel/render.py carruseles/AAAA-MM-DD-tema/carrusel.json`. Eso crea 01.png a 06.png y carrusel.pdf, sin metadatos.
+2. Escribir `carrusel.json` copiando la estructura de `carruseles/2026-12-14-trancon/carrusel.json`:
+   - `id` (igual al nombre de la carpeta), `fecha` en palabras, `titulo`, `resumen` de una línea, `video` (código del reel en Instagram, si ya está publicado; si no, cadena vacía), `color` de la portada (noche, lima o blanco, según el turno del ciclo del feed: noche, lima, noche, blanco) y `fuentes` con título y enlace real.
+   - `laminas`: una portada, de tres a cuatro láminas de cifras o comparaciones y un cierre con lo que necesitamos y una pregunta para comentar. Los tipos y sus campos están al comienzo de `render.py`.
+3. Correr (necesita playwright, Pillow y pypdf) `python3 herramientas/carrusel/render.py carruseles/AAAA-MM-DD-tema/carrusel.json`. Eso crea 01.png a 06.png y carrusel.pdf, sin metadatos, con la marca personal: portada en el color del turno, láminas interiores en azul noche con cifras en lima, isologo completo abajo a la izquierda e isotipo de sello arriba a la derecha. Los logos salen de img/isologo.svg e img/isotipo.svg, y las letras de fonts/.
 4. Mirar las láminas (que nada se salga ni se corte) y agregar la entrada a `CARR` en index.html, justo debajo de `/* === NUEVO CARRUSEL AQUÍ === */`, con los campos id, fecha, titulo, resumen, video, fuentes y n (número de láminas).
 
 ## Reglas
