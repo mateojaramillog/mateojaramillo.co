@@ -1,0 +1,77 @@
+{
+  "id": "2026-12-15-cerros",
+  "fecha": "15 de diciembre de 2026",
+  "titulo": "3.000 años de historia en los cerros de Medellín",
+  "resumen": "Lo que guardan El Volador, el Nutibara, El Picacho y Pan de Azúcar, y lo que vive hoy en los cerros tutelares.",
+  "video": "Dg8h--nJVug",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Cerros tutelares de Medellín",
+      "titulo": ["3.000 años", "en los", "cerros"],
+      "bajo": "Desde el año 1.100 antes de Cristo, El Volador fue vivienda y cementerio indígena de forma continua.",
+      "f": "Arqueólogo Pablo Aristizábal, en El Colombiano (4 nov. 2020)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Cerro El Volador",
+      "titulo": "Protegido por partida doble",
+      "items": [
+        {"num": "1998", "txt": "fue declarado Bien de Interés Cultural de carácter nacional; ya era Monumento Nacional desde 1993.", "f": "El Colombiano (4 nov. 2020)"},
+        {"num": "2009", "txt": "el Área Metropolitana lo declaró Parque Natural Regional: fue la primera área protegida urbana del país con esa figura.", "f": "UICN (agosto de 2020)"},
+        {"num": "107 ha", "txt": "tiene el parque según la UICN; El Colombiano habla de 108 hectáreas, todas en suelo urbano.", "f": "UICN (2020); El Colombiano (2020)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Cerro Nutibara",
+      "titulo": "El cerro que pudo ser otro",
+      "items": [
+        {"num": "$250.000", "txt": "anunció el Gobierno en mayo de 1943 para un Parque Nacional en el cerro; el proyecto se sepultó.", "f": "El Colombiano, especial Medellín 350 años"},
+        {"num": "1978", "txt": "se levantó el Pueblito Paisa con los materiales rescatados de El Peñol antes de que lo hundiera la represa.", "f": "El Colombiano, especial Medellín 350 años"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "El Picacho y Pan de Azúcar",
+      "titulo": "Árboles, piedras y caminos",
+      "items": [
+        {"num": "59", "txt": "especies de árboles hay en El Picacho, 33 de ellas nativas del Valle de Aburrá: el número de nativas más alto de los cerros tutelares.", "f": "Alcaldía de Medellín, Medellín Biodiversa"},
+        {"num": "159", "txt": "hallazgos arqueológicos hay en Pan de Azúcar, entre ellos vallados en piedra, restos de caminos y terrazas.", "f": "Alcaldía de Medellín, Medellín Biodiversa"},
+        {"num": "1936", "txt": "monseñor Félix Henao Botero, fundador de la UPB, propuso poner un Cristo en la cima de El Picacho.", "f": "Alcaldía de Medellín, Medellín Biodiversa"}
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Especies registradas en los cerros tutelares",
+      "titulo": "Lo que vive allá arriba",
+      "filas": [
+        ["Aves", "287", true],
+        ["Mariposas", "247", false],
+        ["Macrohongos", "105", false],
+        ["Hormigas", "31", false],
+        ["Mamíferos", "21", false]
+      ],
+      "nota": "Son especies, no individuos, en El Volador, Nutibara, La Asomadera, El Picacho, Tres Cruces, Pan de Azúcar y Loma Hermosa.",
+      "f": "Alcaldía de Medellín, 24 de mayo de 2026."
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que El Volador cuente su historia en el sendero: en 2020 los visitantes decían que no había señalización ni información histórica.",
+        "Que se sepa quién responde por el cerro: en 2020 la Secretaría de Cultura Ciudadana decía que le correspondía a otras entidades."
+      ],
+      "pregunta": "¿A cuál de los cerros tutelares subiste?"
+    }
+  ],
+  "fuentes": [
+    {"t": "El Colombiano, 4 de noviembre de 2020: ¿Quién responde por el cerro El Volador?", "u": "https://www.elcolombiano.com/antioquia/quien-responde-por-el-cerro-el-volador-GD13984640"},
+    {"t": "UICN, agosto de 2020: el cerro El Volador inicia proceso para la Lista Verde", "u": "https://iucn.org/es/news/america-del-sur/202008/cerro-el-volador-en-colombia-inicia-proceso-para-formar-parte-de-la-lista-verde-de-la-uicn"},
+    {"t": "El Colombiano, especial Medellín 350 años: el cerro Nutibara", "u": "https://www.elcolombiano.com/medellin/especial-medellin-350-anos-historia-del-cacique-que-revivio-en-el-cerro-nutibara-EC30103337"},
+    {"t": "Alcaldía de Medellín, Medellín Biodiversa: cerro El Picacho", "u": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-el-picacho/"},
+    {"t": "Alcaldía de Medellín, Medellín Biodiversa: cerro Pan de Azúcar", "u": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-pan-de-azucar/"},
+    {"t": "Alcaldía de Medellín, 24 de mayo de 2026: protección de los cerros tutelares en temporada seca", "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/la-alcaldia-de-medellin-refuerza-la-proteccion-de-los-cerros-tutelares-y-reitera-el-llamado-a-los-ciudadanos-a-cuidarlos-durante-la-temporada-seca/"}
+  ]
+}
