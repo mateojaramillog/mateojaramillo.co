@@ -166,7 +166,12 @@ def main(ruta):
     pdf = salida / "carrusel.pdf"
     pngs[0].save(pdf, save_all=True, append_images=pngs[1:], resolution=150)
     # Reescribir el PDF sin la línea ni los datos del programa que lo generó
-    from pypdf import PdfReader, PdfWriter
+    try:
+        from pypdf import PdfReader, PdfWriter
+    except ImportError:
+        import subprocess
+        subprocess.run([sys.executable, "-m", "pip", "install", "-q", "--break-system-packages", "pypdf"], check=True)
+        from pypdf import PdfReader, PdfWriter
     w = PdfWriter()
     for pagina in PdfReader(pdf).pages:
         w.add_page(pagina)
