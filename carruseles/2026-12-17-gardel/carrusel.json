@@ -1,0 +1,74 @@
+{
+  "id": "2026-12-17-gardel",
+  "fecha": "17 de diciembre de 2026",
+  "titulo": "Gardel estuvo enterrado 6 meses en Medellín",
+  "resumen": "Las noches en el Circo España, el choque de los dos aviones en el Olaya, el viaje de 49 días del cuerpo y el lote que hoy podría ser parque.",
+  "video": "DhBCVSDp01i",
+  "color": "blanco",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Carlos Gardel en Medellín, 1935",
+      "titulo": ["6 meses", "enterrado", "en Medellín"],
+      "bajo": "Estuvo en el cementerio San Pedro del 26 de junio al 18 de diciembre de 1935, y ni siquiera iba para Medellín: el avión solo paró a echar gasolina.",
+      "f": "El País de Cali; BBC Mundo (2015); revista Alma Máter, UdeA (2015)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Antes del vuelo",
+      "titulo": "Tres noches y un aeropuerto nuevo",
+      "items": [
+        {"num": "3", "txt": "noches cantó Gardel en el Circo España, el 11, el 12 y el 13 de junio de 1935, y se hospedó en el Hotel Europa.", "f": "Revista Alma Máter, UdeA (junio de 2015)"},
+        {"num": "1932", "txt": "abrió el aeropuerto, el 5 de julio, como campo de aviación Las Playas; 29 días después un acuerdo municipal lo llamó Olaya Herrera.", "f": "El Colombiano (17 feb. 2020)"}
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "24 de junio de 1935, aeropuerto Olaya Herrera",
+      "titulo": "Dos aviones, 17 muertos",
+      "filas": [
+        ["Avión de SACO, 13 a bordo", "10", true],
+        ["Avión de SCADTA, 7 a bordo", "7", false]
+      ],
+      "nota": "Personas muertas en cada avión. El de SACO, en el que iba Gardel, se salió de la pista al despegar y golpeó al de SCADTA, que esperaba en tierra. Solo 3 personas sobrevivieron.",
+      "f": "Aviation Safety Network; Cancillería de Colombia (2020)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "El viaje de vuelta",
+      "titulo": "49 días hasta Buenos Aires",
+      "items": [
+        {"num": "18 dic.", "txt": "de 1935 lo sacaron del San Pedro. Salió en tren, siguió en berlina y en mula hasta Caramanta y llegó en tren a Buenaventura.", "f": "BBC Mundo, vía T13 (23 jun. 2015)"},
+        {"num": "29 dic.", "txt": "lo embarcaron en Buenaventura; pasó por Panamá, Nueva York, Río de Janeiro y Montevideo.", "f": "BBC Mundo, vía T13 (23 jun. 2015)"},
+        {"num": "5 feb.", "txt": "de 1936 llegó a Buenos Aires, casi dos meses después; lo enterraron en La Chacarita.", "f": "BBC Mundo, vía T13; Cancillería de Colombia"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "El Olaya hoy",
+      "titulo": "El lote que podría ser parque",
+      "items": [
+        {"num": "112 ha", "txt": "tiene el lote del aeropuerto, con una pista de 2.500 metros.", "f": "El Colombiano (17 feb. 2020)"},
+        {"num": "3,64 m²", "txt": "de espacio público por habitante tenía Medellín en 2020, frente a un mínimo de 15.", "f": "El Colombiano (17 feb. 2020)"},
+        {"num": "2032", "txt": "va por lo menos la concesión del aeropuerto, y puede llegar hasta 2048.", "f": "El Colombiano (17 feb. 2020)"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que se diga desde ya qué va a pasar con las 112 hectáreas del Olaya cuando termine la concesión.",
+        "Que esa discusión se haga con la ciudad, con las cifras de espacio público sobre la mesa."
+      ],
+      "pregunta": "¿Vos qué harías con ese lote?"
+    }
+  ],
+  "fuentes": [
+    {"t": "Revista Alma Máter, UdeA, junio de 2015: Gardel, un muerto serio", "u": "https://revistas.udea.edu.co/index.php/almamater/article/download/23327/19145/88790"},
+    {"t": "El Colombiano, 17 de febrero de 2020: Algún día el lote del Olaya Herrera será un parque", "u": "https://www.elcolombiano.com/antioquia/algun-dia-el-lote-del-olaya-herrera-sera-un-parque-FA12476366"},
+    {"t": "Aviation Safety Network: choque del 24 de junio de 1935 en Medellín", "u": "https://cdn.aviation-safety.net/wikibase/342394"},
+    {"t": "Cancillería de Colombia, 24 de junio de 2020: el accidente aéreo de Carlos Gardel en sus archivos", "u": "https://cancilleria.gov.co/sala-de-prensa/noticias/en-los-archivos-de-la-cancilleria-el-accidente-aereo-que-le-produjo-la-muerte-al-cantante-carlos-gardel-el-24-de-junio-de-1935-en-la-ciudad-de-medellin"},
+    {"t": "BBC Mundo, vía T13, 23 de junio de 2015: el largo viaje del cuerpo de Gardel entre Medellín y Buenos Aires", "u": "https://www.t13.cl/noticia/tendencias/espectaculos/el-largo-viaje-del-cuerpo-de-gardel-entre-medellin-y-buenos-aires"},
+    {"t": "El País de Cali: recorrido por la vida y muerte de Carlos Gardel", "u": "https://www.elpais.com.co/cultura/recorrido-por-la-vida-y-muerte-de-carlos-gardel-a-86-anos-de-su-partida.html"}
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "id": "2026-12-17-novena",
+  "fecha": "17 de diciembre de 2026",
+  "titulo": "La novena nació en Quito y en Antioquia la cantamos a nuestra manera",
+  "resumen": "Quién la escribió, cuándo se imprimió, quién le puso los gozos que rezamos hoy y en qué fechas no se ponen de acuerdo las fuentes.",
+  "video": "DhBtUqXpi6g",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "La novena de aguinaldos",
+      "titulo": ["La novena", "nació en", "Quito"],
+      "bajo": "La escribió fray Fernando de Jesús Larrea, un franciscano nacido en Quito en 1700, y su primera edición, de 1784, tenía 52 páginas.",
+      "f": "El Colombiano (15 dic. 2020)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "El fraile",
+      "titulo": "Un franciscano de Quito",
+      "items": [
+        {"num": "1725", "txt": "se ordenó fray Fernando de Jesús Larrea; la novena la escribió después, por pedido de Clemencia Caycedo, fundadora del colegio La Enseñanza de Bogotá.", "f": "El Colombiano (15 dic. 2020)"},
+        {"num": "1773", "txt": "murió en Cali; había nacido en Quito en 1700.", "f": "Vanguardia (16 dic. 2025); El Colombiano (2020)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "La monja",
+      "titulo": "La versión que rezamos hoy",
+      "items": [
+        {"num": "1886", "txt": "entró al colegio La Enseñanza Bertilda Samper Acosta, la madre María Ignacia, que revisó el texto y le agregó gozos nuevos.", "f": "Vanguardia (2025); El Colombiano (2020)"},
+        {"num": "1910", "txt": "el arzobispo de Bogotá aprobó esa versión, el mismo año en que murió la madre María Ignacia.", "f": "Vanguardia (16 dic. 2025); El Colombiano (2020)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Donde las fuentes no coinciden",
+      "titulo": "¿Cuándo se imprimió?",
+      "items": [
+        {"num": "1784", "txt": "dice El Colombiano: primera edición, de 52 páginas.", "f": "El Colombiano (15 dic. 2020)"},
+        {"num": "1788", "txt": "dice Vanguardia, en Lima, con otra edición en Bogotá en 1807.", "f": "Vanguardia (16 dic. 2025)"},
+        {"num": "1843", "txt": "es la copia que guarda el Banco de la República, impresa en Bogotá.", "f": "El Colombiano (15 dic. 2020)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Así suena en Antioquia",
+      "titulo": "Con palabras de más",
+      "items": [
+        {"num": "9", "txt": "noches seguidas, del 16 al 24 de diciembre.", "f": "Publimetro (17 dic. 2025)"},
+        {"num": "Niñito", "txt": "En Medellín y otros municipios los gozos llevan palabras que no se cantan en el resto del país: «ven, ven, ven (niñito)».", "f": "Publimetro (17 dic. 2025)"},
+        {"num": "¡Viva!", "txt": "Y al final se grita «amén, Jesús, viva», que en el resto de Colombia casi no se oye.", "f": "Publimetro (17 dic. 2025)"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que la historia de nuestras tradiciones se cuente con fuentes, porque hasta la fecha de la primera edición cambia según quién la cuente.",
+        "Que en cada casa se siga cantando como se aprendió, y que se lo enseñemos a los que vienen."
+      ],
+      "pregunta": "¿En tu casa es Jesús o niñito?"
+    }
+  ],
+  "fuentes": [
+    {"t": "El Colombiano, 15 de diciembre de 2020: El dulce Jesús mío suena hace 200 años", "u": "https://www.elcolombiano.com/cultura/el-dulce-jesus-mio-suena-hace-200-anos-DB14269974"},
+    {"t": "Vanguardia, 16 de diciembre de 2025: la novena de Navidad, historia y origen", "u": "https://www.vanguardia.com/entretenimiento/tendencias/2025/12/16/la-novena-de-navidad-historia-origen-y-el-orden-correcto-de-esta-tradicion/"},
+    {"t": "Publimetro, 17 de diciembre de 2025: la diferencia de las novenas en Antioquia", "u": "https://www.publimetro.co/entretenimiento/2025/12/17/la-diferencia-de-las-novenas-de-aguinaldos-en-antioquia-en-comparacion-al-resto-de-colombia/"},
+    {"t": "Noticias Caracol: las dos versiones de los gozos que se cantan en Colombia", "u": "https://www.noticiascaracol.com/lomastrinado/las-dos-versiones-de-los-gozos-que-se-cantan-en-las-novenas-de-navidad-en-colombia-jesus-viva-so35"}
+  ]
+}
