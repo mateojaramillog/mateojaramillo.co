@@ -1,0 +1,75 @@
+{
+  "id": "2026-12-18-amberes",
+  "fecha": "18 de diciembre de 2026",
+  "titulo": "De parqueadero a parque premiado: lo que hizo Amberes",
+  "resumen": "Cómo un parqueadero sobre unos muelles rellenados se volvió el Zuidpark, qué guarda bajo tierra, cuánto refresca y cómo lo diseñaron con los vecinos.",
+  "video": "DhEeDp7punm",
+  "color": "lima",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Zuidpark, Amberes (Bélgica)",
+      "titulo": ["De parqueadero", "a parque", "premiado"],
+      "bajo": "En 1969 rellenaron unos muelles del puerto y por décadas fueron un parqueadero. Hoy son el parque que ganó el Premio Europeo del Espacio Público Urbano 2026.",
+      "f": "World Landscape Architect (4 feb. 2026); Arquitectura Viva (16 oct. 2026)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que hay encima",
+      "titulo": "Un parque de 800 metros",
+      "items": [
+        {"num": "800 m", "txt": "de largo. La ciudad habla de unas 7 hectáreas y los diseñadores de más de 8.", "f": "World Landscape Architect; tripbytrip.org (29 may. 2024)"},
+        {"num": "110.000", "txt": "plantas nuevas y 450 árboles nuevos, además de 123 árboles que ya estaban.", "f": "tripbytrip.org (29 may. 2024)"},
+        {"num": "750 m²", "txt": "tiene cada uno de sus dos jardines de agua.", "f": "tripbytrip.org (29 may. 2024)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que no se ve",
+      "titulo": "Un parque que guarda la lluvia",
+      "items": [
+        {"num": "1.500 m³", "txt": "de tanque bajo tierra para el agua lluvia de los techos de alrededor: 1,5 millones de litros.", "f": "World Landscape Architect (4 feb. 2026)"},
+        {"num": "7.000 m³", "txt": "de arcilla expandida bajo el prado central, que se empapa como una esponja.", "f": "World Landscape Architect (4 feb. 2026)"},
+        {"num": "13.500 m²", "txt": "de pasto nuevo donde antes había carros parqueados.", "f": "World Landscape Architect (4 feb. 2026)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Frente al parqueadero que había",
+      "titulo": "Más fresco en los días de calor",
+      "items": [
+        {"num": "0,6 °C", "txt": "menos en el aire, en promedio, desde ya.", "f": "Universidad de Amberes, estudio de Tim Goossens"},
+        {"num": "1,2 °C", "txt": "menos de sensación térmica en los momentos más calurosos.", "f": "Universidad de Amberes"},
+        {"num": "4,6 °C", "txt": "menos de sensación, en promedio, cuando los árboles crezcan. Es una simulación comprobada con mediciones.", "f": "Universidad de Amberes"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Cómo lo decidieron",
+      "titulo": "Diseñado con los vecinos",
+      "items": [
+        {"num": "150", "txt": "personas fueron a la jornada de participación y 55 a los grupos focales.", "f": "Ciudad de Amberes, resultados de la participación"},
+        {"num": "53", "txt": "respuestas pidieron un parque verde; 39 pidieron agua y 24 espacios de juego.", "f": "Ciudad de Amberes, resultados de la participación"},
+        {"num": "381", "txt": "proyectos de 38 países compitieron por el premio europeo de 2026.", "f": "Arquitectura Viva (16 oct. 2026)"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos en el Olaya",
+      "puntos": [
+        "Conectividad primero: garantizar los vuelos al Chocó y al Pacífico antes de mover un solo avión.",
+        "Diseño con la gente: concurso público y consulta con los barrios, como en Amberes.",
+        "Cuentas claras: saber desde ya cuánto del lote será verde y cuánto será construcción."
+      ],
+      "pregunta": "¿Qué te gustaría encontrar en el parque del Olaya?"
+    }
+  ],
+  "fuentes": [
+    {"t": "World Landscape Architect, 4 de febrero de 2026: Zuidpark, Amberes", "u": "https://worldlandscapearchitect.com/zuidpark-antwerp-belgium/"},
+    {"t": "Arquitectura Viva, 16 de octubre de 2026: Premio Europeo del Espacio Público Urbano 2026", "u": "https://arquitecturaviva.com/articulos/premio-europeo-del-espacio-publico-urbano-2026"},
+    {"t": "tripbytrip.org, 29 de mayo de 2024: el Zuidpark de Amberes abre oficialmente", "u": "https://tripbytrip.org/2024/05/29/antwerp-zuidpark-now-officially-open"},
+    {"t": "Universidad de Amberes: el Zuidpark y la temperatura", "u": "https://www.uantwerpen.be/nl/overuantwerpen/faculteiten/faculteit-wetenschappen/nieuws-en-activiteit/nieuws/zuidpark-temperatuur/"},
+    {"t": "Ciudad de Amberes: resultados de la participación", "u": "https://assets.antwerpen.be/srv/assets/api/download/ba1dd491-bda9-4bad-a104-3ecacce96206/20110620_RAPP_Resultaten%20participatie.pdf"},
+    {"t": "ABC Economía con información de Valora Analitik, 2 de diciembre de 2026: mesa técnica para estudiar el traslado del Olaya Herrera", "u": "https://abceconomia.co/2026/12/02/gobierno-estudiara-trasladar-el-aeropuerto-olaya-herrera-de-medellin-a-santafe-de-antioquia-crean-mesa-tecnica/"}
+  ]
+}
