@@ -1,0 +1,48 @@
+{
+  "id": "2026-12-19-metro",
+  "fecha": "19 de diciembre de 2026",
+  "titulo": "Todo el metro que está en el papel",
+  "resumen": "Cuánto cuestan el Metro de la 80, el Tren del Río y el cable a San Antonio de Prado, cuánto van y cómo se comparan con el presupuesto de Medellín.",
+  "video": "DhG_aIcpTPI",
+  "color": "blanco",
+  "laminas": [
+    {"tipo": "portada", "antes": "Valle de Aburrá", "titulo": ["Más de", "$15,2", "billones"], "bajo": "Es lo que suman solo las tres obras de metro, tren y cable que tienen costo oficial. Las demás todavía no lo tienen.", "f": "El Colombiano (3 jun. 2026); Telemedellín (ago. 2025); Portafolio (16 abr. 2026). Suma propia"},
+    {"tipo": "cifras", "antes": "Lo que ya está en obra", "titulo": "El Metro de la 80", "items": [
+      {"num": "13,25 km", "txt": "de Caribe a Aguacatala, con 14 paradas y 3 estaciones de integración.", "f": "El Colombiano (12 nov. 2026)"},
+      {"num": "$4,3 bill.", "txt": "cuesta hoy; la cifra original era de 3,5 billones de pesos.", "f": "El Colombiano (3 jun. 2026)"},
+      {"num": "9 %", "txt": "va la obra física; con todos los componentes, el avance general es de 55 %, según el alcalde.", "f": "El Colombiano (12 nov. 2026); Minuto30 (11 nov. 2026)"}
+    ]},
+    {"tipo": "cifras", "antes": "Con la plata aprobada, sin obra", "titulo": "El Tren del Río", "items": [
+      {"num": "29,8 km", "txt": "y 6 estaciones tiene la primera etapa, de Bello a Barbosa.", "f": "Valora Analitik (20 ene. 2026)"},
+      {"num": "$1,7 bill.", "txt": "en pesos de 2028 aprobó la Asamblea en vigencias futuras; son unos 2,6 billones corrientes.", "f": "Minuto60 (9 nov. 2026)"},
+      {"num": "63 km", "txt": "tendría el tren completo, de Caldas a Barbosa, en una obra de 9,6 billones de pesos.", "f": "Valora Analitik (3 nov. 2025); Telemedellín (ago. 2025)"}
+    ]},
+    {"tipo": "cifras", "antes": "Lo que hay y lo que viene", "titulo": "Más cables", "items": [
+      {"num": "85 km", "txt": "en servicio y 12 líneas tiene hoy el sistema Metro.", "f": "Telemedellín (30 nov. 2026)"},
+      {"num": "5 km", "txt": "y 6 estaciones tendría el metrocable de La Estrella a San Antonio de Prado, el más largo del valle.", "f": "Alcaldía de Medellín (15 abr. 2026)"},
+      {"num": "$1,3 bill.", "txt": "costaría ese cable, con operación antes de 2030. Aures, La Cruz y la avenida 34 no tienen costo oficial.", "f": "Portafolio (16 abr. 2026)"}
+    ]},
+    {"tipo": "cifras", "antes": "Quién pone la plata", "titulo": "Más que un año de presupuesto", "items": [
+      {"num": "$12,1 bill.", "txt": "es todo el presupuesto de Medellín para 2027. Las tres obras con costo suman más de 15,2.", "f": "Alcaldía de Medellín (26 nov. 2026)"},
+      {"num": "70 %", "txt": "del Metro de la 80 lo pone la Nación y 30 % el Distrito.", "f": "El Colombiano (12 nov. 2026)"},
+      {"num": "665.000", "txt": "millones de pesos, cerca de eso le debía la Nación al Metro de la 80 por 2025 y 2026 en noviembre.", "f": "El Colombiano (12 nov. 2026)"}
+    ]},
+    {"tipo": "cierre", "titulo": "Lo que necesitamos", "puntos": [
+      "Un tablero público del Metro con el estado, la plata y la fecha de cada obra.",
+      "Un fondo metropolitano para el transporte masivo, con la plata que generan las mismas obras: valorización y plusvalía."
+    ], "pregunta": "¿Cuál de estas obras se necesita más en tu barrio?"}
+  ],
+  "fuentes": [
+    {"t": "El Colombiano, 12 de noviembre de 2026: la Nación pide reprogramar sus aportes al Metro de la 80", "u": "https://www.elcolombiano.com/inicio/metro-de-la-80-retraso-aportes-nacion-que-paso-CK43495025"},
+    {"t": "El Colombiano, 3 de junio de 2026: San Germán será la primera estación subterránea", "u": "https://www.elcolombiano.com/medellin/estacion-san-german-primera-subterranea-metro-medellin-NG37314081"},
+    {"t": "Minuto30, 11 de noviembre de 2026: Medellín negocia con la Nación un nuevo cronograma de aportes", "u": "https://www.minuto30.com/metro-de-la-80-aportes-nacion-cronograma/1729414/"},
+    {"t": "Valora Analitik, 20 de enero de 2026: Antioquia revivirá su ferrocarril con 1,7 billones", "u": "https://www.valoraanalitik.com/aprueban-17-billones-para-traer-de-regreso-ferrocarril-de-antioquia/"},
+    {"t": "Minuto60, 9 de noviembre de 2026: cronograma del Ferrocarril de Antioquia", "u": "https://www.minuto60.com/colombia/cuando-funcionaria-ferrocarril-tren-antioquia-fechas/18653"},
+    {"t": "Valora Analitik, 3 de noviembre de 2025: Antioquia impulsará el Tren del Río", "u": "https://www.valoraanalitik.com/antioquia-impulsara-el-tren-del-rio-con-inversion-de-26-billones-gobernacion-pedira-aval-de-vigencias-futuras/"},
+    {"t": "Telemedellín: Tren del Río, una obra de 9,6 billones", "u": "https://telemedellin.tv/antioquia-avanza-movilidad-tren-del-rio/728615"},
+    {"t": "Telemedellín, 30 de noviembre de 2026: el Metro cumple 31 años", "u": "https://telemedellin.tv/metro-de-medellin-cumple-31-anos-valle-de-aburra/"},
+    {"t": "Alcaldía de Medellín, 15 de abril de 2026: nuevo metrocable para San Antonio de Prado", "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/nuevo-metrocable-de-medellin-transformara-la-movilidad-y-la-calidad-de-vida-de-los-habitantes-de-san-antonio-de-prado/"},
+    {"t": "Portafolio, 16 de abril de 2026: Medellín tendrá nuevo metrocable", "u": "https://www.portafolio.co/economia/regiones/medellin-tendra-nuevo-metrocable-sera-el-mas-largo-del-valle-de-aburra-donde-estara-ubicado-492106"},
+    {"t": "Alcaldía de Medellín, 26 de noviembre de 2026: presupuesto de 12,1 billones para 2027", "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/medellin-con-121-billones-de-presupuesto-para-2027-es-la-ciudad-que-mas-invierte-en-la-gente/"}
+  ]
+}

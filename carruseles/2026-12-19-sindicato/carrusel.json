@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-19-sindicato",
+  "fecha": "19 de diciembre de 2026",
+  "titulo": "El enroque paisa de 1978",
+  "resumen": "Cómo Sura, Argos y la Nacional de Chocolates se cruzaron las acciones para que ningún grupo de afuera se quedara con ellas, y lo que costó sacar a Michelsen.",
+  "video": "DhGO23mh6tC",
+  "color": "noche",
+  "laminas": [
+    {"tipo": "portada", "antes": "Medellín, 1978", "titulo": ["El enroque", "paisa", "de 1978"], "bajo": "Sura, Argos y la Nacional de Chocolates se cruzaron las acciones para que ningún grupo de afuera pudiera quedarse con una de ellas.", "f": "El Colombiano (2011 y 2024); Semana"},
+    {"tipo": "cifras", "antes": "Los años 70", "titulo": "Tres grupos de afuera", "items": [
+      {"num": "34,8 %", "txt": "de la Nacional de Chocolates llegó a tener el Grupo Grancolombiano, de Jaime Michelsen.", "f": "El Colombiano (2011)"},
+      {"num": "15 %", "txt": "de la misma empresa llegó a tener el grupo de Julio Mario Santo Domingo.", "f": "El Colombiano (2011)"},
+      {"num": "1973", "txt": "Carlos Ardila Lülle compró Coltejer y sacó de su junta a los presidentes de Chocolates y de Suramericana.", "f": "El Colombiano (2011)"}
+    ]},
+    {"tipo": "cifras", "antes": "Cómo nació", "titulo": "Una reunión en Proantioquia", "items": [
+      {"num": "12", "txt": "empresarios se reunieron el martes 28 de marzo de 1978, a las 4:30 de la tarde, en Proantioquia.", "f": "El Colombiano (2011 y 2024)"},
+      {"num": "17", "txt": "llegaron a la segunda reunión, el 4 de abril de 1978, y nombraron coordinador a Fabio Rico Calle.", "f": "El Colombiano (2011 y 2024)"},
+      {"num": "3", "txt": "empresas se cruzaron las acciones: Suramericana, Argos y la Nacional de Chocolates. Nunca fue un sindicato ni una empresa con papeles.", "f": "Semana, El desenroque"}
+    ]},
+    {"tipo": "cifras", "antes": "Para sacar a Michelsen", "titulo": "Fincas, fábricas y lotes", "items": [
+      {"num": "9 meses", "txt": "duró la negociación, desde 1980, en reuniones en el Club Unión.", "f": "El Colombiano (2011)"},
+      {"num": "1981", "txt": "el 25 de agosto se cerró el trato: le entregaron la finca La Holanda en Sabaneta, la fábrica de grasas La Americana y un terreno en Niquía, entre otros.", "f": "El Colombiano (2011)"},
+      {"num": "300", "txt": "millones de pesos faltaron, y los pusieron por partes iguales Noel, Chocolates y Colseguros.", "f": "El Colombiano (2011)"}
+    ]},
+    {"tipo": "cifras", "antes": "Lo que llegaron a pesar", "titulo": "Del enroque al desenroque", "items": [
+      {"num": "6,3 %", "txt": "del PIB de Colombia equivalía el grupo en 2011.", "f": "El Colombiano (2011)"},
+      {"num": "20,7 %", "txt": "del mercado bursátil del país, ese mismo año.", "f": "El Colombiano (2011)"},
+      {"num": "2025", "txt": "en la madrugada del 26 de julio se completó la escisión entre Sura y Argos, y terminó el enroque.", "f": "El Colombiano (26 jul. 2025)"}
+    ]},
+    {"tipo": "cierre", "titulo": "En la parte 2", "puntos": [
+      "Qué tan grandes se volvieron Sura, Argos y la Nacional de Chocolates, hoy Nutresa.",
+      "Cómo llegaron las ofertas de 2021 y cómo se acabó el enroque."
+    ], "pregunta": "¿Conocías esta historia?"}
+  ],
+  "fuentes": [
+    {"t": "El Colombiano, 2011: Así nació el Sindicato Antioqueño", "u": "https://www.elcolombiano.com/historico/asi_nacio_el_sindicato_antioqueno-GAEC_147414"},
+    {"t": "El Colombiano, especial de Navidad 2024: historia del GEA, Sindicato Antioqueño", "u": "https://www.elcolombiano.com/especiales/especial-navidad-2024/historia-del-gea-sindicato-antioqueno-LD26253932"},
+    {"t": "Semana: El desenroque", "u": "https://www.semana.com/el-desenroque/54979-3/"},
+    {"t": "Semana: Fin del drama", "u": "https://www.semana.com/nacion/articulo/fin-del-drama/31925-3"},
+    {"t": "El Colombiano, 26 de julio de 2025: Sura y Argos terminan el desenroque", "u": "https://www.elcolombiano.com/negocios/sura-argos-terminan-desenroque-AI28314488"}
+  ]
+}
