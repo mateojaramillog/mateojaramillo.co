@@ -1,0 +1,42 @@
+{
+  "id": "2026-12-20-rio",
+  "fecha": "20 de diciembre de 2026",
+  "titulo": "Lo que se invierte en el río Medellín y lo que falta medir",
+  "resumen": "Cuánto trata EPM, dónde está la plata de Mi Río, Mis Quebradas, cómo va Primavera Norte, qué no se publica y cuánto les costó a otras ciudades recuperar sus ríos.",
+  "video": "DhJpeoxh6m-",
+  "color": "lima",
+  "laminas": [
+    {"tipo": "portada", "antes": "Río Medellín", "titulo": ["Más de", "$663.000", "millones"], "bajo": "tiene Mi Río, Mis Quebradas para obras, mantenimiento y cuidado del río y de las quebradas de Medellín.", "f": "Alcaldía de Medellín (27 mar. 2026)"},
+    {"tipo": "cifras", "antes": "Lo que ya se trata", "titulo": "Las plantas de EPM", "items": [
+      {"num": "93 %", "txt": "de saneamiento del río dice haber alcanzado EPM con sus plantas de Bello e Itagüí.", "f": "Noticias RCN (15 jul. 2025)"},
+      {"num": "430.000 m³", "txt": "de agua al día, o un poco más, puede tratar la planta Aguas Claras, en Bello.", "f": "Noticias RCN (15 jul. 2025)"},
+      {"num": "$1,6 bill.", "txt": "fue la inversión en Aguas Claras, según EPM cuando la estaba terminando.", "f": "Valora Analitik (2 nov. 2018)"}
+    ]},
+    {"tipo": "cifras", "antes": "Dónde está la plata hoy", "titulo": "Quebradas y orillas", "items": [
+      {"num": "350", "txt": "puntos críticos en quebradas y 30 en el río interviene Mi Río, Mis Quebradas.", "f": "Alcaldía de Medellín (27 mar. 2026)"},
+      {"num": "50 %", "txt": "o algo más llevaba en noviembre la obra del parque Primavera Norte, junto a la estación Acevedo.", "f": "Alcaldía de Medellín (1 nov. 2026)"},
+      {"num": "$216.700 mill.", "txt": "o más cuesta ese parque, con más de 70.000 m² y entrega prevista en el primer semestre de 2027.", "f": "Alcaldía de Medellín (1 nov. 2026)"}
+    ]},
+    {"tipo": "cifras", "antes": "Lo que falta medir", "titulo": "El agua del norte", "items": [
+      {"num": "5 mg/L", "txt": "de oxígeno disuelto en promedio es la meta para el río desde 2008. La cifra actual no se publica.", "f": "CONPES 3542 (2008)"},
+      {"num": "3 de 17", "txt": "puntos de monitoreo, todos en el norte, quedaron en la peor calificación de calidad del agua con datos de 2014 a 2023.", "f": "Universidad Católica del Norte (2024)"}
+    ]},
+    {"tipo": "cifras", "antes": "Lo que les costó a otras", "titulo": "Ríos del mundo", "items": [
+      {"num": "US$281 mill.", "txt": "costó destapar el arroyo Cheonggyecheon en Seúl; la zona quedó 3,6 °C más fresca en promedio.", "f": "Wikipedia, con sus fuentes"},
+      {"num": "€9.000 mill.", "txt": "o más se invirtieron en el Sena desde los años 90; en 2025 París volvió a abrir zonas de baño.", "f": "iAgua"},
+      {"num": "115", "txt": "especies de peces o más viven hoy en el Támesis, que en 1957 fue declarado biológicamente muerto.", "f": "Zoological Society of London"}
+    ]},
+    {"tipo": "cierre", "titulo": "Lo que necesitamos", "puntos": ["Una meta pública de calidad del río por tramos.", "El oxígeno del río medido y publicado cada mes.", "Una entidad que responda por el río de punta a punta."], "pregunta": "¿Qué te gustaría poder hacer en el río?"}
+  ],
+  "fuentes": [
+    {"t": "Alcaldía de Medellín, 27 de marzo de 2026: 663.000 millones para Mi Río, Mis Quebradas", "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/en-medellin-se-fortalece-el-cuidado-del-agua-con-663-000-millones-para-mi-rio-mis-quebradas/"},
+    {"t": "Noticias RCN, 15 de julio de 2025: plantas de tratamiento logran un 93 % de saneamiento", "u": "https://www.noticiasrcn.com/colombia/plantas-de-tratamiento-logran-un-93-de-saneamiento-en-el-rio-medellin-912730"},
+    {"t": "Valora Analitik, 2 de noviembre de 2018: planta de EPM en Bello por 1,6 billones", "u": "https://www.valoraanalitik.com/?p=18217"},
+    {"t": "Alcaldía de Medellín, 1 de noviembre de 2026: obras de Primavera Norte superan el 50 %", "u": "https://www.medellin.gov.co/es/?p=584402"},
+    {"t": "DNP, documento CONPES 3542 de 2008", "u": "https://colaboracion.dnp.gov.co/CDT/CONPES/Econ%C3%B3micos/3542.pdf"},
+    {"t": "Universidad Católica del Norte, 2024: índice de calidad del agua del río Medellín 2014 a 2023", "u": "https://repositorio.ucn.edu.co/entities/publication/aa0da2cc-d9be-46e9-8bfd-45f308c4e684"},
+    {"t": "Wikipedia: Cheonggyecheon", "u": "https://en.wikipedia.org/wiki/Cheonggyecheon"},
+    {"t": "iAgua: el Sena se prepara para recibir bañistas", "u": "https://www.iagua.es/noticias/redaccion-iagua/sena-se-prepara-recibir-banistas-paris-confirma-apertura-julio"},
+    {"t": "Zoological Society of London: State of the Thames", "u": "https://www.zsl.org/what-we-do/projects/state-of-the-thames"}
+  ]
+}
