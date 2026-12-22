@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-22-natalidad",
+  "fecha": "22 de diciembre de 2026",
+  "titulo": "Menos niños, menos colegios: lo que ya está pasando en Antioquia",
+  "resumen": "Cuántos bebés nacen hoy en Antioquia y en Colombia, cuántas sedes de colegios se cerraron, cómo se vacían las escuelas y cuándo empezaría a bajar la gente en edad de trabajar.",
+  "video": "DhOxPtnJD4X",
+  "color": "noche",
+  "laminas": [
+    {"tipo": "portada", "antes": "Antioquia, 2025", "titulo": ["51.254", "nacimientos", "en un año"], "bajo": "son 43 % menos que en 2008. La fecundidad del departamento bajó de 1,9 a 0,9 hijos por mujer.", "f": "El Colombiano con datos del DANE (3 may. 2026)"},
+    {"tipo": "cifras", "antes": "Colombia", "titulo": "Cada vez menos bebés", "items": [
+      {"num": "441.537", "txt": "bebés nacieron vivos en 2025, 2,7 % menos que en 2024.", "f": "La FM con datos del DANE (24 sep. 2026)"},
+      {"num": "1,0", "txt": "hijo por mujer fue la fecundidad del país en 2025; en 2016 era 1,7.", "f": "La FM con datos del DANE (24 sep. 2026)"},
+      {"num": "1,5 %", "txt": "más nacimientos hubo de enero a julio de 2026 que en esos meses de 2025. Todavía no se sabe si cambia la tendencia.", "f": "La FM con datos del DANE (24 sep. 2026)"}
+    ]},
+    {"tipo": "cifras", "antes": "Colombia, en las aulas", "titulo": "Menos niños, menos sedes", "items": [
+      {"num": "6.263", "txt": "sedes de colegios se cerraron en seis años, hasta 2024: cerca del 12 % de las del país.", "f": "Laboratorio de Economía de la Educación, U. Javeriana (ene. 2025)"},
+      {"num": "1.789", "txt": "cierres en 2021, el año con más.", "f": "Laboratorio de Economía de la Educación, U. Javeriana (ene. 2025)"},
+      {"num": "9,8 mill.", "txt": "estudiantes de colegio había en 2023, públicos y privados; en 2010 eran 11,1 millones.", "f": "Laboratorio de Economía de la Educación, U. Javeriana (ene. 2025)"}
+    ]},
+    {"tipo": "cifras", "antes": "Antioquia, en las aulas", "titulo": "Escuelas que se vacían", "items": [
+      {"num": "420.000", "txt": "estudiantes tenía en 2025 la educación oficial básica y media del departamento; en 2015 eran 515.000.", "f": "Secretaría de Educación de Antioquia vía El Colombiano (1 jun. 2025)"},
+      {"num": "1.100", "txt": "de las 4.300 sedes educativas del departamento, una de cada cuatro, tenían menos de 10 estudiantes.", "f": "Secretaría de Educación de Antioquia vía El Colombiano (1 jun. 2025)"},
+      {"num": "15", "txt": "registros civiles de nacimiento se firmaron en Tarso en todo 2025, un pueblo de poco más de 6.000 personas.", "f": "El Colombiano (5 may. 2026)"}
+    ]},
+    {"tipo": "cifras", "antes": "Lo que viene", "titulo": "Menos gente para trabajar", "items": [
+      {"num": "13,9 %", "txt": "de la población estaría en edad escolar en 2070; en 2024 era el 25 %.", "f": "Laboratorio de Economía de la Educación, U. Javeriana, vía Portafolio (16 oct. 2024)"},
+      {"num": "2043", "txt": "a 2045 empezaría a bajar la gente que trabaja en Colombia si sigue la caída reciente de nacimientos; con la proyección anterior del DANE, desde 2054.", "f": "Banco de la República vía Valora Analitik (29 mar. 2025)"}
+    ]},
+    {"tipo": "cierre", "titulo": "Lo que necesitamos", "puntos": ["Colegios mejores para menos niños.", "Sedes vacías convertidas en centros de cuidado.", "Un plan serio para una ciudad que envejece."], "pregunta": "¿En tu barrio o en tu pueblo ya cerraron algún colegio?"}
+  ],
+  "fuentes": [
+    {"t": "El Colombiano, 3 de mayo de 2026: caída de los nacimientos en Antioquia, con datos del DANE", "u": "https://www.elcolombiano.com/antioquia/caida-nacimientos-antioquia-colombia-causas-impactos-KC36079289"},
+    {"t": "La FM, 24 de septiembre de 2026: nacimientos en Colombia en 2025 y de enero a julio de 2026, con datos del DANE", "u": "https://www.lafm.com.co/sociedad/nacimientos-defunciones-colombia-2026-411916"},
+    {"t": "Pesquisa Javeriana, 23 de enero de 2025: en seis años cerraron 6.263 colegios (Laboratorio de Economía de la Educación, con datos del Ministerio de Educación)", "u": "https://www.javeriana.edu.co/pesquisa/en-seis-anos-cerraron-6263-colegios/"},
+    {"t": "El Colombiano, 1 de junio de 2025: hay 95.000 alumnos menos en las escuelas de Antioquia que hace 10 años", "u": "https://www.elcolombiano.com/antioquia/hay-95000-alumnos-menos-en-las-escuelas-de-antioquia-que-hace-10-anos-DG27569219"},
+    {"t": "El Colombiano, 5 de mayo de 2026: Tarso, el municipio de Antioquia con la natalidad más baja", "u": "https://www.elcolombiano.com/antioquia/municipio-antioquia-mas-baja-tasa-de-natalidad-tarso-HM36182036"},
+    {"t": "Portafolio, 16 de octubre de 2024: disminución de la población escolar en Colombia", "u": "https://www.portafolio.co/economia/regiones/disminucion-de-poblacion-escolar-en-colombia-asi-se-ve-afectada-por-tasa-de-natalidad-615560"},
+    {"t": "Valora Analitik, 29 de marzo de 2025: Colombia tendrá cada vez menos trabajadores, según el Banco de la República", "u": "https://www.valoraanalitik.com/colombia-tendra-cada-vez-menos-trabajadores-en-20-anos-como-esto-afectara-la-economia/"},
+    {"t": "Banco de la República, Borradores de Economía: Fuerza de trabajo y envejecimiento poblacional", "u": "https://banrep.gov.co/es/publicaciones-investigaciones/borradores-economia/fuerza-trabajo-envejecimiento-poblacional"}
+  ]
+}
