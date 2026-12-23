@@ -1,0 +1,156 @@
+{
+  "id": "2026-12-23-calor",
+  "fecha": "23 de diciembre de 2026",
+  "titulo": "Medellín se calienta más de noche que de día",
+  "resumen": "Cuánto se calentaron las madrugadas, los récords del Olaya Herrera en 2026, por qué la ciudad no se enfría de noche y cuánta sombra tiene cada comuna.",
+  "video": "DhQ3I3UJFYU",
+  "color": "blanco",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Medellín, 1960 a 2010",
+      "titulo": [
+        "1,3 grados",
+        "más calientes",
+        "las madrugadas"
+      ],
+      "bajo": "subió la temperatura mínima en esos 50 años; la máxima subió 0,5. La noche se calentó más del doble que el día.",
+      "f": "Universidad Nacional, revista DYNA (2019)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Estación Olaya Herrera, 2026",
+      "titulo": "Un año de récords",
+      "items": [
+        {
+          "num": "33,8 °C",
+          "txt": "marcó en mayo y rompió su máximo histórico, que era de 33,6 °C, de 2019.",
+          "f": "El Colombiano con datos del Ideam (22 may. 2026)"
+        },
+        {
+          "num": "33,1 °C",
+          "txt": "marcó el 14 de diciembre, la más alta de un diciembre; la marca anterior, de 32,8 °C, era de 1972.",
+          "f": "La FM con datos del Ideam (21 dic. 2026)"
+        },
+        {
+          "num": "31,7 °C",
+          "txt": "llegaron las máximas por hora en estaciones del centro del valle entre el 13 y el 16 de diciembre, por encima de lo normal para esos días.",
+          "f": "SIATA vía La FM (21 dic. 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "De noche",
+      "titulo": "La cobija sobre la ciudad",
+      "items": [
+        {
+          "num": "1 a 2 °C",
+          "txt": "por encima del promedio histórico estuvieron las mínimas de la noche en mayo. El cemento guarda el calor del día y las nubes no lo dejan salir.",
+          "f": "SIATA vía Semana (26 may. 2026)"
+        },
+        {
+          "num": "150",
+          "txt": "días al año pasarían de 29 °C en Medellín entre 2040 y 2050, según el modelo del SIATA en un escenario intermedio de emisiones.",
+          "f": "Plan Distrital de Silvicultura Urbana 2025 a 2036"
+        }
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Árboles por hectárea, por comuna",
+      "titulo": "La sombra no es pareja",
+      "filas": [
+        [
+          "Manrique",
+          "9",
+          false
+        ],
+        [
+          "Popular",
+          "13",
+          false
+        ],
+        [
+          "Santa Cruz",
+          "14",
+          false
+        ],
+        [
+          "Robledo",
+          "25",
+          false
+        ],
+        [
+          "Toda la ciudad",
+          "34",
+          true
+        ],
+        [
+          "El Poblado",
+          "38",
+          false
+        ],
+        [
+          "Laureles",
+          "46",
+          false
+        ]
+      ],
+      "nota": "Laureles tiene cinco veces más árboles por hectárea que Manrique.",
+      "f": "Plan Distrital de Silvicultura Urbana 2025 a 2036, tabla 4 (346.961 árboles en total)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Corredores verdes",
+      "titulo": "Lo que ya se hizo",
+      "items": [
+        {
+          "num": "56",
+          "txt": "corredores verdes tiene Medellín en 2026: 27 en vías y 29 en quebradas, con 1.149.899 metros cuadrados.",
+          "f": "El Colombiano (18 sep. 2026)"
+        },
+        {
+          "num": "0",
+          "txt": "corredores nuevos se hicieron entre 2020 y 2023; en 2024 se sumaron 4.",
+          "f": "El Colombiano (18 sep. 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que los próximos árboles se siembren en los barrios que menos tienen.",
+        "Que se publique cuánto ha bajado la temperatura en cada corredor verde."
+      ],
+      "pregunta": "¿Vos ya dormís con ventilador? Contame en qué barrio."
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "Martínez, Peña y Restrepo, Cambio climático en la ciudad de Medellín 1960 a 2010, revista DYNA de la Universidad Nacional (2019)",
+      "u": "https://revistas.unal.edu.co/index.php/dyna/article/view/69531"
+    },
+    {
+      "t": "El Colombiano, 22 de mayo de 2026: el Olaya Herrera registró 33,8 °C, con datos del Ideam",
+      "u": "https://www.elcolombiano.com/medellin/por-que-hace-tanto-calor-en-medellin-valle-de-aburra-ideam-siata-HP36827707"
+    },
+    {
+      "t": "La FM, 21 de diciembre de 2026: récords de temperatura de diciembre en Antioquia, con datos del Ideam y el SIATA",
+      "u": "https://www.lafm.com.co/actualidad/antiouiq-record-temperatura-historico-diciembre-medellin-33-grados-420913"
+    },
+    {
+      "t": "Semana, 26 de mayo de 2026: el efecto cobija térmica y las noches de Medellín, con el SIATA",
+      "u": "https://www.semana.com/nacion/medellin/articulo/el-bochorno-en-medellin-tiene-explicacion-asi-funciona-el-efecto-cobija-termica/202644/"
+    },
+    {
+      "t": "Alcaldía de Medellín, Plan Distrital de Silvicultura Urbana para Medellín 2025 a 2036",
+      "u": "https://www.medellin.gov.co/sau/manuales/Plan%20Distrital%20de%20Silvicultura%20Urbana%20para%20Medell%C3%ADn%202025-2036.pdf"
+    },
+    {
+      "t": "El Colombiano, 18 de septiembre de 2026: 56 corredores verdes oxigenan un millón de metros cuadrados en Medellín",
+      "u": "https://www.elcolombiano.com/medellin/historia-corredores-verdes-medellin-antioquia-CC41252990"
+    }
+  ]
+}
