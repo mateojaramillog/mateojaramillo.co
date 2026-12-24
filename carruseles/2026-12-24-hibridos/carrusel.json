@@ -1,0 +1,72 @@
+{
+  "id": "2026-12-24-hibridos",
+  "fecha": "24 de diciembre de 2026",
+  "titulo": "Híbridos y eléctricos sin pico y placa",
+  "resumen": "Cuántos se matricularon este año en el Valle de Aburrá, cómo crecieron desde 2018, dónde se matriculan, cuánto ahorran sus dueños y lo que falta medir en la vía.",
+  "video": "DhTkfq-NW56",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Valle de Aburrá, enero a agosto de 2026",
+      "titulo": ["19.633", "híbridos y", "eléctricos"],
+      "bajo": "se matricularon en ocho meses, más de 80 cada día, y circulan sin pico y placa.",
+      "f": "ABC Economía con datos de Fenalco y la ANDI (sep. 2026)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Cómo crecieron",
+      "titulo": "De unos cientos a miles por año",
+      "items": [
+        {"num": "482", "txt": "eléctricos circulaban en el Valle de Aburrá al cierre de 2018.", "f": "EPM, informe de gestión 2018, vía Gente"},
+        {"num": "1.342", "txt": "eléctricos se matricularon solo en junio de 2026 en el Valle de Aburrá.", "f": "Llave Informativa (jul. 2026)"},
+        {"num": "10.179", "txt": "híbridos se matricularon en 2025; en 2024 habían sido 6.334.", "f": "El Colombiano (ene. 2026)"}
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Matriculados desde 2015 por cada 10.000 habitantes",
+      "titulo": "Dónde se matriculan",
+      "filas": [["Envigado", "775,7", false], ["Sabaneta", "655,4", false], ["Medellín", "132,5", true]],
+      "nota": "Cuenta la oficina donde se hizo la matrícula, no dónde vive el dueño ni por dónde anda el carro.",
+      "f": "Aptologia con datos del RUNT (2026)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "El bolsillo",
+      "titulo": "Por qué los compran",
+      "items": [
+        {"num": "$14.869", "txt": "cuesta recorrer 100 km en Medellín con un eléctrico cargado en casa; con gasolina, $40.628.", "f": "Renting Colombia (cálculo para estrato 4)"},
+        {"num": "1 %", "txt": "es el tope del impuesto anual de un eléctrico, y la ley lo deja por fuera del pico y placa. A los híbridos los exime cada ciudad.", "f": "Ley 1964 de 2019, artículos 3 y 6; Alquilame"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Valle de Aburrá",
+      "titulo": "La vía es la misma",
+      "items": [
+        {"num": "2.289.895", "txt": "vehículos circulan hoy en el Valle de Aburrá; en 2005 eran 478.000. Lo que no se ha publicado es cuántos andan cada día sin pico y placa.", "f": "Área Metropolitana, vía El Colombiano (ene. 2026)"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que Movilidad y el Área Metropolitana publiquen cuántos carros circulan sin pico y placa y cuánto pesan en el trancón.",
+        "Que el beneficio sea para los que de verdad andan con electricidad, sin tocar a quien ya compró.",
+        "Que los híbridos nuevos circulen todo el día, menos en la hora pico."
+      ],
+      "pregunta": "¿Vos qué decís, deberían tener pico y placa? Mandáselo a ese amigo que compró híbrido."
+    }
+  ],
+  "fuentes": [
+    {"t": "ABC Economía, 8 de septiembre de 2026: vehículos eléctricos e híbridos matriculados en el Valle de Aburrá, con datos de Fenalco y la ANDI", "u": "https://abceconomia.co/2026/09/08/vehiculos-electricos-e-hibridos-en-colombia/"},
+    {"t": "Gente: un año del primer bus eléctrico de Medellín (482 eléctricos al cierre de 2018, con datos de EPM y la Secretaría de Movilidad)", "u": "https://gente.com.co/un-a%C3%B1o-del-primer-bus-electrico-de-medellin"},
+    {"t": "Llave Informativa, julio de 2026: Antioquia se consolida como líder nacional en movilidad eléctrica", "u": "https://www.llaveinformativa.com/antioquia-se-consolida-lider-nacional-en-movilidad-electrica/"},
+    {"t": "El Colombiano, enero de 2026: casi dos millones de vehículos más en el Valle de Aburrá en 20 años, con datos del Área Metropolitana", "u": "https://www.elcolombiano.com/antioquia/casi-dos-millones-de-vehiculos-en-aburra-en-20-anos-BG32432113"},
+    {"t": "Aptologia, 2026: vehículos eléctricos e híbridos por habitante en Antioquia, con datos del RUNT", "u": "https://www.aptologia.com/hallazgos/vehiculos/envigado/vehiculos-electricos-e-hibridos-por-habitante-mas-alto-antioquia-2026"},
+    {"t": "Renting Colombia: carro eléctrico contra carro de gasolina, costo por 100 kilómetros", "u": "https://www.rentingcolombia.com/localiza-corporativo/blog/carro-electrico-vs-gasolina"},
+    {"t": "Ley 1964 de 2019, por la cual se promueve el uso de vehículos eléctricos en Colombia", "u": "https://www.icbf.gov.co/cargues/avance/compilacion/docs/ley_1964_2019.htm"},
+    {"t": "Alquilame: carros eléctricos e híbridos y el pico y placa", "u": "https://alquilame.co/blog/carros-electricos-hibridos-pico-y-placa"}
+  ]
+}
