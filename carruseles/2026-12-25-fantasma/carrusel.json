@@ -1,0 +1,68 @@
+{
+  "id": "2026-12-25-fantasma",
+  "fecha": "25 de diciembre de 2026",
+  "titulo": "El trancón que nadie causó",
+  "resumen": "Cómo se arma un trancón sin choque ni obra, a qué velocidad viaja el frenazo hacia atrás, cuánto ayuda manejar parejo, qué distancia pide la ley y cuántos vehículos hay hoy en el Valle de Aburrá.",
+  "video": "DhWWf3sJg1q",
+  "color": "lima",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Un experimento en Japón, 2008",
+      "titulo": ["22 carros", "y ningún", "obstáculo"],
+      "bajo": "bastaron para que en una pista redonda, sin semáforos ni cruces, se armara un trancón que nadie causó.",
+      "f": "Sugiyama y otros, New Journal of Physics (2008)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Cómo se arma",
+      "titulo": "Un frenazo que viaja",
+      "items": [
+        {"num": "30 km/h", "txt": "era la velocidad pareja que les pidieron a los 22 conductores en una pista de 230 metros. Aun así, un cambio de velocidad le dio la vuelta a la pista y hubo carros parados.", "f": "Sugiyama y otros (2008), vía EurekAlert"},
+        {"num": "20 km/h", "txt": "es la velocidad a la que el trancón se mueve hacia atrás, al revés de los carros. Por eso, cuando vos llegás, el que frenó de primero ya va lejos.", "f": "Tadaki y otros, New Journal of Physics (2013)"}
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Manejar parejo ayuda",
+      "titulo": "Un solo conductor cambia la fila",
+      "items": [
+        {"num": "76,2 %", "txt": "menos frenazos hubo en una fila de 21 vehículos cuando uno solo, con un conductor entrenado, manejó parejo y sin pegarse.", "f": "Stern y otros, pista de la Universidad de Arizona (2017)"},
+        {"num": "22,1 %", "txt": "menos combustible gastó toda la fila en esa misma prueba.", "f": "Stern y otros (2017), tabla 3"}
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Distancia mínima con el carro de adelante",
+      "titulo": "Lo que pide la ley",
+      "filas": [["Hasta 30 km/h", "10 m", true], ["De 30 a 60 km/h", "20 m", false], ["De 60 a 80 km/h", "25 m", false], ["80 km/h o más", "30 m", false]],
+      "nota": "10 metros son más o menos dos carros. La misma norma pide tener en cuenta el piso mojado, la visibilidad y el peso del vehículo.",
+      "f": "Código Nacional de Tránsito, Ley 769 de 2002, artículo 108"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Valle de Aburrá",
+      "titulo": "Cada vez más pegados",
+      "items": [
+        {"num": "2.289.895", "txt": "vehículos circulaban en el Valle de Aburrá en 2024; en 2005 eran 478.000, casi cinco veces menos. Con más vehículos en la misma vía, cualquier frenazo se vuelve fila.", "f": "Área Metropolitana, vía El Colombiano (ene. 2026)"}
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que la Secretaría de Movilidad estudie en qué vías y a qué horas pasa esto en Medellín; no conozco un estudio público que lo mida en la ciudad.",
+        "Que el bus y el metro vuelvan a ser la mejor opción, para que haya menos carros pegados en la vía."
+      ],
+      "pregunta": "¿En qué vía te toca el trancón sin explicación? Mandáselo al que siempre maneja pegado."
+    }
+  ],
+  "fuentes": [
+    {"t": "EurekAlert, 4 de marzo de 2008: el experimento de Sugiyama y otros con 22 carros en una pista de 230 metros (New Journal of Physics)", "u": "https://www.eurekalert.org/news-releases/677375"},
+    {"t": "Sugiyama y otros, Traffic jams without bottlenecks, New Journal of Physics 10, 033001 (2008)", "u": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/93262/NewJPhys_10_033001.pdf"},
+    {"t": "Tadaki y otros, Phase transition in traffic jam experiment on a circuit, New Journal of Physics 15, 103034 (2013)", "u": "https://ir.library.osaka-u.ac.jp/repo/ouka/all/93261/NewJPhys_15_103034.pdf"},
+    {"t": "Stern y otros, Dissipation of stop-and-go waves via control of autonomous vehicles: field experiments (2017), tabla 3", "u": "https://arxiv.org/abs/1705.01693v1"},
+    {"t": "Ley 769 de 2002, Código Nacional de Tránsito Terrestre, artículo 108", "u": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=5557"},
+    {"t": "El Colombiano, enero de 2026: casi dos millones de vehículos más en el Valle de Aburrá en 20 años, con datos del Área Metropolitana", "u": "https://www.elcolombiano.com/antioquia/casi-dos-millones-de-vehiculos-en-aburra-en-20-anos-BG32432113"}
+  ]
+}
