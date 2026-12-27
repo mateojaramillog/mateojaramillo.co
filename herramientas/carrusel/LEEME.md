@@ -18,3 +18,7 @@ Cada video (reel) tiene su carrusel: 6 láminas de 1080 x 1350 con cifras del mi
 - Sitio personal: nada de partidos, logos de partido ni la palabra candidato.
 - Ni nombres ni fotos de menores o de víctimas. En suicidio, nunca método ni lugar; en consumo, nunca nombres de colegios.
 - Español colombiano, voseo al lector, sin rayas largas, punto medio ni comillas curvas.
+
+## Carruseles rehechos el 27 de diciembre de 2026
+
+Los de autorizaciones, abuelos, colegio, top 10, celulares, drogas, pólvora y motos se rehicieron con la marca nueva. No se vuelven a correr con `render.py`, ya que algunos traen tipos de lámina que ese programa no conoce (por ejemplo `cambio`, el de antes y ahora en motos).

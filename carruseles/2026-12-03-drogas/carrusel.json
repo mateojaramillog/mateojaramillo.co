@@ -4,7 +4,6 @@
  "titulo": "1 de cada 4 probó su primera droga ilegal con 13 años o menos",
  "resumen": "Cómo empieza el consumo en el colegio y cómo llega la ciudad cuando ya es tarde.",
  "video": "DgdTyonpAuQ",
- "acento": "rojo",
  "laminas": [
   {
    "tipo": "portada",
@@ -67,7 +66,8 @@
     ]
    ],
    "nota": "Las atenciones por trastornos mentales asociados a drogas se duplicaron en diez años. Y en 2026 las intoxicaciones subieron 18 % (de 505 a 596), la mayoría en la casa.",
-   "f": "RIPS, Secretaría de Salud de Medellín; intoxicaciones: Secretaría de Salud, julio de 2026."
+   "f": "RIPS, Secretaría de Salud de Medellín; intoxicaciones: Secretaría de Salud, julio de 2026.",
+   "grande": true
   },
   {
    "tipo": "cierre",
@@ -75,7 +75,7 @@
    "puntos": [
     "Prevención desde sexto, no desde once.",
     "Volver a medir el consumo por comuna: el último estudio con ese detalle es de 2019.",
-    "Si necesitás ayuda: Línea Amiga 106 o (604) 444 44 48, gratis, las 24 horas."
+    "Si necesitás ayuda: Línea Amiga 106 o (604) 444 44 48, gratis, las 24 horas."
    ],
    "pregunta": "Papá, mamá, profe: ¿a qué edad vio el primer caso cerca? Cuéntelo sin nombres."
   }
@@ -96,5 +96,6 @@
   {
    "t": "Estudio de Salud Mental Medellín 2019, Universidad CES y Alcaldía"
   }
- ]
+ ],
+ "color": "lima"
 }
