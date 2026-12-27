@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0E1A2B">
 <title>Mateo Jaramillo Gallego | Construyamos la Medellín del presente</title>
 <meta name="description" content="Mateo Jaramillo Gallego, politólogo de Medellín. Noticias de Medellín y Antioquia, la píldora diaria con datos y fuentes, y temas de ciudad.">
 <meta property="og:title" content="Mateo Jaramillo Gallego | Construyamos la Medellín del presente">
@@ -18,135 +19,33 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Mateo Jaramillo Gallego","url":"https://mateojaramillo.co/","image":"https://mateojaramillo.co/img/hero.jpg","jobTitle":"Politólogo","homeLocation":{"@type":"Place","name":"Medellín, Antioquia, Colombia"},"sameAs":["https://www.instagram.com/mateojaramillo.co/","https://www.tiktok.com/@mateojaramillo.co","https://www.facebook.com/profile.php?id=61580214434905"]}</script>
 <link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
-<style>
-/* VOICE  occasion: sitio personal de alguien dedicado a lo público, cercano y serio a la vez
-   IDEA   el feed de sus redes hecho página: papel arrugado, franjas de color apiladas, polaroid con cinta, notas a mano
-   PICTURE su foto en polaroid sobre el papel verde, con el titular en franjas negras y amarillas
-   COLOUR papel hueso, verde Antioquia dominante, amarillo de apoyo, rojo solo como acento, tinta casi negra
-   TYPE   Anton para las franjas, Montserrat (equivalente libre de Gotham) para todo lo demás, Caveat para lo escrito a mano, Source Serif para leer
-   LAYOUT barra de navegación; portada a todo lo ancho; píldora; temas; videos en carrusel; quién soy; contacto; pie */
-:root{color-scheme:light;--bg:light-dark(#F3EFE6,#141619);--card:light-dark(#FFFDF8,#1D2024);--ink:light-dark(#16181C,#F1EEE6);--ink2:light-dark(#4A4F57,#B4BAC2);--line:light-dark(#DCD5C4,#30353C);--verde:#01954A;--verde2:light-dark(#017A3D,#3CC782);--amarillo:#FFC702;--rojo:#E03034;--negro:#16181C}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:70px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,system-ui,sans-serif;overflow-x:clip}
-body::before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.35;z-index:0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .45 0 0 0 0 .35 0 0 0 .18 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-main,header,footer{position:relative;z-index:1}
-h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--verde2)}
-.band{padding-block:clamp(40px,6vw,80px);padding-inline:max(5vw,16px)}
-.in{max-width:1180px;margin:0 auto}
-.fr{display:inline-block;font:400 clamp(30px,5.4vw,58px)/1.02 Anton,Impact,sans-serif;text-transform:uppercase;padding:.06em .22em .02em;background:var(--negro);color:#fff;transform:rotate(-1.2deg);box-shadow:0 2px 0 rgba(0,0,0,.15)}
-.fr.am{background:var(--amarillo);color:var(--negro);transform:rotate(.8deg)}
-.fr.ve{background:var(--verde);color:#fff;transform:rotate(-.4deg)}
-.fr.bl{background:#fff;color:var(--negro);transform:rotate(.6deg)}
-.fr.sm{font-size:clamp(24px,3.6vw,38px)}
-.mano{font:600 clamp(22px,2.6vw,28px)/1.1 Caveat,cursive}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:10px 20px;border-radius:999px;font:700 15px Montserrat,sans-serif;text-decoration:none;border:2px solid var(--negro);cursor:pointer}
-.btn.neg{background:var(--negro);color:#fff}.btn.am{background:var(--amarillo);color:var(--negro)}.btn.cl{background:transparent;color:var(--ink);border-color:currentColor}
-.btn:focus-visible,a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--amarillo);outline-offset:2px}
-.sec-t{display:flex;flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:22px}
-.lead{font-size:17px;color:var(--ink2);max-width:62ch;margin-top:10px}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
-.gi .gl{display:block;font-size:.75em;opacity:.75;margin-top:2px}
-.carta-intro{font-size:1.12em;line-height:1.5}
-.carta-mas summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:6px;margin:6px 0 4px;padding:11px 18px;border-radius:999px;background:var(--amarillo,#FFCC00);color:#16181C;font-weight:700}
-.carta-mas summary::-webkit-details-marker{display:none}
-.carta-mas summary small{font-weight:400;opacity:.8}
-.carta-mas .ce,.carta-mas[open] .ab{display:none}
-.carta-mas[open] .ce{display:inline}
-.carta-mas[open] summary{margin-bottom:14px}
-.afondo{margin:0 0 26px}.af-t{font:700 13px Montserrat,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--ink2);margin-bottom:8px}
-.af{display:block;max-width:640px;background:var(--card);border:2px solid var(--negro);border-left:10px solid var(--verde);border-radius:6px;padding:14px 18px;text-decoration:none;color:var(--ink)}
-.af b{display:block;font-size:18px;line-height:1.25;margin-bottom:4px}.af span{font-size:14.5px;color:var(--ink2)}.af:hover b{color:var(--verde2)}
-.af-m{font-size:14px;margin-top:10px}
-</style>
+<link rel="stylesheet" href="/css/marca.css?v=2">
+<link rel="stylesheet" href="/css/sitio.css?v=2">
 </head>
 <body>
-
-<style>
-.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-.top .in{display:flex;align-items:center;gap:14px;padding:10px max(5vw,16px);max-width:none}
-.marca{font:400 22px/1 Anton,sans-serif;text-transform:uppercase;text-decoration:none;color:var(--ink);white-space:nowrap}
-.marca span{background:var(--amarillo);color:var(--negro);padding:0 6px;margin-left:4px}
-.nav{display:flex;gap:4px;margin-left:auto;overflow-x:auto;scrollbar-width:none}
-.nav::-webkit-scrollbar{display:none}
-.nav a{flex:none;padding:10px 12px;border-radius:999px;font-weight:600;font-size:14px;color:var(--ink);text-decoration:none}
-.nav a:hover{background:var(--card)}
-.nav a.wa{background:var(--verde);color:#fff}
-@media(max-width:700px){.top .in{flex-wrap:wrap;gap:4px}.nav{margin-left:0;width:100%}}
-</style>
-<header class="top"><div class="in">
-  <a class="marca" href="#inicio"><img src="img/isologo.svg" alt="Mateo Jaramillo Gallego" width="117" height="46"></a>
-  <nav class="nav" aria-label="Secciones">
-    <a href="#carta">Mi carta</a><a href="#hoy">Noticias de hoy</a><a href="#pildora">Píldora diaria</a><a href="#temas">Temas de ciudad</a><a href="#videos">Videos</a>
-      <a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a class="wa" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Recibila en WhatsApp</a>
-  </nav>
-</div></header>
+<header class="top"><a class="iso" href="#inicio"><img src="img/isologo.svg" alt="Mateo Jaramillo Gallego" width="193" height="76"></a>
+  <nav aria-label="Secciones"><a href="#hoy">Noticias</a><a href="#pildora">Píldora</a><a href="#temas">Temas</a><a href="#videos">Videos</a><a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a class="btn" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Canal de WhatsApp</a></nav>
+  <button class="mb" aria-expanded="false">Menú</button></header>
+<div class="men"><div><a href="#carta">Mi carta</a><a href="#hoy">Noticias</a><a href="#pildora">Píldora</a><a href="#temas">Temas</a><a href="#videos">Videos</a><a href="#carruseles">Carruseles</a><a href="#quien">Quién soy</a><a href="#recorrido">Mi recorrido</a><a href="#contacto">Contanos</a></div><a class="btn" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Canal de WhatsApp</a></div>
 
 <main>
-<style>
-.hero{background:var(--verde);color:#fff;position:relative;overflow:hidden}
-.hero::after{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;background:radial-gradient(120% 80% at 80% 10%,rgba(255,255,255,.18),transparent 60%),radial-gradient(90% 70% at 10% 100%,rgba(0,0,0,.22),transparent 60%)}
-.hero .in{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;position:relative;z-index:1}
-.h-tit{display:flex;flex-direction:column;align-items:flex-start;gap:8px}
-.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.h-tit .fr{font-size:clamp(36px,6.4vw,76px)}
-.h-txt{font-size:18px;max-width:46ch;margin-top:22px;color:#F2FBF5}
-.h-btn{display:flex;gap:10px;flex-wrap:wrap;margin-top:24px}
-.h-btn .cl{color:#fff;border-color:#fff}
-.pol{position:relative;justify-self:center;width:min(100%,380px);background:#fff;padding:14px 14px 58px;transform:rotate(2.4deg);box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
-.pol img{display:block;width:100%;aspect-ratio:4/4.3;object-fit:cover;object-position:50% 30%}
-.pol .cinta{position:absolute;top:-14px;left:50%;width:120px;height:32px;margin-left:-60px;background:rgba(255,199,2,.82);transform:rotate(-4deg)}
-.pol .mano{position:absolute;left:18px;right:18px;bottom:12px;color:var(--negro);text-align:center}
-.nota{position:absolute;right:-10px;bottom:70px;background:var(--amarillo);color:var(--negro);padding:10px 14px;transform:rotate(-5deg);box-shadow:0 8px 18px -10px rgba(0,0,0,.5);max-width:180px}
-.nota b{display:block;font:400 30px/1 Anton,sans-serif}
-.nota small{display:block;font-size:12px;line-height:1.3;font-weight:600}
-@media(max-width:760px){.hero .in{grid-template-columns:1fr}.pol{width:min(86%,340px);margin-top:10px}.nota{right:-4px}}
-</style>
-<section class="band hero" id="inicio"><div class="in">
-  <div>
-    <h1 class="h-tit">
-      <span class="vh">Mateo Jaramillo Gallego: </span>
-      <span class="ln">Construyamos la</span>
-      <span class="med"><svg viewBox="-9 -9 163 118" aria-hidden="true" focusable="false"><polyline points="0,100 34.9,43.75 57.6,78.1 90,0 145,100" fill="none" stroke="#C6F432" stroke-width="16" stroke-linejoin="round" stroke-linecap="round"/></svg>Medellín</span>
-      <span class="ln">del presente</span>
-    </h1>
-    <p class="h-txt">Soy Mateo Jaramillo, politólogo, papá de Emi y Gabi. Acá les cuento con datos lo que pasa en la ciudad y en el departamento, y lo que podemos hacer para cambiarlo.</p>
-    <div class="h-btn">
-      <a class="btn am" href="#carta">Leer mi carta</a>
-      <a class="btn cl" href="#pildora">La píldora de hoy</a>
-    </div>
-  </div>
-  <figure class="pol" style="margin:0">
-    <span class="cinta"></span>
-    <img src="img/hero.jpg" alt="Mateo Jaramillo con Medellín de fondo">
-    <span class="mano">con datos, con fuentes y sin rodeos</span>
-    <div class="nota"><b>2.528.343</b><small>habitantes: el año más poblado de Medellín fue 2025 (DANE)</small></div>
-  </figure>
+<section class="vu" id="inicio"><div class="fijo">
+  <h1 class="lema"><span class="vh">Mateo Jaramillo Gallego: </span><span class="c">Construyamos la</span> <span class="med"><svg viewBox="-9 -9 163 118" aria-hidden="true" focusable="false"><polyline points="0,100 34.9,43.75 57.6,78.1 90,0 145,100" fill="none" stroke="#C6F432" stroke-width="16" stroke-linejoin="round" stroke-linecap="round" pathLength="1"/></svg>Medellín</span> <span class="c c2">del presente</span></h1>
+  <picture class="ini"><source media="(prefers-reduced-motion:reduce) and (max-aspect-ratio:20/21)" srcset="img/ciudad/p/fija.webp"><source media="(prefers-reduced-motion:reduce)" srcset="img/ciudad/h/fija.webp"><source media="(max-aspect-ratio:20/21)" srcset="img/ciudad/p/inicio.webp"><img src="img/ciudad/h/inicio.webp" alt="" fetchpriority="high"></picture>
+  <canvas id="cv" role="img" aria-label="El valle de Aburrá de noche, con las luces de la ciudad prendiéndose"></canvas>
+  <div class="pie0 v" data-r="-1,.13"><p>Soy Mateo Jaramillo, politólogo, papá de Emi y Gabi. Acá les cuento con datos lo que pasa en la ciudad y en el departamento, y lo que podemos hacer para cambiarlo.</p><div class="bt"><a class="btn" href="#pildora">La píldora de hoy</a><a class="btn b2" href="#carta">Leer mi carta</a></div></div>
+  <div class="dt" data-r=".2,.4"><b class="dis">2.528.343</b><div class="bx"><p>habitantes: el año más poblado de Medellín fue 2025.</p><small>DANE</small></div></div>
+  <div class="dt" data-r=".45,.64"><b class="dis">45 de cada 100</b><div class="bx"><p>familias de Medellín pagan arriendo.</p><small>Alcaldía de Medellín, Encuesta de Calidad de Vida 2025</small></div></div>
+  <div class="dt" data-r=".69,.92"><b class="dis">153 horas</b><div class="bx"><p>al año pierde en el trancón quien maneja en hora pico.</p><small>TomTom, datos de 2025</small></div></div>
+  <p class="rel">Relieve real del valle; los edificios son ilustración</p>
 </div></section>
 
-<style>
-#carta{background:var(--bg)}
-.carta{max-width:760px;margin:0 auto;background:var(--card);border:1px solid var(--line);padding:clamp(22px,5vw,56px);box-shadow:0 18px 40px -26px rgba(0,0,0,.45);position:relative;transform:rotate(-.3deg)}
-.carta::before{content:"";position:absolute;top:-14px;left:40px;width:110px;height:30px;background:rgba(255,199,2,.8);transform:rotate(-3deg)}
-.carta h2{font:400 clamp(28px,4vw,40px)/1.05 Anton,sans-serif;text-transform:uppercase;margin-bottom:18px}
-.carta p,.carta li{font:400 17.5px/1.7 "Source Serif 4",Georgia,serif;color:var(--ink)}
-.carta p+p{margin-top:14px}
-.carta ol{margin:14px 0 14px;padding-left:24px;display:grid;gap:8px}
-.carta li::marker{font-weight:700;color:var(--verde2)}
-.firma{margin-top:26px}
-.firma .mano{font-size:34px;color:var(--verde2)}
-.firma b{display:block;font:700 15px Montserrat,sans-serif}
-.lema{display:inline-block;margin-top:22px;background:var(--verde);color:#fff;font:400 22px/1.1 Anton,sans-serif;text-transform:uppercase;padding:8px 14px;transform:rotate(-1deg)}
-.nota-f{font-size:13px;color:var(--ink2);margin-top:18px;border-top:1px dashed var(--line);padding-top:10px}
-.carta-acc{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}
-</style>
-<section class="band" id="carta"><div class="in">
-  <article class="carta">
-    <h2>Una invitación</h2>
-    <p class="carta-intro">A Medellín le sobran diagnósticos y le falta un acuerdo. Te propongo uno sencillo, de cinco puntos tan básicos que nadie, de ningún partido, pueda decir que está en contra.</p>
-    <details class="carta-mas" id="cartaMas"><summary><span class="ab">Leer la carta completa</span><span class="ce">Cerrar la carta</span> <small>(3 minutos)</small></summary>
-    <p>Les escribo como lo que soy: un medellinense de <span id="edad">38</span> años, papá de dos niñas, que ha pasado casi toda su vida profesional en la calle, escuchando a la gente de los barrios, buscando soluciones que a veces funcionaron y a veces no, y aprendiendo, sobre todo, que a esta ciudad le sobran diagnósticos y le falta un acuerdo.</p>
+<section class="yo" id="carta"><div class="yf"><img src="img/hero.jpg" alt="Mateo Jaramillo con Medellín de fondo" width="900" height="967"></div><div class="yt">
+  <h2 class="dis t-l">Una invitación</h2>
+  <p class="big">A Medellín le sobran diagnósticos y le falta un acuerdo.</p>
+  <p class="lead">Te propongo uno sencillo, de cinco puntos tan básicos que nadie, de ningún partido, pueda decir que está en contra.</p>
+  <details class="carta-mas" id="cartaMas"><summary class="btn"><span class="ab">Leer la carta completa (3 minutos)</span><span class="ce">Cerrar la carta</span></summary>
+    <p>Les escribo como lo que soy: un medellinense de <span id="edad" class="edad">38</span> años, papá de dos niñas, que ha pasado casi toda su vida profesional en la calle, escuchando a la gente de los barrios, buscando soluciones que a veces funcionaron y a veces no, y aprendiendo, sobre todo, que a esta ciudad le sobran diagnósticos y le falta un acuerdo.</p>
     <p>Cada tanto alguien en Medellín propone un acuerdo sobre lo fundamental; la frase es vieja y prestada, y casi siempre termina igual, pues se queda en un salón con las mismas personas de siempre y al día siguiente seguimos igual de divididos. Yo quiero proponer otro, uno que baje de la sala de juntas a la cocina, ya que en nuestras casas, cuando nos sentamos a repartir la vida, nadie pregunta por quién votó el otro, qué religión tiene ni a quién quiere; lo que se acuerda es quién lava los platos, quién saca la basura, quién cocina y a qué hora se apaga la música.</p>
     <p>Medellín es nuestra otra casa, con una diferencia que lo cambia todo: esta casa no la escogimos, y a la gente con la que la compartimos tampoco. Ahora bien, si el acuerdo es tan sencillo, ¿por qué nos cuesta tanto? Mi respuesta es que hace décadas los gobiernos no se ocupan de lavar los platos; se ocupan de dejar un legado, una obra grande y costosa con una placa que lleve su nombre, mientras lo de todos los días sigue esperando.</p>
     <p>A mi generación no le tocó la Tacita de Plata, ni la bonanza textil, ni el letrero de Coltejer prendido; tampoco le tocó la ciudad de las bombas ni el miedo de no poder salir a la esquina. De esas dos historias vivimos, una para enorgullecernos y otra para asustarnos, y ninguna de las dos es la nuestra. Lo que sí nos tocó es una ciudad al límite: al límite las vías, el relleno sanitario y la vivienda (hoy 45 de cada 100 familias de Medellín pagan arriendo), y al límite las laderas que, en cada temporada de lluvias, nos vuelven a poner a contar damnificados.</p>
@@ -160,295 +59,94 @@ h1,h2,h3{margin:0;text-wrap:balance;line-height:1.08}p{margin:0}a{color:var(--ve
     </ol>
     <p>Para estar de acuerdo con esto no hay que ser de izquierda ni de derecha; basta con vivir aquí. Se dice fácil, y por eso mismo llevamos tanto tiempo sin hacerlo.</p>
     <p>Si compartís este acuerdo, te invito a quedarte: leé la píldora de cada día y contame qué pasa en tu barrio, pues de ahí salen los temas que trabajamos. Hemos atravesado momentos mucho más difíciles y siempre hemos sabido reponernos; esta vez tampoco vamos a ser inferiores al momento, con una sola premisa: no nos toca sobrevivir al cambio, nos toca liderarlo.</p>
-    <span class="lema">Construyamos la Medellín del presente</span>
-    <div class="firma"><img class="firma-img" src="img/firma-lima.svg" alt="Mateo" width="160" height="48"><b>Mateo Jaramillo Gallego</b></div>
-    <div class="carta-acc"><a class="btn neg" href="#contacto">Contame qué pasa en tu barrio</a><a class="btn cl" href="#pildora">Leer la píldora de hoy</a></div>
+    <p class="cierre">Construyamos la Medellín del presente</p>
+    <div class="firma"><img class="firma-img" src="img/firma-lima.svg" alt="Mateo" width="180" height="54"><b>Mateo Jaramillo Gallego</b></div>
+    <div class="carta-acc"><a class="btn" href="#contacto">Contame qué pasa en tu barrio</a><a class="btn b2" href="#pildora">Leer la píldora de hoy</a></div>
     <p class="nota-f">Cifra de arriendo: Alcaldía de Medellín, Encuesta de Calidad de Vida 2025.</p>
-    </details>
-  </article>
+  </details>
 </div></section>
+<div class="riz" style="background:var(--noche);--b:#16263C" data-riz aria-hidden="true"><svg viewBox="0 0 1440 180" preserveAspectRatio="none"><path class="r1" d="M0 180L0 159.6L8 157.2L16 151.0L24 146.8L32 142.8L40 139.1L48 135.3L56 136.4L64 135.8L72 129.9L80 128.6L88 122.8L96 118.8L104 113.3L112 111.1L120 108.0L128 108.5L136 105.4L144 97.7L152 91.3L160 90.7L168 91.3L176 90.6L184 91.3L192 88.3L200 89.7L208 90.4L216 88.3L224 89.5L232 88.1L240 86.2L248 89.6L256 93.2L264 91.2L272 93.7L280 92.4L288 91.2L296 89.1L304 88.2L312 91.3L320 86.0L328 81.9L336 75.6L344 77.1L352 74.3L360 73.4L368 76.9L376 83.6L384 89.0L392 94.3L400 93.6L408 93.6L416 85.6L424 80.3L432 77.7L440 76.6L448 74.9L456 72.8L464 72.6L472 73.9L480 77.4L488 80.9L496 81.1L504 78.9L512 80.1L520 76.5L528 71.6L536 65.9L544 63.4L552 62.8L560 62.0L568 59.3L576 62.5L584 62.5L592 58.8L600 56.3L608 59.4L616 59.5L624 64.8L632 61.3L640 59.3L648 57.6L656 58.5L664 59.3L672 61.3L680 59.1L688 50.9L696 48.8L704 54.1L712 55.8L720 60.9L728 60.5L736 59.2L744 55.2L752 55.1L760 51.7L768 53.8L776 49.6L784 50.1L792 51.3L800 51.7L808 47.8L816 42.0L824 40.0L832 36.3L840 31.9L848 33.5L856 37.9L864 44.0L872 45.4L880 48.0L888 49.1L896 48.3L904 49.6L912 53.6L920 60.7L928 64.4L936 66.0L944 70.4L952 73.9L960 77.4L968 78.4L976 83.1L984 87.0L992 89.2L1000 88.5L1008 86.7L1016 82.8L1024 78.4L1032 74.6L1040 74.2L1048 73.1L1056 76.3L1064 75.1L1072 74.3L1080 73.1L1088 64.4L1096 61.9L1104 67.9L1112 67.5L1120 63.6L1128 59.7L1136 58.7L1144 54.9L1152 52.6L1160 47.5L1168 44.4L1176 37.0L1184 30.9L1192 26.3L1200 20.2L1208 19.3L1216 19.7L1224 16.7L1232 13.2L1240 13.9L1248 13.1L1256 14.2L1264 11.0L1272 7.5L1280 5.4L1288 5.8L1296 6.0L1304 5.8L1312 7.2L1320 10.4L1328 12.9L1336 12.0L1344 12.2L1352 13.4L1360 18.0L1368 18.1L1376 22.0L1384 31.8L1392 36.5L1400 37.9L1408 38.0L1416 46.3L1424 48.5L1432 49.1L1440 50.9L1440 180Z"/><path class="r2" d="M0 180L0 179.5L8 179.5L16 179.5L24 179.5L32 179.5L40 179.5L48 179.5L56 179.5L64 179.5L72 179.5L80 179.5L88 179.5L96 179.5L104 179.5L112 179.5L120 179.5L128 179.5L136 179.5L144 179.5L152 179.5L160 179.5L168 179.5L176 179.5L184 179.5L192 176.6L200 178.4L208 178.7L216 179.0L224 179.5L232 179.5L240 179.5L248 179.5L256 179.5L264 179.5L272 179.5L280 179.5L288 179.5L296 179.5L304 179.5L312 177.2L320 177.7L328 177.9L336 175.9L344 175.6L352 172.8L360 174.6L368 176.9L376 179.5L384 179.5L392 179.5L400 179.5L408 179.5L416 179.5L424 179.5L432 178.5L440 178.5L448 179.0L456 175.5L464 174.5L472 174.4L480 170.9L488 167.2L496 166.0L504 165.9L512 167.2L520 168.7L528 165.6L536 164.8L544 162.5L552 165.9L560 173.1L568 175.4L576 176.6L584 176.2L592 173.6L600 175.6L608 175.6L616 173.6L624 173.6L632 174.9L640 174.6L648 174.6L656 175.6L664 176.2L672 177.9L680 178.5L688 178.2L696 177.7L704 178.4L712 179.5L720 179.5L728 179.5L736 179.5L744 179.5L752 179.5L760 179.5L768 179.5L776 179.5L784 179.5L792 179.5L800 179.5L808 179.5L816 179.5L824 179.5L832 179.5L840 179.5L848 179.5L856 179.5L864 178.7L872 176.2L880 173.6L888 172.6L896 171.0L904 166.4L912 163.3L920 162.0L928 164.1L936 162.5L944 161.5L952 159.4L960 159.2L968 163.0L976 170.6L984 174.4L992 172.8L1000 170.2L1008 164.9L1016 158.9L1024 156.1L1032 152.8L1040 153.5L1048 155.8L1056 156.3L1064 157.9L1072 158.4L1080 159.0L1088 158.4L1096 159.6L1104 168.2L1112 172.4L1120 171.0L1128 169.0L1136 164.6L1144 157.6L1152 158.2L1160 159.4L1168 159.4L1176 160.0L1184 156.9L1192 151.5L1200 151.0L1208 151.2L1216 151.7L1224 150.1L1232 150.1L1240 151.2L1248 150.4L1256 149.2L1264 146.9L1272 143.4L1280 141.2L1288 140.9L1296 139.7L1304 137.9L1312 136.6L1320 135.8L1328 136.3L1336 144.3L1344 143.3L1352 144.0L1360 143.8L1368 143.0L1376 139.9L1384 139.4L1392 142.2L1400 145.1L1408 143.8L1416 146.3L1424 148.9L1432 149.4L1440 152.2L1440 180Z"/></svg></div>
 
-<style>
-#hoy{padding-bottom:0}
-.hoy-h{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:18px}
-.hoy-f{font-weight:700;color:var(--verde2)}
-.nots{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px}
-.no{display:flex;flex-direction:column;gap:8px;background:var(--card);border:1px solid var(--line);border-top:5px solid var(--verde);padding:16px 16px 14px;text-decoration:none;color:var(--ink);min-height:150px}
-.no[data-z=Antioquia]{border-top-color:var(--amarillo)}
-.no:hover{border-color:var(--ink)}
-.no small{font-size:12.5px;font-weight:700;color:var(--ink2)}
-.no b{font:600 17px/1.35 "Source Serif 4",Georgia,serif}
-.no span{margin-top:auto;font-size:13px;font-weight:700;color:var(--verde2)}
-.hoy-n{font-size:13px;color:var(--ink2);margin-top:14px}
-</style>
-<section class="band" id="hoy"><div class="in">
-  <div class="hoy-mast">
-    <h2>Hoy en Medellín y Antioquia</h2>
+<section class="sec sup" id="hoy"><div class="in">
+  <div class="cab"><div>
+    <h2 class="dis t-l">Hoy en Medellín y Antioquia</h2>
     <div class="hoy-f" id="hoyF">Domingo 27 de diciembre de 2026</div>
-  </div>
-  <div class="hoy-h">
-    <div class="pil-bar" id="hoyBar" role="group" aria-label="Filtrar noticias" style="margin:0"></div>
-  </div>
-  <div class="nots" id="nots" style="margin-top:12px"></div>
-  <p class="hoy-n">Esta sección se actualiza cada mañana. Los titulares son resúmenes propios; la noticia completa está en cada medio.</p>
+  </div><div class="tabs" id="hoyBar" role="group" aria-label="Filtrar noticias"></div></div>
+  <div class="nt" id="nots"></div>
+  <p class="fu hoy-n">Esta sección se actualiza cada mañana. Los titulares son resúmenes propios; la noticia completa está en cada medio.</p>
 </div></section>
 
-<style>
-.pil-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
-.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--card);color:var(--ink);font:600 14px Montserrat,sans-serif;cursor:pointer}
-.chip[aria-pressed=true]{background:var(--negro);border-color:var(--negro);color:#fff}
-.pil-head{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:18px}
-.pil-fecha{font-weight:700;color:var(--verde2)}
-.pil-tit{font:600 clamp(22px,2.6vw,30px)/1.25 "Source Serif 4",Georgia,serif;margin-top:6px;max-width:40ch}
-.tarjetas{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
-.tj{background:var(--card);border:1px solid var(--line);display:flex;flex-direction:column;box-shadow:0 10px 26px -20px rgba(0,0,0,.5)}
-.tj-vis{padding:22px 20px 20px;color:#fff;position:relative;min-height:230px;display:flex;flex-direction:column;justify-content:space-between;gap:14px}
-.tj-vis.v{background:var(--verde)}.tj-vis.a{background:var(--amarillo);color:var(--negro)}.tj-vis.n{background:var(--negro)}.tj-vis.r{background:var(--rojo)}
-.tj-k{font-size:12.5px;font-weight:700;line-height:1.35;opacity:.92}
-.tj-num{font:400 clamp(48px,7vw,72px)/.95 Anton,sans-serif}
-.tj-bajo{font-weight:600;font-size:15px;line-height:1.35}
-.cmp{display:grid;gap:10px}
-.cmp-r{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;font-weight:600;font-size:14px}
-.cmp-b{height:14px;background:rgba(255,255,255,.35);grid-column:1/-1}
-.cmp-b i{display:block;height:100%;background:#fff}
-.tj-vis.a .cmp-b{background:rgba(0,0,0,.15)}.tj-vis.a .cmp-b i{background:var(--negro)}
-.cmp-r b{font:400 26px/1 Anton,sans-serif;white-space:nowrap}
-.cita{font:600 clamp(19px,2.2vw,22px)/1.35 "Source Serif 4",Georgia,serif}
-.tj-body{padding:18px 20px 20px;display:flex;flex-direction:column;gap:12px;flex:1}
-.tj-body p{color:var(--ink2);font-size:15px}
-.tj-f{font-size:13px;color:var(--ink2);border-top:1px dashed var(--line);padding-top:10px;margin-top:auto}
-.tj-f b{color:var(--ink)}
-.tj-acc{display:flex;gap:8px;flex-wrap:wrap}
-.mini{min-height:44px;padding:8px 14px;border-radius:999px;border:2px solid var(--ink);background:transparent;color:var(--ink);font:700 13px Montserrat,sans-serif;cursor:pointer}
-.mini.ok{background:var(--verde);border-color:var(--verde);color:#fff}
-</style>
-<section class="band" id="pildora"><div class="in">
-  <div class="sec-t">
-    <span class="fr ve sm">Píldora diaria</span>
-  </div>
-  <div class="pil-bar" id="pilBar" role="group" aria-label="Escoger edición"></div>
-  <div class="pil-head">
-    <div><div class="pil-fecha" id="pilFecha"></div><h2 class="pil-tit" id="pilTit"></h2></div>
-  </div>
-  <div class="tarjetas" id="pilCards"></div>
+<section class="sec" id="pildora" style="--s:var(--sup)"><div class="in">
+  <div class="cab"><div><h2 class="dis t-l">Píldora diaria</h2><p class="hoy-f" id="pilFecha"></p></div></div>
+  <div class="tabs des" id="pilBar" role="group" aria-label="Escoger edición"></div>
+  <h3 class="pt" id="pilTit"></h3>
+  <div class="pd" id="pilCards"></div>
 </div></section>
 
-<style>
-#temas{background:var(--card);border-block:1px solid var(--line)}
-.t-ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:20px}
-.t-ctrl input{flex:1 1 240px;min-height:46px;padding:10px 14px;font:500 16px Montserrat,sans-serif;border:2px solid var(--line);border-radius:999px;background:var(--bg);color:var(--ink)}
-.fichas{display:grid;gap:18px}
-.fi{background:var(--bg);border:1px solid var(--line);padding:clamp(16px,2.4vw,26px)}
-.fi-top{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:13px;font-weight:700}
-.tema{background:var(--amarillo);color:var(--negro);padding:3px 10px}
-.fi-top time{color:var(--ink2);font-weight:600}
-.fi h3{font:600 clamp(20px,2.3vw,26px)/1.25 "Source Serif 4",Georgia,serif;margin-top:10px;max-width:52ch}
-.esc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:16px;border:2px solid var(--ink)}
-.esc div{padding:12px;border-right:1px solid var(--line)}
-.esc div:last-child{border-right:0}
-.esc div:first-child{background:var(--verde);color:#fff}
-.esc small{display:block;font-size:12px;font-weight:700;opacity:.85}
-.esc b{display:block;font-size:15px;line-height:1.35;margin-top:4px}
-@media(max-width:700px){.esc{grid-template-columns:repeat(2,minmax(0,1fr))}.esc div:nth-child(2){border-right:0}.esc div:nth-child(-n+2){border-bottom:1px solid var(--line)}}
-.fi-g{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;margin-top:16px}
-@media(max-width:760px){.fi-g{grid-template-columns:1fr}}
-.fi-g h4{margin:0 0 6px;font-size:14px}
-.fi-g p{color:var(--ink2);font-size:15px}
-.dice{border-left:5px solid var(--amarillo);padding-left:14px;font:400 17px/1.5 "Source Serif 4",Georgia,serif;color:var(--ink)}
-.fi details{margin-top:14px;font-size:14px;color:var(--ink2)}
-.fi summary{cursor:pointer;font-weight:700;color:var(--ink);min-height:44px;display:flex;align-items:center}
-.fi ul{margin:6px 0 0;padding-left:18px;display:grid;gap:6px}
-.vacio{padding:20px;color:var(--ink2)}
-</style>
-<section class="band" id="temas"><div class="in">
-  <div class="sec-t">
-    <span class="fr sm">Temas de ciudad</span>
-  </div>
-  <div class="afondo">
-    <a class="af" href="/temas/vivienda/"><b>Arriendos, casa propia y vivienda turística en Medellín</b><span>La versión larga de los videos, donde las fuentes no coinciden y lo que propongo.</span></a>
-    <p class="af-m"><a href="/como-trabajo/">Cómo trabajo los datos</a> | <a href="/correcciones/">Correcciones</a></p>
-  </div>
-  <div class="t-ctrl">
-    <div class="pil-bar" id="tBar" role="group" aria-label="Filtrar por tema" style="margin:0"></div>
-    <label for="tBus" class="vh" style="position:absolute;left:-9999px">Buscar un tema</label>
-    <input id="tBus" type="search" placeholder="Buscá: arriendo, deuda, pólvora…">
-  </div>
-  <div class="fichas" id="fichas"></div>
+<section class="sec" id="temas" style="padding-top:0"><div class="in">
+  <div class="cab"><h2 class="dis t-l">Temas de ciudad</h2><input class="bus" id="tBus" type="search" aria-label="Buscar un tema" placeholder="Buscá: arriendo, deuda, pólvora"></div>
+  <div class="tabs des" id="tBar" role="group" aria-label="Filtrar por tema"></div>
+  <div class="tm" id="fichas"></div>
+  <a class="af" href="/temas/vivienda/"><b>Arriendos, casa propia y vivienda turística en Medellín</b><span>La versión larga de los videos, donde las fuentes no coinciden y lo que propongo.</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></a>
+  <p class="af-m"><a href="/como-trabajo/">Cómo trabajo los datos</a><a href="/correcciones/">Correcciones</a></p>
 </div></section>
+<div class="riz" style="background:var(--noche);--b:#0A1422" data-riz aria-hidden="true"><svg viewBox="0 0 1440 180" preserveAspectRatio="none"><path class="r1" d="M0 180L0 132.9L8 131.3L16 130.2L24 130.8L32 129.5L40 128.6L48 125.9L56 121.8L64 117.2L72 114.5L80 111.4L88 106.6L96 102.2L104 99.2L112 96.1L120 93.1L128 87.8L136 83.7L144 77.9L152 70.5L160 66.7L168 62.8L176 59.2L184 56.5L192 51.8L200 47.7L208 46.2L216 43.1L224 40.4L232 38.6L240 35.7L248 33.5L256 30.3L264 28.5L272 26.2L280 22.1L288 18.8L296 17.2L304 18.2L312 17.9L320 16.3L328 15.5L336 15.3L344 16.4L352 18.2L360 16.5L368 16.5L376 16.4L384 16.9L392 17.4L400 16.5L408 15.9L416 16.4L424 14.8L432 13.8L440 12.7L448 12.4L456 12.9L464 13.3L472 12.4L480 12.4L488 14.4L496 15.0L504 15.3L512 16.0L520 17.0L528 18.0L536 20.4L544 21.3L552 21.8L560 22.0L568 21.6L576 22.3L584 22.9L592 25.1L600 28.5L608 28.5L616 28.8L624 29.3L632 30.8L640 32.9L648 32.9L656 35.7L664 30.9L672 27.5L680 27.9L688 27.4L696 28.2L704 29.0L712 29.5L720 28.6L728 28.1L736 28.9L744 29.4L752 34.2L760 37.7L768 40.8L776 43.8L784 44.4L792 45.1L800 45.4L808 45.1L816 44.5L824 45.7L832 45.7L840 46.2L848 46.2L856 47.7L864 50.1L872 50.5L880 50.5L888 51.9L896 52.7L904 50.2L912 50.9L920 52.4L928 54.0L936 55.8L944 58.7L952 58.6L960 58.0L968 59.7L976 62.3L984 64.2L992 67.7L1000 67.2L1008 67.3L1016 68.0L1024 68.2L1032 66.9L1040 66.7L1048 67.3L1056 64.0L1064 62.3L1072 62.6L1080 62.0L1088 61.8L1096 62.5L1104 63.9L1112 64.2L1120 64.0L1128 57.7L1136 54.3L1144 52.9L1152 50.2L1160 48.1L1168 47.3L1176 46.8L1184 44.5L1192 40.4L1200 38.1L1208 37.7L1216 38.3L1224 35.3L1232 32.7L1240 29.1L1248 27.6L1256 22.2L1264 19.1L1272 19.9L1280 19.4L1288 19.4L1296 18.5L1304 17.4L1312 17.3L1320 18.2L1328 18.5L1336 20.8L1344 23.1L1352 25.8L1360 26.6L1368 27.0L1376 26.8L1384 26.6L1392 26.0L1400 28.0L1408 28.6L1416 28.4L1424 28.9L1432 30.0L1440 32.6L1440 180Z"/><path class="r2" d="M0 180L0 150.7L8 148.2L16 146.2L24 144.1L32 141.2L40 136.2L48 134.3L56 128.8L64 126.9L72 123.5L80 120.0L88 118.5L96 116.8L104 113.0L112 108.1L120 104.3L128 101.4L136 99.0L144 94.2L152 88.0L160 82.6L168 80.2L176 77.2L184 72.3L192 66.5L200 58.2L208 56.6L216 57.5L224 56.3L232 54.6L240 53.4L248 49.9L256 44.0L264 42.8L272 41.4L280 40.3L288 39.1L296 37.7L304 36.6L312 36.9L320 35.9L328 32.9L336 31.0L344 27.7L352 23.8L360 24.1L368 20.7L376 19.6L384 18.8L392 24.6L400 24.1L408 21.0L416 19.1L424 15.9L432 14.1L440 12.8L448 14.0L456 14.4L464 12.9L472 11.8L480 12.0L488 13.3L496 12.0L504 10.8L512 7.4L520 7.0L528 6.6L536 5.4L544 6.2L552 7.4L560 10.5L568 12.6L576 13.5L584 18.6L592 21.1L600 23.0L608 26.0L616 27.8L624 32.2L632 34.0L640 37.6L648 38.3L656 35.9L664 35.9L672 37.7L680 41.1L688 41.6L696 40.8L704 39.1L712 37.6L720 39.2L728 40.1L736 43.3L744 43.0L752 40.6L760 40.1L768 40.8L776 41.8L784 38.8L792 39.3L800 42.5L808 47.3L816 52.4L824 56.5L832 60.6L840 65.3L848 68.6L856 70.1L864 72.4L872 75.8L880 77.6L888 80.9L896 83.8L904 86.8L912 89.3L920 90.7L928 91.7L936 93.6L944 94.9L952 96.5L960 97.2L968 99.3L976 102.7L984 108.4L992 110.9L1000 115.6L1008 118.6L1016 119.5L1024 121.6L1032 122.8L1040 126.6L1048 131.8L1056 135.5L1064 137.7L1072 136.0L1080 131.7L1088 127.6L1096 122.2L1104 117.9L1112 113.1L1120 111.9L1128 111.9L1136 108.2L1144 106.6L1152 101.8L1160 99.9L1168 97.0L1176 86.4L1184 85.2L1192 86.6L1200 85.7L1208 83.5L1216 82.3L1224 79.2L1232 70.9L1240 66.7L1248 64.6L1256 60.4L1264 52.1L1272 49.0L1280 47.2L1288 46.5L1296 45.0L1304 44.0L1312 40.3L1320 36.1L1328 35.4L1336 39.8L1344 45.8L1352 51.1L1360 55.8L1368 62.4L1376 64.8L1384 67.3L1392 68.7L1400 68.9L1408 71.9L1416 73.5L1424 75.7L1432 77.2L1440 81.4L1440 180Z"/></svg></div>
 
-<style>
-.car-w{position:relative}
-.car{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:12px;scrollbar-width:thin}
-.vid{flex:0 0 clamp(200px,24vw,250px);scroll-snap-align:start;text-decoration:none;color:var(--ink)}
-.vid figure{margin:0;background:#000;aspect-ratio:9/13.5;overflow:hidden;position:relative}
-.vid img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
-.vid:hover img{transform:scale(1.03)}
-.vid figure::after{content:"";position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:rgba(0,0,0,.6) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 7l8 5-8 5z' fill='%23fff'/%3E%3C/svg%3E") center/22px no-repeat}
-.vid p{font-weight:600;font-size:14px;line-height:1.35;margin-top:8px}
-.car-n{display:flex;gap:8px;margin-top:12px}
-</style>
-<section class="band" id="videos"><div class="in">
-  <div class="sec-t">
-    <span class="fr am sm">Videos</span>
-  </div>
-  <div class="car-w">
-    <div class="car" id="car" tabindex="0" aria-label="Videos"></div>
-    <div class="car-n"><button class="mini" id="carP" aria-label="Videos anteriores">Anterior</button><button class="mini" id="carS" aria-label="Más videos">Siguiente</button></div>
-  </div>
-</div></section>
+<section class="sec osc" id="videos"><div class="in"><div class="cab"><h2 class="dis t-l">Videos</h2><div class="nav2"><button class="ar" data-mv="car,-1" aria-label="Anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><button class="ar" data-mv="car,1" aria-label="Siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button></div></div></div><div class="fila gir" id="car" tabindex="0" aria-label="Videos"></div></section>
 
-<style>
-#carruseles{background:var(--card)}
-.cr{border-top:3px solid var(--ink);padding-top:18px;margin-top:8px}
-.cr+.cr{margin-top:34px}
-.cr h3{font:400 clamp(26px,3.4vw,38px)/1.05 Anton,sans-serif;text-transform:uppercase;margin:4px 0 8px}
-.cr time{font-weight:700;font-size:13px;color:var(--ink2)}
-.cr .res{color:var(--ink2);max-width:640px;margin-bottom:14px}
-.lams{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;scrollbar-width:thin}
-.lam{flex:0 0 min(78%,340px);scroll-snap-align:start;display:flex;flex-direction:column;gap:6px}
-.lam img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;box-shadow:0 8px 22px -12px rgba(0,0,0,.45)}
-.lam a{font-weight:700;font-size:13px;color:var(--ink);text-decoration:underline}
-.cr-acc{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0 8px}
-.cr details summary{cursor:pointer;font-weight:700;font-size:14px}
-.cr details ul{margin:8px 0 0 18px;font-size:14px;line-height:1.5}
-.cr details a{color:var(--ink)}
-.cr-mas-w{margin-top:30px;padding:20px 22px;background:var(--amarillo);color:var(--negro);border:3px solid var(--negro);box-shadow:6px 6px 0 var(--negro);display:flex;flex-wrap:wrap;gap:14px;align-items:center;justify-content:space-between}
-.cr-mas-w[hidden]{display:none}
-.cr-mas-w p{font:400 clamp(22px,2.6vw,28px)/1.1 Anton,sans-serif;text-transform:uppercase;margin:0}
-.cr-mas{font-size:16px;min-height:52px;padding:12px 26px}
-</style>
-<section class="band" id="carruseles"><div class="in">
-  <div class="sec-t">
-    <span class="fr am sm">Carruseles</span>
-  </div>
+<section class="sec osc" id="carruseles"><div class="in">
+  <div class="cab"><div><h2 class="dis t-l">Carruseles</h2><p class="lead" style="margin-top:12px">Las cifras que no cupieron en cada video, con sus fuentes, para leer y descargar.</p></div></div>
   <div id="crs"></div>
-  <div class="cr-mas-w" id="crMasW" hidden><p>Hay <span id="crN"></span> carruseles más de videos anteriores</p><button class="btn neg cr-mas" id="crMas">Ver los carruseles anteriores</button></div>
+  <div class="crl" id="crl"></div>
+  <button class="btn b2 cr-mas" id="crMas" hidden></button>
 </div></section>
+<div class="riz" style="background:#0A1422;--b:#0E1A2B" data-riz aria-hidden="true"><svg viewBox="0 0 1440 180" preserveAspectRatio="none"><path class="r1" d="M0 180L0 159.6L8 157.2L16 151.0L24 146.8L32 142.8L40 139.1L48 135.3L56 136.4L64 135.8L72 129.9L80 128.6L88 122.8L96 118.8L104 113.3L112 111.1L120 108.0L128 108.5L136 105.4L144 97.7L152 91.3L160 90.7L168 91.3L176 90.6L184 91.3L192 88.3L200 89.7L208 90.4L216 88.3L224 89.5L232 88.1L240 86.2L248 89.6L256 93.2L264 91.2L272 93.7L280 92.4L288 91.2L296 89.1L304 88.2L312 91.3L320 86.0L328 81.9L336 75.6L344 77.1L352 74.3L360 73.4L368 76.9L376 83.6L384 89.0L392 94.3L400 93.6L408 93.6L416 85.6L424 80.3L432 77.7L440 76.6L448 74.9L456 72.8L464 72.6L472 73.9L480 77.4L488 80.9L496 81.1L504 78.9L512 80.1L520 76.5L528 71.6L536 65.9L544 63.4L552 62.8L560 62.0L568 59.3L576 62.5L584 62.5L592 58.8L600 56.3L608 59.4L616 59.5L624 64.8L632 61.3L640 59.3L648 57.6L656 58.5L664 59.3L672 61.3L680 59.1L688 50.9L696 48.8L704 54.1L712 55.8L720 60.9L728 60.5L736 59.2L744 55.2L752 55.1L760 51.7L768 53.8L776 49.6L784 50.1L792 51.3L800 51.7L808 47.8L816 42.0L824 40.0L832 36.3L840 31.9L848 33.5L856 37.9L864 44.0L872 45.4L880 48.0L888 49.1L896 48.3L904 49.6L912 53.6L920 60.7L928 64.4L936 66.0L944 70.4L952 73.9L960 77.4L968 78.4L976 83.1L984 87.0L992 89.2L1000 88.5L1008 86.7L1016 82.8L1024 78.4L1032 74.6L1040 74.2L1048 73.1L1056 76.3L1064 75.1L1072 74.3L1080 73.1L1088 64.4L1096 61.9L1104 67.9L1112 67.5L1120 63.6L1128 59.7L1136 58.7L1144 54.9L1152 52.6L1160 47.5L1168 44.4L1176 37.0L1184 30.9L1192 26.3L1200 20.2L1208 19.3L1216 19.7L1224 16.7L1232 13.2L1240 13.9L1248 13.1L1256 14.2L1264 11.0L1272 7.5L1280 5.4L1288 5.8L1296 6.0L1304 5.8L1312 7.2L1320 10.4L1328 12.9L1336 12.0L1344 12.2L1352 13.4L1360 18.0L1368 18.1L1376 22.0L1384 31.8L1392 36.5L1400 37.9L1408 38.0L1416 46.3L1424 48.5L1432 49.1L1440 50.9L1440 180Z"/><path class="r2" d="M0 180L0 179.5L8 179.5L16 179.5L24 179.5L32 179.5L40 179.5L48 179.5L56 179.5L64 179.5L72 179.5L80 179.5L88 179.5L96 179.5L104 179.5L112 179.5L120 179.5L128 179.5L136 179.5L144 179.5L152 179.5L160 179.5L168 179.5L176 179.5L184 179.5L192 176.6L200 178.4L208 178.7L216 179.0L224 179.5L232 179.5L240 179.5L248 179.5L256 179.5L264 179.5L272 179.5L280 179.5L288 179.5L296 179.5L304 179.5L312 177.2L320 177.7L328 177.9L336 175.9L344 175.6L352 172.8L360 174.6L368 176.9L376 179.5L384 179.5L392 179.5L400 179.5L408 179.5L416 179.5L424 179.5L432 178.5L440 178.5L448 179.0L456 175.5L464 174.5L472 174.4L480 170.9L488 167.2L496 166.0L504 165.9L512 167.2L520 168.7L528 165.6L536 164.8L544 162.5L552 165.9L560 173.1L568 175.4L576 176.6L584 176.2L592 173.6L600 175.6L608 175.6L616 173.6L624 173.6L632 174.9L640 174.6L648 174.6L656 175.6L664 176.2L672 177.9L680 178.5L688 178.2L696 177.7L704 178.4L712 179.5L720 179.5L728 179.5L736 179.5L744 179.5L752 179.5L760 179.5L768 179.5L776 179.5L784 179.5L792 179.5L800 179.5L808 179.5L816 179.5L824 179.5L832 179.5L840 179.5L848 179.5L856 179.5L864 178.7L872 176.2L880 173.6L888 172.6L896 171.0L904 166.4L912 163.3L920 162.0L928 164.1L936 162.5L944 161.5L952 159.4L960 159.2L968 163.0L976 170.6L984 174.4L992 172.8L1000 170.2L1008 164.9L1016 158.9L1024 156.1L1032 152.8L1040 153.5L1048 155.8L1056 156.3L1064 157.9L1072 158.4L1080 159.0L1088 158.4L1096 159.6L1104 168.2L1112 172.4L1120 171.0L1128 169.0L1136 164.6L1144 157.6L1152 158.2L1160 159.4L1168 159.4L1176 160.0L1184 156.9L1192 151.5L1200 151.0L1208 151.2L1216 151.7L1224 150.1L1232 150.1L1240 151.2L1248 150.4L1256 149.2L1264 146.9L1272 143.4L1280 141.2L1288 140.9L1296 139.7L1304 137.9L1312 136.6L1320 135.8L1328 136.3L1336 144.3L1344 143.3L1352 144.0L1360 143.8L1368 143.0L1376 139.9L1384 139.4L1392 142.2L1400 145.1L1408 143.8L1416 146.3L1424 148.9L1432 149.4L1440 152.2L1440 180Z"/></svg></div>
 
-<style>
-#quien{background:var(--negro);color:#F1EEE6}
-#quien .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,4vw,56px)}
-@media(max-width:760px){#quien .in{grid-template-columns:1fr}}
-.quote{font:600 clamp(20px,2.4vw,26px)/1.35 "Source Serif 4",Georgia,serif;color:#fff;border-left:5px solid var(--amarillo);padding-left:16px;margin-bottom:16px}
-#quien .lead+.lead{margin-top:14px}
-.mom{display:grid;gap:14px}
-.mom article{border-top:1px solid #33373e;padding-top:14px}
-.mom small{display:block;font-weight:800;color:var(--amarillo);font-size:15px;margin-bottom:6px}
-.mom p{color:#D5D9DE;font-size:15.5px}
-.tl li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:12px;border-top:1px solid #33373e;padding-top:12px}
-.tl small{font-weight:700;color:var(--amarillo)}
-.tl span{color:#D5D9DE}
-.redes{display:grid;gap:10px;margin-top:26px}
-.redes a{display:flex;justify-content:space-between;gap:10px;align-items:center;min-height:52px;padding:10px 16px;border:2px solid #3a3f47;color:#fff;text-decoration:none;font-weight:700}
-.redes a:hover{border-color:var(--amarillo)}
-.redes em{font-style:normal;color:#AEB4BD;font-weight:500;font-size:14px}
-#quien .lead{color:#C9CED4}
-</style>
-<section class="band" id="quien"><div class="in">
-  <div>
-    <div class="sec-t"><span class="fr ve sm">Quién soy</span></div>
-    <p class="quote">«Lo público solo funciona cuando alguien construye la confianza entre las instituciones y las personas. A eso le he dedicado mi vida.»</p>
-    <p class="lead">Nací en Medellín, tengo 38 años y soy papá de dos niñas, Emi y Gabi. Toda mi vida profesional ha sido servicio público, y casi siempre en la calle, con la gente: escuchando, buscando soluciones, fracasando a veces y celebrando triunfos que duraban poco. Lo que queda de todo eso son las enseñanzas, y esta página es mi manera de compartirlas.</p>
-    <p class="lead">Soy politólogo y especialista en derechos humanos y derecho internacional humanitario de la Universidad de Antioquia, tengo un MBA y estudio una maestría en Paz y Gestión de Crisis. Pero lo que más me ha formado ha sido el territorio.</p>
-    <div class="redes">
-      <a href="https://www.instagram.com/mateojaramillo.co/" target="_blank" rel="noopener" aria-label="Instagram de Mateo Jaramillo (@mateojaramillo.co)" title="Instagram de Mateo Jaramillo (@mateojaramillo.co)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+<section class="sec" id="quien"><div class="in">
+  <p class="cita">«Lo público solo funciona cuando alguien construye la confianza entre las instituciones y las personas. A eso le he dedicado mi vida.»</p>
+  <div class="qs"><h2 class="dis t-l">Quién soy</h2><div><p class="lead">Nací en Medellín, tengo <span class="edad">38</span> años y soy papá de dos niñas, Emi y Gabi. Toda mi vida profesional ha sido servicio público, y casi siempre en la calle, con la gente: escuchando, buscando soluciones, fracasando a veces y celebrando triunfos que duraban poco. Lo que queda de todo eso son las enseñanzas, y esta página es mi manera de compartirlas.</p><p class="lead">Soy politólogo y especialista en derechos humanos y derecho internacional humanitario de la Universidad de Antioquia, tengo un MBA y estudio una maestría en Paz y Gestión de Crisis. Pero lo que más me ha formado ha sido el territorio.</p><div class="rd" style="margin:26px 0 0 -14px"><a href="https://www.instagram.com/mateojaramillo.co/" target="_blank" rel="noopener" aria-label="Instagram de Mateo Jaramillo (@mateojaramillo.co)" title="Instagram de Mateo Jaramillo (@mateojaramillo.co)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
       <a href="https://www.tiktok.com/@mateojaramillo.co" target="_blank" rel="noopener" aria-label="TikTok de Mateo Jaramillo (@mateojaramillo.co)" title="TikTok de Mateo Jaramillo (@mateojaramillo.co)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
-      <a href="https://www.facebook.com/profile.php?id=61580214434905" target="_blank" rel="noopener" aria-label="Facebook de Mateo Jaramillo" title="Facebook de Mateo Jaramillo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a>
-    </div>
-  </div>
-  <div class="mom">
-    <article><small>Escuchar cuando nadie quería hacerlo</small><p>En el estallido social fui, durante tres meses, el mediador permanente entre los líderes de las protestas, la fuerza pública, los organismos de control y los organismos internacionales en Medellín, con un equipo de cerca de 200 personas. Salimos adelante sin la fuerza, escuchando a todas las partes y sosteniendo el diálogo.</p></article>
-    <article><small>Las víctimas me enseñaron el país</small><p>He trabajado con comunidades en Antioquia, el Cauca, el Putumayo, el Amazonas y Tumaco. Acompañé a familias que buscan a sus desaparecidos, junto a ellas y a la Fiscalía, y llevé la ley de víctimas a municipios donde el Estado casi no llega.</p></article>
-    <article><small>Lo que enseña la calle de Medellín</small><p>Dicen que el mayor problema de la ciudad es el crimen. Quienes hemos trabajado años en los barrios sabemos que lo que más pesa en la vida diaria es el ruido, las basuras, el mal parqueo, el aire que se respira y las lluvias. Y que detrás de casi todo eso hay una ciudad mal planeada y poco concertada con su gente.</p></article>
-    <article><small>Lo que me mueve</small><p>Soy un apasionado por el servicio y por ayudar a los demás. Quiero seguir aportando a la ciudad y al departamento, con datos, con rigor y con la gente, para que las soluciones duren más que un gobierno.</p></article>
+      <a href="https://www.facebook.com/profile.php?id=61580214434905" target="_blank" rel="noopener" aria-label="Facebook de Mateo Jaramillo" title="Facebook de Mateo Jaramillo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></div></div></div>
+  <div class="mo">
+    <article><figure class="fm"><img src="img/g/paro2021.jpg" alt="Mediación entre manifestantes e instituciones, Medellín" width="1100" height="495" loading="lazy"><figcaption class="fu">Mediación entre manifestantes e instituciones, Medellín</figcaption></figure><div><h3 class="dis t-m">Escuchar cuando nadie quería hacerlo</h3><p class="lead">En el estallido social fui, durante tres meses, el mediador permanente entre los líderes de las protestas, la fuerza pública, los organismos de control y los organismos internacionales en Medellín, con un equipo de cerca de 200 personas. Salimos adelante sin la fuerza, escuchando a todas las partes y sosteniendo el diálogo.</p></div></article>
+    <article><figure class="fm"><img src="img/g/circasia.jpg" alt="Taller de cartografía social en Circasia, Quindío" width="1100" height="825" loading="lazy"><figcaption class="fu">Taller de cartografía social en Circasia, Quindío</figcaption></figure><div><h3 class="dis t-m">Las víctimas me enseñaron el país</h3><p class="lead">He trabajado con comunidades en Antioquia, el Cauca, el Putumayo, el Amazonas y Tumaco. Acompañé a familias que buscan a sus desaparecidos, junto a ellas y a la Fiscalía, y llevé la ley de víctimas a municipios donde el Estado casi no llega.</p></div></article>
+    <article><figure class="fm"><img src="img/g/panaderia3.jpg" alt="Reunión de vecinos en Colinas de Calasanz, comuna 12" width="1100" height="825" loading="lazy"><figcaption class="fu">Reunión de vecinos en Colinas de Calasanz, comuna 12</figcaption></figure><div><h3 class="dis t-m">Lo que enseña la calle de Medellín</h3><p class="lead">Dicen que el mayor problema de la ciudad es el crimen. Quienes hemos trabajado años en los barrios sabemos que lo que más pesa en la vida diaria es el ruido, las basuras, el mal parqueo, el aire que se respira y las lluvias. Y que detrás de casi todo eso hay una ciudad mal planeada y poco concertada con su gente.</p></div></article>
+    <article><figure class="fm"><img src="img/g/mapa3.jpg" alt="Planear el territorio con quienes lo viven, Calarcá, Quindío" width="825" height="1100" loading="lazy"><figcaption class="fu">Planear el territorio con quienes lo viven, Calarcá, Quindío</figcaption></figure><div><h3 class="dis t-m">Lo que me mueve</h3><p class="lead">Soy un apasionado por el servicio y por ayudar a los demás. Quiero seguir aportando a la ciudad y al departamento, con datos, con rigor y con la gente, para que las soluciones duren más que un gobierno.</p></div></article>
   </div>
 </div></section>
 
-<style>
-.gal-bar{margin-bottom:20px}
-.gal{columns:3 165px;column-gap:12px}
-.gi{break-inside:avoid;margin:0 0 14px;background:var(--card);border:1px solid var(--line);padding:8px 8px 10px;cursor:zoom-in;display:block;width:100%;text-align:left;font:inherit;color:inherit}
-.gi:nth-child(3n+1){transform:rotate(-.6deg)}.gi:nth-child(3n+2){transform:rotate(.5deg)}
-.gi img{display:block;width:100%;height:auto}
-.gi span{display:block;font-size:14px;line-height:1.4;margin-top:8px;color:var(--ink2)}
-.gi b{display:block;font-size:12.5px;color:var(--verde2);margin-top:8px}
-#lb{max-width:min(96vw,1000px);padding:12px;background:var(--card)}
-#lb img{display:block;max-width:100%;max-height:72vh;margin:0 auto}
-#lb p{margin:10px 4px;font-size:15px;color:var(--ink)}
-.lb-n{display:flex;gap:8px;justify-content:space-between;flex-wrap:wrap}
-</style>
-<section class="band" id="recorrido"><div class="in">
-  <div class="sec-t"><span class="fr am sm">Mi recorrido</span><p class="lead">Fotos de mis años en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.</p></div>
-  <div class="pil-bar gal-bar" id="galBar" role="group" aria-label="Filtrar fotos"></div>
-  <div class="gal" id="gal"></div>
-</div></section>
-<dialog id="lb"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="lb-n"><button class="mini" id="lbP">Anterior</button><button class="mini" id="lbS">Siguiente</button><form method="dialog"><button class="mini">Cerrar</button></form></div></dialog>
+<section class="sec sup" id="recorrido" style="padding-bottom:60px"><div class="in">
+  <div class="cab"><div><h2 class="dis t-l">Mi recorrido</h2><p class="lead" style="margin-top:12px">Fotos de mis años en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.</p></div><div class="nav2"><button class="ar" data-mv="gal,-1" aria-label="Anteriores"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><button class="ar" data-mv="gal,1" aria-label="Siguientes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button></div></div>
+  <div class="tabs des" id="galBar" role="group" aria-label="Filtrar fotos"></div>
+</div><div class="fila gl" id="gal" tabindex="0" aria-label="Fotos"></div></section>
+<dialog id="lb"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="lb-n"><div class="nav2"><button class="ar" id="lbP" aria-label="Foto anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H5M11 5l-7 7 7 7"/></svg></button><button class="ar" id="lbS" aria-label="Foto siguiente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7"/></svg></button></div><form method="dialog"><button class="btn b2">Cerrar</button></form></div></dialog>
 
-<style>
-.ct{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
-@media(max-width:760px){.ct{grid-template-columns:1fr}}
-.form{background:var(--card);border:1px solid var(--line);padding:clamp(18px,2.6vw,28px);display:grid;gap:14px;align-content:start}
-.form h3{font:400 28px/1.05 Anton,sans-serif;text-transform:uppercase}
-.form p{color:var(--ink2);font-size:15px}
-.form label{font-weight:700;font-size:14px;display:grid;gap:6px}
-.form input,.form select,.form textarea{min-height:46px;padding:10px 12px;font:500 16px Montserrat,sans-serif;border:2px solid var(--line);background:var(--bg);color:var(--ink);border-radius:6px;width:100%}
-.form textarea{min-height:110px;resize:vertical}
-.chk{display:flex!important;grid-template-columns:none;gap:10px;align-items:flex-start;font-weight:500!important;font-size:13.5px!important;color:var(--ink2)}
-.chk input{min-height:0;width:22px;height:22px;flex:none;margin-top:1px}
-.msg{font-weight:600;font-size:14px;color:var(--verde2);min-height:1.4em}
-.lnk{background:none;border:0;padding:0;color:var(--verde2);font:inherit;text-decoration:underline;cursor:pointer}
-dialog{max-width:min(92vw,560px);border:2px solid var(--negro);padding:24px;background:var(--card);color:var(--ink)}
-dialog::backdrop{background:rgba(0,0,0,.5)}
-dialog h3{font:400 26px Anton,sans-serif;text-transform:uppercase;margin-bottom:10px}
-dialog p,dialog li{font-size:14.5px;color:var(--ink2)}
-dialog ul{padding-left:18px;display:grid;gap:6px}
-#dlg{max-width:min(94vw,680px);max-height:88vh;overflow:auto}
-#dlg h4{font:700 15.5px Montserrat,sans-serif;color:var(--ink);margin:18px 0 6px}
-#dlg p+p{margin-top:8px}
-#dlg a{color:var(--verde2)}
-.dlg-v{font-weight:600}
-</style>
-<section class="band" id="contacto"><div class="in">
-  <div class="sec-t"><span class="fr sm">Hablemos</span><p class="lead">Recibí la píldora en tu WhatsApp y contanos qué está pasando en tu barrio o en tu municipio: muchos de los temas salen de ahí.</p></div>
-  <div class="ct">
-    <div class="form" id="fWa">
-      <h3>La píldora en tu WhatsApp</h3>
-      <p>Un dato al día sobre Medellín y Antioquia, con su fuente, en el canal de WhatsApp. Lo seguís con un toque y te salís cuando querás.</p>
-      <p>Nadie ve tu número: ni yo ni los demás seguidores del canal.</p>
-      <a class="btn neg" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Seguir el canal en WhatsApp</a>
-    </div>
-    <form class="form" id="fBa" novalidate>
-      <h3>Contanos qué pasa en tu barrio</h3>
-      <p>Una obra quieta, un bus que no pasa, un problema que nadie mira. Si se puede medir, lo investigamos.</p>
-      <label>Barrio o municipio<input id="baLug" required></label>
-      <label>¿Qué está pasando?<textarea id="baTxt" required></textarea></label>
-      <label>Celular o correo, si querés que te escribamos<input id="baCon"></label>
-      <label style="position:absolute;left:-9999px" aria-hidden="true">No llenar<input id="baWeb" tabindex="-1" autocomplete="off"></label>
-      <label class="chk"><input type="checkbox" id="baOk" required><span>Autorizo a Mateo Jaramillo Gallego a tratar los datos que envío, incluidos los sensibles que yo decida contar, para leer, estudiar y responder mi mensaje, según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button>. No se usan para propaganda.</span></label>
-      <button class="btn am" type="submit">Enviar</button>
-      <div class="msg" id="baMsg" aria-live="polite"></div>
-    </form>
-  </div>
-  
+<section class="sec" id="contacto"><div class="in ct">
+  <div><h2 class="dis t-l">Contanos qué pasa en tu barrio</h2>
+    <p class="lead" style="margin-top:20px">Una obra quieta, un bus que no pasa, un problema que nadie mira. Si se puede medir, lo investigamos: muchos de los temas salen de ahí.</p>
+    <h3 class="dis t-m" style="margin-top:48px">La píldora en tu WhatsApp</h3>
+    <p class="lead" style="margin:14px 0 22px">Un dato al día sobre Medellín y Antioquia, con su fuente. Lo seguís con un toque y te salís cuando querás. Nadie ve tu número: ni yo ni los demás seguidores del canal.</p>
+    <a class="btn" href="https://whatsapp.com/channel/0029VbE6SxeE50UZigjtQV1p" target="_blank" rel="noopener">Seguir el canal de WhatsApp</a></div>
+  <form class="fo" id="fBa" novalidate>
+    <label>Barrio o municipio<input id="baLug" required></label>
+    <label>¿Qué está pasando?<textarea id="baTxt" required></textarea></label>
+    <label>Celular o correo, si querés que te escribamos<input id="baCon"></label>
+    <label class="trampa" aria-hidden="true">No llenar<input id="baWeb" tabindex="-1" autocomplete="off"></label>
+    <label class="ck"><input type="checkbox" id="baOk" required><span>Autorizo a Mateo Jaramillo Gallego a tratar los datos que envío, incluidos los sensibles que yo decida contar, para leer, estudiar y responder mi mensaje, según la <button type="button" class="lnk" data-dlg>política de tratamiento de datos</button>. No se usan para propaganda.</span></label>
+    <button class="btn" type="submit">Enviar</button>
+    <div id="baMsg" aria-live="polite"></div>
+  </form>
 </div></section>
+<picture class="fin"><source media="(orientation:portrait)" srcset="img/ciudad/p/fija.webp"><img src="img/ciudad/h/fija.webp" alt="" loading="lazy"></picture>
 </main>
 
-<style>
-.pie{background:var(--verde);color:#fff}
-.pie .in{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:22px;align-items:center}
-.logo{background:#fff;border-radius:50%;width:92px;height:92px;display:grid;place-items:center;box-shadow:0 6px 16px -8px rgba(0,0,0,.5)}
-.logo span{font:400 34px/1 Anton,sans-serif;color:var(--verde)}
-.pie p{font-size:14px;color:#E8F6EE}
-.pie b{font:400 22px Anton,sans-serif;text-transform:uppercase;display:block;color:#fff}
-.pie a{color:#fff;font-weight:700}
-@media(max-width:700px){.pie .in{grid-template-columns:auto minmax(0,1fr)}.pie .der{grid-column:1/-1}}
-</style>
-<footer class="band pie"><div class="in">
-  <div class="logo"><img src="img/isotipo.svg" alt="" width="56" height="56"></div>
-  <div><b>Mateo Jaramillo Gallego</b><p>Medellín, Antioquia | mateojaramillo.co | <a href="/como-trabajo/" style="color:#fff">Cómo trabajo</a> | <a href="/correcciones/" style="color:#fff">Correcciones</a></p></div>
-  <div class="der"><p><button type="button" class="lnk" data-dlg style="color:#fff">Política de datos</button></p></div>
+<footer class="pie"><div class="in">
+  <img class="iso" src="/img/isologo.svg" alt="Mateo Jaramillo Gallego" width="560" height="221" loading="lazy">
+  <div class="ab2"><p class="fu"><span>Medellín, Antioquia</span> <a href="/como-trabajo/">Cómo trabajo</a> <a href="/correcciones/">Correcciones</a> <button type="button" class="lnk" data-dlg>Política de datos</button></p>
+  <div class="rd"><a href="https://www.instagram.com/mateojaramillo.co/" target="_blank" rel="noopener" aria-label="Instagram de Mateo Jaramillo (@mateojaramillo.co)" title="Instagram de Mateo Jaramillo (@mateojaramillo.co)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a>
+      <a href="https://www.tiktok.com/@mateojaramillo.co" target="_blank" rel="noopener" aria-label="TikTok de Mateo Jaramillo (@mateojaramillo.co)" title="TikTok de Mateo Jaramillo (@mateojaramillo.co)"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a>
+      <a href="https://www.facebook.com/profile.php?id=61580214434905" target="_blank" rel="noopener" aria-label="Facebook de Mateo Jaramillo" title="Facebook de Mateo Jaramillo"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg></a></div></div>
 </div></footer>
-
 <dialog id="dlg" aria-labelledby="dlgT">
   <h3 id="dlgT">Política de tratamiento de datos personales</h3>
   <p class="dlg-v">Vigente desde el 9 de diciembre de 2026, actualizada ese mismo día para incluir los mensajes de WhatsApp y el conteo de visitas. Se rige por la Ley 1581 de 2012 y por el Decreto 1074 de 2015.</p>
@@ -488,14 +186,10 @@ dialog ul{padding-left:18px;display:grid;gap:6px}
   <h4>Cambios a esta política</h4>
   <p>Si cambio algo importante, lo publico en esta misma página antes de aplicarlo, con la fecha nueva.</p>
 
-  <form method="dialog" style="margin-top:18px"><button class="btn neg">Cerrar</button></form>
+  <form method="dialog" style="margin-top:18px"><button class="btn">Cerrar</button></form>
 </dialog>
 
 <script>
-{
-const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const fuente=f=>f.map(x=>x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)).join(' · ');
-
 const PIL=[
 {id:"2026-12-27",dia:"Domingo 27 de diciembre de 2026",tit:"Repaso de la semana: 234 niñas, niños y adolescentes resultaron afectados por pólvora en Colombia en diciembre, con corte al 24, y el nuevo Plan de Ordenamiento de Medellín ya tiene número, el Acuerdo 80 de 2026",cards:[
  {tipo:"num",col:"n",k:"Colombia, niñas, niños y adolescentes afectados por pólvora en diciembre de 2026, con corte al 24",num:"234",bajo:"menores de edad afectados en el país",txt:"Es una temporada en curso y la cifra sube cada día; falta la noche del 31. El ICBF abrió 49 procesos de restablecimiento de derechos por estos casos. Se evita así.",f:[{t:"ICBF, Dirección de Protección Especial, reporte con corte al 24 de diciembre de 2026, vía El Heraldo",u:"https://www.elheraldo.co/colombia/2026/12/25/icbf-abre-49-procesos-por-menores-afectados-por-polvora-en-diciembre-van-234-casos-en-el-pais/"}]},
@@ -627,6 +321,7 @@ const VIDS=[
  ["pot","Dfayij5MnVv","Un POT no construye casas: habilita suelo"],
  ["alcaldes","DfQHquQhdPC","Los cuatro tipos de alcalde que Medellín siempre elige"]
 ];
+
 const IMG={drogas2:"img/drogas2.jpg",fantasma:"img/fantasma.jpg",hibridos:"img/hibridos.jpg",celulares2:"img/celulares2.jpg",calor:"img/calor.jpg",natalidad2:"img/natalidad2.jpg",rio:"img/rio.jpg",metro:"img/metro.jpg",sindicato:"img/sindicato.jpg",amberes:"img/amberes.jpg",novena2:"img/novena2.jpg",novena:"img/novena.jpg",gardel:"img/gardel.jpg",trancon2:"img/trancon2.jpg",cerros2:"img/cerros2.jpg",cerros:"img/cerros.jpg",trancon:"img/trancon.jpg",alumbrados:"img/alumbrados.jpg",motos:"img/motos.jpg",polvora:"img/polvora.jpg",propietarios:"img/propietarios.jpg",costoso:"img/costoso.jpg",drogas:"img/drogas.jpg",celulares:"img/celulares.jpg",top10:"img/top10.jpg",colegio:"img/colegio.jpg",ciudadvieja:"img/ciudadvieja.jpg",cirugia:"img/cirugia.jpg",vias:"img/vias.jpg",natalidad:"img/natalidad.jpg",presupuesto:"img/presupuesto.jpg",lleras:"img/lleras.jpg",pot:"img/pot.jpg",alcaldes:"img/alcaldes.jpg"};
 
 // Formato de cada noticia: z (Medellín o Antioquia), t (titular propio), m (medio), u (enlace), i (imagen principal de la noticia: la URL de og:image, sacada con WebFetch del enlace; si no aparece, se omite i y sale el nombre del medio).
@@ -638,64 +333,7 @@ const NOT=[
  {"z": "Medellín", "t": "Bomberos atendió el sábado dos incendios forestales en la parte alta de San Cristóbal y en Villa Hermosa, sin viviendas en riesgo, un día después de apagar nueve en 24 horas. El IDEAM tiene a 63 municipios de Antioquia en alerta amarilla por incendios.", "m": "El Colombiano", "u": "https://www.elcolombiano.com/medellin/incendios-forestales-medellin-bomberos-GE45277652", "i": "https://estaticos.elcolombiano.com/binrepository/1280x879/0c80/1280d720/none/11101/OVMJ/incendios-forest_52465569_20261226152928.jpg"},
  {"z": "Antioquia", "t": "En Bolombolo, corregimiento de Venecia, el agua llega solo dos horas al día y la Alcaldía declaró calamidad pública. Son unas 4.000 personas afectadas; mientras se conecta la fuente Revenidero, en unas tres semanas, el agua llega en carrotanques, y las Fiestas de la Canoa se aplazaron.", "m": "La FM", "u": "https://www.lafm.com.co/sociedad/venecia-bolombolo-agua-dos-horas-calamidad-publica-421343", "i": "https://files.lafm.com.co/media/news-images/2026/12/26/142738/corregimiento-de-bolombolo-en-venecia-tiene-agua-solo-dos-horas-al-dia-y-aplazo-sus-fiestas-1200x675.jpg?w=400&r=1_1"}
 ];
-let zSel='Todas';
-const hoyBar=document.getElementById('hoyBar');
-hoyBar.innerHTML=['Todas','Medellín','Antioquia'].map(z=>`<button class="chip" data-z="${z}" aria-pressed="${z==='Todas'}">${z}</button>`).join('');
-const pintaHoy=()=>{document.getElementById('nots').innerHTML=NOT.filter(n=>zSel==='Todas'||n.z===zSel).map(n=>`<a class="no" data-z="${esc(n.z)}" href="${esc(n.u)}" target="_blank" rel="noopener"><span class="no-i"><em>${esc(n.m)}</em>${n.i?`<img src="${esc(n.i)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">`:''}</span><span class="no-t"><small>${esc(n.z)} | ${esc(n.m)}</small><b>${esc(n.t)}</b><span>Leer la noticia</span></span></a>`).join('');hoyBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.z===zSel))};
-hoyBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){zSel=b.dataset.z;pintaHoy()}});
-pintaHoy();
 
-/* Píldora */
-const pilBar=document.getElementById('pilBar');
-pilBar.innerHTML=PIL.map((p,i)=>`<button class="chip" data-i="${i}" aria-pressed="${i===0}">${esc(i===0?'Hoy':p.dia.split(' de 2026')[0].replace(/^\S+ /,''))}</button>`).join('');
-const cardTxt=(p,c)=>[c.k, c.num?c.num+' '+c.bajo:'', c.filas?c.filas.map(f=>f[0]+': '+String(f[1]).replace('.',',')).join(' / '):'', c.cita||'', c.txt, 'Fuente: '+c.f.map(x=>x.t).join('; '), 'mateojaramillo.co'].filter(Boolean).join('\n\n');
-const vis=c=>{
- if(c.tipo==='num')return `<div class="tj-num">${esc(c.num)}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
- if(c.tipo==='cita')return `<div class="cita">«${esc(c.cita)}»</div><img class="firma-img" src="img/firma-noche.svg" alt="Mateo" width="130" height="39">`;
- const mx=Math.max(...c.filas.map(f=>f[1]));
- return `<div class="cmp">${c.filas.map(f=>`<div class="cmp-r"><span>${esc(f[0])}</span><b>${esc(String(f[1]).replace('.',','))}</b><div class="cmp-b"><i style="width:${(f[1]/mx*100).toFixed(1)}%"></i></div></div>`).join('')}</div><div class="tj-bajo">${esc(c.bajo)}</div>`;
-};
-const pinta=i=>{
- const p=PIL[i];
- document.getElementById('pilFecha').textContent=p.dia;
- document.getElementById('pilTit').textContent=p.tit;
- document.getElementById('pilCards').innerHTML=p.cards.map((c,j)=>`<article class="tj"><div class="tj-vis ${c.col}"><div class="tj-k">${esc(c.k)}</div>${vis(c)}</div><div class="tj-body"><p>${esc(c.txt)}</p><div class="tj-f"><b>Fuente:</b> ${fuente(c.f)}</div><div class="tj-acc"><button class="mini" data-cp="${i}-${j}">Copiar para WhatsApp</button></div></div></article>`).join('');
- pilBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.i==i));
-};
-pilBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b)pinta(+b.dataset.i)});
-document.getElementById('pilCards').addEventListener('click',async e=>{
- const b=e.target.closest('[data-cp]');if(!b)return;
- const [i,j]=b.dataset.cp.split('-').map(Number);
- try{await navigator.clipboard.writeText(cardTxt(PIL[i],PIL[i].cards[j]));b.textContent='Copiado';b.classList.add('ok')}catch(err){b.textContent='No se pudo copiar'}
- setTimeout(()=>{b.textContent='Copiar para WhatsApp';b.classList.remove('ok')},2200);
-});
-pinta(0);
-
-/* Temas */
-const temas=['Todos',...new Set(FICHAS.map(f=>f.tema))];
-let tSel='Todos';
-const tBar=document.getElementById('tBar'),tBus=document.getElementById('tBus');
-tBar.innerHTML=temas.map(t=>`<button class="chip" data-t="${esc(t)}" aria-pressed="${t==='Todos'}">${esc(t)}</button>`).join('');
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
-const fichas=()=>{
- const q=norm(tBus.value.trim());
- const L=FICHAS.filter(f=>(tSel==='Todos'||f.tema===tSel)&&(!q||norm(JSON.stringify(f)).includes(q)));
- document.getElementById('fichas').innerHTML=L.length?L.map(f=>`<article class="fi"><div class="fi-top"><span class="tema">${esc(f.tema)}</span><time>Actualizada el ${esc(f.fecha)}</time></div><h3>${esc(f.preg)}</h3><div class="esc">${f.esc.map(e=>`<div><small>${esc(e[0])}</small><b>${esc(e[1])}</b></div>`).join('')}</div><div class="fi-g"><div><h4>Qué mide</h4><p>${esc(f.mide)}</p><details><summary>Qué no mide</summary><ul>${f.nomide.map(x=>`<li>${esc(x)}</li>`).join('')}</ul></details></div><div><h4>Lo que digo</h4><p class="dice">${esc(f.dice)}</p></div></div><p class="tj-f" style="margin-top:16px"><b>Fuentes:</b> ${fuente(f.f)}</p></article>`).join(''):`<p class="vacio">No hay temas con esa palabra todavía. Probá con otra o contanos qué tema querés que investiguemos.</p>`;
- tBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tSel));
-};
-tBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){tSel=b.dataset.t;fichas()}});
-tBus.addEventListener('input',fichas);
-fichas();
-
-/* Videos */
-const car=document.getElementById('car');
-car.innerHTML=VIDS.map(v=>`<a class="vid" href="https://www.instagram.com/mateojaramillo.co/reel/${v[1]}/"><figure><img src="${IMG[v[0]]}" alt="Portada del reel: ${esc(v[2])}"></figure><p>${esc(v[2])}</p></a>`).join('');
-const mov=d=>car.scrollBy({left:d*car.clientWidth*.8,behavior:'smooth'});
-document.getElementById('carP').onclick=()=>mov(-1);
-document.getElementById('carS').onclick=()=>mov(1);
-car.addEventListener('keydown',e=>{if(e.key==='ArrowRight')mov(1);if(e.key==='ArrowLeft')mov(-1)});
-
-/* Galería */
 const FOTOS=[
  ["aranjuez","Escuchar","Mesa de Derechos Humanos de la comuna 4, Aranjuez.","Aranjuez, comuna 4, Medellín"],
  ["seguridad","Escuchar","Reunión con la Federación de Comerciantes de Medellín.","Comuna 7, Medellín"],
@@ -714,41 +352,7 @@ const FOTOS=[
  ["entrevista","Contarlo","Respondiendo preguntas en la calle.","Calarcá, Quindío"],
  ["tv","Contarlo","En el set de «Más allá de la noticia».","Medellín"]
 ];
-let gSel='Todas',gList=[],gI=0;
-const galBar=document.getElementById('galBar'),gal=document.getElementById('gal'),lb=document.getElementById('lb');
-galBar.innerHTML=['Todas',...new Set(FOTOS.map(f=>f[1]))].map(g=>`<button class="chip" data-g="${g}" aria-pressed="${g==='Todas'}">${g}</button>`).join('');
-const pintaGal=()=>{gList=FOTOS.filter(f=>gSel==='Todas'||f[1]===gSel);gal.innerHTML=gList.map((f,i)=>`<button class="gi" data-i="${i}"><img src="img/g/${f[0]}.jpg" alt="${esc(f[2])}" loading="lazy"><b>${esc(f[1])}</b><span>${esc(f[2])}</span><small class="gl">${esc(f[3]||"")}</small></button>`).join('');galBar.querySelectorAll('.chip').forEach(b=>b.setAttribute('aria-pressed',b.dataset.g===gSel))};
-const ver=i=>{gI=(i+gList.length)%gList.length;const f=gList[gI];document.getElementById('lbImg').src='img/g/'+f[0]+'.jpg';document.getElementById('lbImg').alt=f[2];document.getElementById('lbTxt').textContent=f[2]+(f[3]?' ('+f[3]+')':'');if(!lb.open){try{lb.showModal()}catch(err){lb.setAttribute('open','')}}};
-galBar.addEventListener('click',e=>{const b=e.target.closest('.chip');if(b){gSel=b.dataset.g;pintaGal()}});
-gal.addEventListener('click',e=>{const b=e.target.closest('.gi');if(b)ver(+b.dataset.i)});
-document.getElementById('lbP').onclick=()=>ver(gI-1);
-document.getElementById('lbS').onclick=()=>ver(gI+1);
-lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')ver(gI+1);if(e.key==='ArrowLeft')ver(gI-1)});
-pintaGal();
 
-/* Formularios */
-const zonas=['Comuna 1 Popular','Comuna 2 Santa Cruz','Comuna 3 Manrique','Comuna 4 Aranjuez','Comuna 5 Castilla','Comuna 6 Doce de Octubre','Comuna 7 Robledo','Comuna 8 Villa Hermosa','Comuna 9 Buenos Aires','Comuna 10 La Candelaria','Comuna 11 Laureles-Estadio','Comuna 12 La América','Comuna 13 San Javier','Comuna 14 El Poblado','Comuna 15 Guayabal','Comuna 16 Belén','San Sebastián de Palmitas','San Cristóbal','Altavista','San Antonio de Prado','Santa Elena','Otro municipio del Valle de Aburrá','Otro municipio de Antioquia'];
-const FORM_URL='https://script.google.com/macros/s/AKfycbyLKjpfwqXiaacjIO_Hqequ7GNPGc6nSHxhwORn0A5LMuyuJijqv-EahoHURPMdC48H/exec';
-document.getElementById('fBa').addEventListener('submit',async e=>{
- e.preventDefault();const m=document.getElementById('baMsg'),btn=e.target.querySelector('button[type=submit]');
- const v=id=>document.getElementById(id).value.trim();
- if(!v('baLug')||!v('baTxt')){m.textContent='Faltan datos: contanos el barrio o municipio y qué está pasando.';m.style.color='var(--rojo)';return}
- if(!document.getElementById('baOk').checked){m.textContent='Para enviarlo necesitamos tu autorización de datos.';m.style.color='var(--rojo)';return}
- btn.disabled=true;m.style.color='';m.textContent='Enviando...';
- try{
-  await fetch(FORM_URL,{method:'POST',mode:'no-cors',body:new URLSearchParams({lugar:v('baLug'),texto:v('baTxt'),contacto:v('baCon'),autoriza:'si',web:v('baWeb')})});
-  e.target.reset();m.textContent='Recibido. Gracias por contarnos: lo leemos todo y, si se puede medir, lo investigamos.';
- }catch(err){m.style.color='var(--rojo)';m.textContent='No se pudo enviar. Revisá tu conexión e intentá de nuevo.'}
- btn.disabled=false;
-});
-const dlg=document.getElementById('dlg');
-document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){try{dlg.showModal()}catch(err){dlg.setAttribute('open','')}}});
-}
-/* Edad y carta */
-try{const n=new Date(1988,9,11),h=new Date();let e=h.getFullYear()-n.getFullYear();if(h<new Date(h.getFullYear(),9,11))e--;document.getElementById('edad').textContent=e}catch(err){}
-const abreCarta=()=>{if(location.hash==='#carta'){const d=document.getElementById('cartaMas');if(d)d.open=true}};
-document.querySelectorAll('a[href="#carta"]').forEach(a=>a.addEventListener('click',()=>{const d=document.getElementById('cartaMas');if(d)d.open=true}));
-abreCarta();
 /* Carruseles: cada objeto sale de carruseles/<id>/carrusel.json; el más reciente va de primero */
 const CARR=[
 /* === NUEVO CARRUSEL AQUÍ === */
@@ -774,47 +378,9 @@ const CARR=[
 {"id": "2026-11-25-abuelos", "fecha": "25 de noviembre de 2026", "titulo": "Medellín ya tiene casi tantos abuelos como niños", "resumen": "Cuántas personas mayores hay, cuántas habrá en 2035 y cuántos cupos de cuidado tiene hoy la ciudad.", "video": "", "fuentes": [{"t": "El Colombiano, 4 de abril de 2026: envejecimiento en Medellín"}, {"t": "Medellín Cómo Vamos: proyección de población a 2035"}, {"t": "Alcaldía de Medellín: cupos de Centros Vida 2026"}], "n": 5},
 {"id": "2026-11-20-autorizaciones", "fecha": "20 de noviembre de 2026", "titulo": "Me aprobaron la cirugía después de muerto", "resumen": "Casos y cifras de Medellín sobre las autorizaciones de salud que llegan tarde.", "video": "", "n": 8, "fuentes": [{"t": "Infobae (23 de junio de 2022); La FM (2026)"}, {"t": "Personería de Medellín, corte al 25 de abril de 2026 (El Colombiano, Telemedellín); Diario La Libertad"}, {"t": "Medellín Cómo Vamos con datos de la Corte Constitucional (El Colombiano, 18 de febrero de 2026)"}, {"t": "Observatorio Nacional de Salud, Instituto Nacional de Salud, Informe 15"}, {"t": "El Colombiano, Semana, Infobae. Imágenes: Pexels y Wikimedia Commons"}], "ext": "jpg"},
 ];
-(()=>{const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));const w=document.getElementById('crs'),mas=document.getElementById('crMas');let todos=false;
-const una=c=>{const r='carruseles/'+c.id+'/';const L=[];for(let i=1;i<=c.n;i++){const f=String(i).padStart(2,'0')+'.'+(c.ext||'png');L.push(`<div class="lam"><img src="${r+f}" alt="Lámina ${i} de ${c.n}: ${esc(c.titulo)}" loading="lazy"><a href="${r+f}" download="${esc(c.id)}-${f}">Descargar lámina ${i}</a></div>`)}
- return `<article class="cr" id="c-${esc(c.id)}"><time>${esc(c.fecha)}</time><h3>${esc(c.titulo)}</h3><p class="res">${esc(c.resumen)}</p><div class="lams">${L.join('')}</div><div class="cr-acc"><a class="btn am" href="${r}carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn cl" href="https://www.instagram.com/mateojaramillo.co/reel/${esc(c.video)}/">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details></article>`};
-const pinta=()=>{w.innerHTML=(todos?CARR:CARR.slice(0,1)).map(una).join('');const mw=document.getElementById('crMasW');mw.hidden=todos||CARR.length<2;document.getElementById('crN').textContent=CARR.length-1};
-mas.onclick=()=>{todos=true;pinta()};
-/* Enlace directo a un carrusel (por ejemplo mateojaramillo.co/motos lleva a #c-2026-12-10-motos): se muestran todos y se baja hasta ese */
-const ve=()=>{const h=decodeURIComponent(location.hash||'');if(h.indexOf('#c-')!==0)return;if(!CARR.some(c=>'#c-'+c.id===h))return;todos=true;pinta();const el=document.getElementById(h.slice(1));if(el){setTimeout(()=>el.scrollIntoView({block:'start'}),60);if(document.readyState!=='complete')window.addEventListener('load',()=>el.scrollIntoView({block:'start'}),{once:true})}};
-window.addEventListener('hashchange',ve);pinta();ve();})();
 </script>
-<style>
-/* Secciones delimitadas */
-.band:not(.hero){border-top:6px solid var(--negro)}
-#carta{border-top:0}
-#hoy{background:#FFFFFF;padding-bottom:clamp(40px,6vw,72px)}
-#pildora{background:#FFF3C4}
-#temas{background:#E8F3EC;border-block:0;border-top:6px solid var(--verde)}
-#videos{background:var(--negro);color:#F1EEE6;border-top-color:var(--amarillo)}
-#videos .lead{color:#C9CDD2}#videos .vid{color:#F1EEE6}#videos .mini{background:transparent;color:#F1EEE6;border-color:#F1EEE6}
-#carruseles{background:var(--card)}
-#recorrido{background:var(--bg)}
-#contacto{background:#FFF3C4}
-/* Noticias como periódico */
-.hoy-mast{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--negro);color:#fff;padding:14px 20px;border-bottom:4px solid var(--amarillo)}
-.hoy-mast h2{font:400 clamp(26px,4vw,44px)/1 Anton,Impact,sans-serif;text-transform:uppercase;letter-spacing:.01em}
-.hoy-mast .hoy-f{color:var(--amarillo);font:700 15px Montserrat,sans-serif}
-#hoy .hoy-h{margin:16px 0 6px;padding-bottom:14px;border-bottom:1px solid var(--negro)}
-#hoy .nots{gap:0 28px;margin-top:0!important;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr))}
-#hoy .no{color:var(--ink);flex-direction:row;gap:14px;align-items:flex-start;background:none;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:16px 0;min-height:0}
-#hoy .no:hover b{color:var(--verde2)}
-.no-i{position:relative;flex:0 0 104px;height:104px;border-radius:4px;overflow:hidden;background:var(--negro);display:flex;align-items:center;justify-content:center}
-.no-i em{font:800 12px/1.2 Montserrat,sans-serif;font-style:normal;color:var(--amarillo);text-align:center;padding:6px}
-.no-i img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-#hoy .no-t,#hoy .no-i{margin-top:0;color:var(--ink);font-size:inherit;font-weight:inherit}
-.no-t{display:flex;flex-direction:column;gap:6px;min-height:104px}
-#hoy .no-t small{font-size:12px;font-weight:700;color:var(--ink2);text-transform:uppercase;letter-spacing:.04em}
-#hoy .no-t b{font:600 16.5px/1.33 "Source Serif 4",Georgia,serif}
-#hoy .no-t>span{margin-top:auto;font-size:13px;font-weight:700;color:var(--verde2)}
-@media (max-width:480px){.no-i{flex-basis:84px;height:84px}.no-t{min-height:84px}}
-
-</style>
+<script src="/js/marca.js?v=2"></script>
+<script src="/js/sitio.js?v=2"></script>
 <script data-goatcounter="https://mateojaramillo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
-<link rel="stylesheet" href="/css/marca.css">
 </body>
 </html>
