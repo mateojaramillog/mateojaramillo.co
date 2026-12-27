@@ -53,8 +53,9 @@ const enlace=()=>{const h=decodeURIComponent(location.hash||'');if(h.indexOf('#c
 addEventListener('hashchange',enlace);enlace();
 
 /* Mi recorrido */
+const FOCO={auditorio:'50% 32%',circasia:'9% 50%',mapa2:'20% 50%',panaderia1:'50% 60%',panaderia3:'68% 50%',paro2021:'67% 50%',seguridad:'57% 50%',yolombo:'80% 50%'};/* en celular la foto se recorta: hacia dónde queda Mateo */
 let gList=FOTOS,gI=0;const lb=$('#lb');
-const galeria=g=>{gList=FOTOS.filter(f=>g==='Todas'||f[1]===g);$('#gal').innerHTML=gList.map((f,i)=>`<button data-foto="${i}"><img src="img/g/${esc(f[0])}.jpg" alt="${esc(f[2])}" loading="lazy"><span>${esc(f[2])}</span></button>`).join('');$('#gal').scrollLeft=0};
+const galeria=g=>{gList=FOTOS.filter(f=>g==='Todas'||f[1]===g);$('#gal').innerHTML=gList.map((f,i)=>`<button data-foto="${i}"><img src="img/g/${esc(f[0])}.jpg" alt="${esc(f[2])}" loading="lazy"${FOCO[f[0]]?` style="--foco:${FOCO[f[0]]}"`:''}><span>${esc(f[2])}</span></button>`).join('');$('#gal').scrollLeft=0};
 const foto=i=>{gI=(i+gList.length)%gList.length;const f=gList[gI];$('#lbImg').src='img/g/'+f[0]+'.jpg';$('#lbImg').alt=f[2];$('#lbTxt').textContent=f[2]+(f[3]?' ('+f[3]+')':'');if(!lb.open)lb.showModal()};
 pestanas($('#galBar'),['Todas',...new Set(FOTOS.map(f=>f[1]))],(i,t)=>galeria(t));galeria('Todas');
 $('#gal').addEventListener('click',e=>{const b=e.target.closest('[data-foto]');if(b)foto(+b.dataset.foto)});
