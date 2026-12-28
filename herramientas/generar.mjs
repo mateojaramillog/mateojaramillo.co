@@ -33,7 +33,7 @@ const hoja=({dir,tit,desc,img='/img/hero.jpg',tipo='article',fecha,miga,cuerpo,j
 ${fecha?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:tit,datePublished:fecha,image:W+img,mainEntityOfPage:W+dir,author:{'@type':'Person',name:'Mateo Jaramillo Gallego',url:W+'/'}}).replace(/</g,'\\u003c')}</script>\n`:''}<link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/css/marca.css?v=2">
-<link rel="stylesheet" href="/css/sitio.css?v=4">
+<link rel="stylesheet" href="/css/sitio.css?v=5">
 </head>
 <body>
 ${menu}<main>
