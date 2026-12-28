@@ -1,0 +1,464 @@
+{
+ "2026-12-27": {
+  "id": "2026-12-27",
+  "dia": "Domingo 27 de diciembre de 2026",
+  "tit": "Repaso de la semana: 234 niñas, niños y adolescentes resultaron afectados por pólvora en Colombia en diciembre, con corte al 24, y el nuevo Plan de Ordenamiento de Medellín ya tiene número, el Acuerdo 80 de 2026",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Colombia, niñas, niños y adolescentes afectados por pólvora en diciembre de 2026, con corte al 24",
+    "num": "234",
+    "bajo": "menores de edad afectados en el país",
+    "txt": "Es una temporada en curso y la cifra sube cada día; falta la noche del 31. El ICBF abrió 49 procesos de restablecimiento de derechos por estos casos. Se evita así.",
+    "f": [
+     {
+      "t": "ICBF, Dirección de Protección Especial, reporte con corte al 24 de diciembre de 2026, vía El Heraldo",
+      "u": "https://www.elheraldo.co/colombia/2026/12/25/icbf-abre-49-procesos-por-menores-afectados-por-polvora-en-diciembre-van-234-casos-en-el-pais/"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "Colombia, los 234 menores de edad afectados por pólvora en diciembre, por tipo de afectación",
+    "filas": [
+     [
+      "Con lesiones",
+      207
+     ],
+     [
+      "Expuestos o que la manipularon sin lesión",
+      18
+     ],
+     [
+      "Intoxicados con fósforo blanco",
+      9
+     ]
+    ],
+    "bajo": "niñas, niños y adolescentes, con corte al 24 de diciembre",
+    "txt": "Tres de los nueve intoxicados con fósforo blanco murieron. Por departamento el reporte publica conteos y no tasas, de modo que no sirve para decir dónde es peor. Se mide así.",
+    "f": [
+     {
+      "t": "ICBF, Dirección de Protección Especial, reporte con corte al 24 de diciembre de 2026, vía El Heraldo",
+      "u": "https://www.elheraldo.co/colombia/2026/12/25/icbf-abre-49-procesos-por-menores-afectados-por-polvora-en-diciembre-van-234-casos-en-el-pais/"
+     }
+    ]
+   },
+   {
+    "tipo": "cita",
+    "col": "a",
+    "k": "Lo que les digo hoy",
+    "cita": "En diciembre, 234 niñas, niños y adolescentes resultaron afectados por pólvora en Colombia y 49 quedaron en proceso de protección del Estado. Y falta la noche del 31.",
+    "txt": "El ICBF cuenta afectados e incluye exposición e intoxicación; la Gobernación cuenta lesionados. Por eso sus cifras no se suman. Se cuida así.",
+    "f": [
+     {
+      "t": "ICBF, Dirección de Protección Especial, reporte con corte al 24 de diciembre de 2026, vía El Heraldo",
+      "u": "https://www.elheraldo.co/colombia/2026/12/25/icbf-abre-49-procesos-por-menores-afectados-por-polvora-en-diciembre-van-234-casos-en-el-pais/"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-26": {
+  "id": "2026-12-26",
+  "dia": "Sábado 26 de diciembre de 2026",
+  "tit": "En Colombia, 43 de cada 100 menores de 18 años viven en pobreza monetaria y en Antioquia 33,5, según una estimación de UNICEF sobre la encuesta del DANE; de Medellín no hay cifra publicada por edad",
+  "cards": [
+   {
+    "tipo": "cmp",
+    "col": "n",
+    "k": "Colombia 2025, de cada 100 personas de cada grupo, cuántas viven en pobreza monetaria",
+    "filas": [
+     [
+      "Menores de 18 años",
+      43
+     ],
+     [
+      "Adultos de 29 a 59 años",
+      23.1
+     ]
+    ],
+    "bajo": "de cada 100 personas del grupo",
+    "txt": "Es el valor más bajo desde 2012 para la niñez, cuando estaba en 55,1. Aun así, la distancia con los adultos era de 21,7 puntos en 2012 y hoy es de 19,9. Es una estimación de UNICEF sobre la Gran Encuesta Integrada de Hogares del DANE, no una cifra oficial del DANE, y no trae margen de error. Se mide así.",
+    "f": [
+     {
+      "t": "UNICEF Colombia, nota estadística de pobreza monetaria y multidimensional en niñas, niños y adolescentes 2010-2025 (diciembre de 2026)",
+      "u": "https://www.unicef.org/colombia/informes/pobreza-en-la-ni%C3%B1ez-la-edad-tambi%C3%A9n-marca-la-desigualdad"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "De cada 100 menores de 18 años, cuántos viven en pobreza monetaria, por departamento, 2025",
+    "filas": [
+     [
+      "Chocó",
+      78.5
+     ],
+     [
+      "Antioquia",
+      33.5
+     ],
+     [
+      "Cundinamarca",
+      22.9
+     ]
+    ],
+    "bajo": "de cada 100 menores de 18 años",
+    "txt": "Antioquia queda 9,5 puntos por debajo del país (43,0) y la fuente la pone entre los cinco departamentos con menores tasas. La medición llega hasta el departamento: de Medellín no hay cifra. Se empieza así.",
+    "f": [
+     {
+      "t": "UNICEF Colombia, nota estadística 2010-2025, mapas por departamento (diciembre de 2026)",
+      "u": "https://www.unicef.org/colombia/informes/pobreza-en-la-ni%C3%B1ez-la-edad-tambi%C3%A9n-marca-la-desigualdad"
+     }
+    ]
+   },
+   {
+    "tipo": "cita",
+    "col": "a",
+    "k": "Lo que les digo hoy",
+    "cita": "Colombia sabe qué proporción de sus niños es pobre. Antioquia también. Medellín no: esa cuenta no se publica por ciudad, y es la que decide dónde poner el gasto.",
+    "txt": "La encuesta de la ciudad ya se hace. Necesitamos que la Encuesta de Calidad de Vida de Medellín publique la pobreza por grupos de edad, con los menores de edad aparte y diciendo de qué serie sale cada número.",
+    "f": [
+     {
+      "t": "UNICEF Colombia, nota estadística 2010-2025 (diciembre de 2026)",
+      "u": "https://www.unicef.org/colombia/informes/pobreza-en-la-ni%C3%B1ez-la-edad-tambi%C3%A9n-marca-la-desigualdad"
+     },
+     {
+      "t": "DANE, pobreza monetaria departamental 2025 (agosto de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/cp-PMDepartamental-2025.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-25": {
+  "id": "2026-12-25",
+  "dia": "Viernes 25 de diciembre de 2026",
+  "tit": "Los menores de 18 años son el 21,07 % de la población de Medellín, 5,18 puntos menos que en el resto de Antioquia, y la ciudad tiene 20.627 menores de edad menos que en 2024, según las proyecciones del DANE",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Medellín, personas lesionadas con pólvora al 24 de diciembre de 2026",
+    "num": "21",
+    "bajo": "personas, frente a 57 en la misma fecha de 2025",
+    "txt": "Entre los lesionados hay ocho menores de edad, cuatro de ellos de 0 a 5 años. El balance de la noche de Navidad todavía no se ha publicado y falta la noche del 31. Se cuida así.",
+    "f": [
+     {
+      "t": "Alcaldía de Medellín, balance del 24 de diciembre de 2026, vía Minuto30",
+      "u": "https://www.minuto30.com/medellin-21-lesionados-polvora-24-diciembre-2026/2466297/"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "De cada 100 personas, cuántas son menores de 18 años, 2025",
+    "filas": [
+     [
+      "Medellín",
+      21.1
+     ],
+     [
+      "Resto de Antioquia sin Medellín",
+      26.3
+     ],
+     [
+      "Resto del país sin Antioquia",
+      27.4
+     ]
+    ],
+    "bajo": "de cada 100 personas",
+    "txt": "Se compara Medellín con el resto de su departamento y no con Antioquia completa, porque Antioquia incluye a Medellín. No dice cuántos niños son pobres; dice cuántos hay, que es la cuenta con la que se deciden cupos de jardín, de colegio y de parque. Se mide así.",
+    "f": [
+     {
+      "t": "DANE, Proyecciones de Población, anexos municipal, departamental y nacional por edades simples (cálculos propios)",
+      "u": "https://www.dane.gov.co/files/censo2018/proyecciones-de-poblacion/Municipal/PPED-AreaSexoEdadMun-2018-2042_VP.xlsx"
+     }
+    ]
+   },
+   {
+    "tipo": "num",
+    "col": "a",
+    "k": "Medellín, menores de 18 años menos entre 2024 y 2026",
+    "num": "20.627",
+    "bajo": "menores de edad menos: de 542.424 a 521.797",
+    "txt": "Es una caída de 3,80 %, más rápida que la de Antioquia (2,75 %) y la del país (2,15 %). Son proyecciones y no conteos, y la proyección no dice por qué baja. Necesitamos que el Distrito publique cuántos niños hay en cada comuna. Se planea así.",
+    "f": [
+     {
+      "t": "DANE, Proyecciones de Población 2018 a 2042, anexo municipal (cálculos propios)",
+      "u": "https://www.dane.gov.co/files/censo2018/proyecciones-de-poblacion/Municipal/PPED-AreaSexoEdadMun-2018-2042_VP.xlsx"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-24": {
+  "id": "2026-12-24",
+  "dia": "Jueves 24 de diciembre de 2026",
+  "tit": "Medellín no registra muertes de niños menores de cinco años asociadas a la desnutrición desde 2024, y el Valle de Aburrá notifica más casos de desnutrición aguda por cada cien niños que el promedio de Antioquia",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Medellín, personas lesionadas con pólvora al 23 de diciembre de 2026",
+    "num": "20",
+    "bajo": "personas, frente a 53 en la misma fecha de 2025",
+    "txt": "Es la cifra más baja para un 23 de diciembre desde 2021. Entre los lesionados hay cuatro niños de 0 a 5 años. Esta noche y la del 31 son las que más pesan en la temporada. Se evita así.",
+    "f": [
+     {
+      "t": "Alcaldía de Medellín, balance del 23 de diciembre de 2026, vía Minuto30",
+      "u": "https://www.minuto30.com/medellin-20-quemados-polvora-23-diciembre-2026/2466064/"
+     }
+    ]
+   },
+   {
+    "tipo": "num",
+    "col": "v",
+    "k": "Medellín, muertes de niñas y niños menores de 5 años asociadas a la desnutrición, 2024 a agosto de 2026",
+    "num": "0",
+    "bajo": "muertes en ese periodo",
+    "txt": "Es un logro de la ciudad y hay que reconocerlo. Cero muertes no quiere decir cero hambre: la desnutrición aguda se sigue notificando, y la ciudad no publica sobre cuántos niños calcula su porcentaje. Se sostiene así.",
+    "f": [
+     {
+      "t": "Alcaldía de Medellín, programa Buen Comienzo, reporte del 7 de octubre de 2026"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "a",
+    "k": "Antioquia, casos de desnutrición aguda notificados por cada cien menores de cinco años, enero a junio de 2026",
+    "filas": [
+     [
+      "Urabá",
+      0.41
+     ],
+     [
+      "Nordeste",
+      0.35
+     ],
+     [
+      "Valle de Aburrá",
+      0.34
+     ],
+     [
+      "Antioquia",
+      0.32
+     ],
+     [
+      "Suroeste",
+      0.22
+     ]
+    ],
+    "bajo": "casos notificados por cada 100 menores de cinco años",
+    "txt": "Notificar no es lo mismo que tener más desnutrición: una subregión que busca mejor encuentra más casos. En todo el departamento los casos notificados bajaron de 1.537 a 1.334 frente al mismo periodo de 2025. Se mide así.",
+    "f": [
+     {
+      "t": "Secretaría Seccional de Salud y Protección Social de Antioquia, Boletín Epidemiológico de Antioquia, periodo VI de 2026",
+      "u": "https://dssa.gov.co/wp-content/uploads/2026/09/BEA-Periodo-06_2026.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-23": {
+  "id": "2026-12-23",
+  "dia": "Miércoles 23 de diciembre de 2026",
+  "tit": "Medellín tiene 100.335 familias más que en 2018 aunque ya pasó su año más poblado, según la proyección de hogares del DANE",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Medellín, familias (hogares, en la medición del DANE) que se sumaron entre 2018 y 2026",
+    "num": "100.335",
+    "bajo": "familias más que en 2018, un aumento de 12,34 %",
+    "txt": "Según la misma proyección, la ciudad ya pasó su año más poblado en 2025: entre 2024 y 2026 sumó 2.048 habitantes y 19.055 familias. La demanda de techo la mueven las familias, que son cada vez más pequeñas, y no el número de personas. Resta y división propias.",
+    "f": [
+     {
+      "t": "DANE, proyecciones de hogares departamentales y municipales 2018 a 2042 (actualizadas el 23 de diciembre de 2025)",
+      "u": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-viviendas-y-hogares"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "Medellín, familias según la proyección del DANE",
+    "filas": [
+     [
+      "2018",
+      813179
+     ],
+     [
+      "2024",
+      894459
+     ],
+     [
+      "2026",
+      913514
+     ]
+    ],
+    "bajo": "familias (hogares, a 30 de junio de cada año)",
+    "txt": "Es una proyección hecha sobre el censo de 2018 y no un conteo. Medellín es la que más despacio suma familias: 12,34 % entre 2018 y 2026, contra 20,80 % en los otros 124 municipios de Antioquia y 19,05 % en el resto del país (cálculos propios).",
+    "f": [
+     {
+      "t": "DANE, proyecciones de hogares departamentales y municipales 2018 a 2042",
+      "u": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-viviendas-y-hogares"
+     }
+    ]
+   },
+   {
+    "tipo": "num",
+    "col": "a",
+    "k": "Medellín, viviendas turísticas registradas por cada 100 familias",
+    "num": "0,96",
+    "bajo": "por cada 100 familias; en Antioquia 0,61 y en Colombia 0,40",
+    "txt": "Corrijo la cifra del 19 de diciembre (0,87): ahora las tres escalas se dividen por la misma serie oficial de familias del DANE. El cambio viene del denominador y no de más registros. La relación entre la ciudad y el país casi no se mueve: 2,4 veces. Divisiones propias.",
+    "f": [
+     {
+      "t": "Registro Nacional de Turismo, vía El Armadillo (8.761 registros de Medellín al 29 de octubre de 2026)",
+      "u": "https://elarmadillo.co/investigaciones/el-2-de-los-operadores-de-vivienda-turistica-controla-mas-de-una-cuarta-parte-de-las-rentas-cortas-en-medellin/"
+     },
+     {
+      "t": "Registro Nacional de Turismo, corte a 2025, compilado por Corficolombiana, vía vivienda.com.co",
+      "u": "https://vivienda.com.co/antioquia-vivienda-turistica-rentas-cortas-2026/"
+     },
+     {
+      "t": "DANE, proyecciones de hogares 2018 a 2042",
+      "u": "https://www.dane.gov.co/index.php/estadisticas-por-tema/demografia-y-poblacion/proyecciones-de-viviendas-y-hogares"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-22": {
+  "id": "2026-12-22",
+  "dia": "Martes 22 de diciembre de 2026",
+  "tit": "En Antioquia, 52,5 de cada 100 personas que se autorreconocen como indígenas estaban en pobreza monetaria en 2025, frente a 18,7 de quienes no se autorreconocen en ningún grupo",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Antioquia, pobreza monetaria de la población que se autorreconoce como indígena, 2025",
+    "num": "52,5",
+    "bajo": "de cada 100 personas; entre quienes no se autorreconocen en ningún grupo, 18,7",
+    "txt": "La distancia es de 33,8 puntos, más ancha que la del país, que es de 32,2 (restas propias). En pobreza extrema la cuenta es 38,9 contra 5,0 de cada 100. El DANE no publica este cruce para Medellín ni trae margen de error para los grupos dentro del departamento.",
+    "f": [
+     {
+      "t": "DANE, pobreza monetaria con enfoque diferencial 2025, tablas 5 y 7 (15 de septiembre de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/bol-PMEnfoqueDiferencial-2025.pdf"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "Antioquia, personas en pobreza monetaria en 2025, según el grupo con el que cada una se identifica",
+    "filas": [
+     [
+      "Indígena",
+      52.5
+     ],
+     [
+      "Negro o afrodescendiente",
+      26.5
+     ],
+     [
+      "Ningún grupo",
+      18.7
+     ]
+    ],
+    "bajo": "de cada 100 personas",
+    "txt": "En Colombia las mismas tres cifras son 57,6, 38,9 y 25,4. Antioquia queda por debajo del país en los tres grupos y, aun así, la distancia entre el primero y el último es más ancha acá. La cifra sale de lo que cada persona respondió en la encuesta sobre el grupo al que pertenece.",
+    "f": [
+     {
+      "t": "DANE, pobreza monetaria con enfoque diferencial 2025, tabla 5 (15 de septiembre de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/bol-PMEnfoqueDiferencial-2025.pdf"
+     }
+    ]
+   },
+   {
+    "tipo": "cita",
+    "col": "a",
+    "k": "Lo que les digo hoy",
+    "cita": "Antioquia tuvo un buen año y hay que decirlo: la pobreza del departamento pasó de 24,7 a 19,2 de cada 100 personas. La misma encuesta deja una distancia de casi 34 puntos que no salió en ningún titular.",
+    "txt": "Por qué pasa eso el DANE no lo dice, y no lo voy a adivinar. Necesitamos que este cruce se publique con su margen de error y abierto por subregión, para saber dónde atenderlo.",
+    "f": [
+     {
+      "t": "DANE, pobreza monetaria con enfoque diferencial 2025, tabla 5",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/bol-PMEnfoqueDiferencial-2025.pdf"
+     },
+     {
+      "t": "DANE, presentación de resultados de pobreza monetaria departamental 2025 (agosto de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PMDepartamental-2025.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ "2026-12-21": {
+  "id": "2026-12-21",
+  "dia": "Lunes 21 de diciembre de 2026",
+  "tit": "Antioquia fue en 2025 el territorio del país donde más bajó la desigualdad del ingreso: su coeficiente de Gini pasó de 0,532 a 0,499",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Antioquia, coeficiente de Gini del ingreso en 2025",
+    "num": "0,499",
+    "bajo": "desde 0,532 en 2024 (0 es un reparto igual entre familias y 1 es todo el ingreso en una sola)",
+    "txt": "Es la mayor caída entre los 23 departamentos y Bogotá que publica el DANE, y el propio DANE la marca como estadísticamente significativa. Un Gini más bajo no quiere decir menos pobreza, aunque en este caso las dos bajaron: la pobreza monetaria del departamento pasó de 24,7 a 19,2 de cada 100 personas.",
+    "f": [
+     {
+      "t": "DANE, presentación de resultados de pobreza monetaria departamental 2025 (agosto de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PMDepartamental-2025.pdf"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "Dónde más bajó el coeficiente de Gini entre 2024 y 2025",
+    "filas": [
+     [
+      "Antioquia",
+      0.033
+     ],
+     [
+      "Caldas",
+      0.029
+     ],
+     [
+      "Quindío",
+      0.027
+     ]
+    ],
+    "bajo": "puntos de caída del coeficiente",
+    "txt": "En el mismo periodo el total del país bajó 0,020 y la ciudad de Medellín, 0,029.",
+    "f": [
+     {
+      "t": "DANE, presentación de resultados de pobreza monetaria departamental 2025 (agosto de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PMDepartamental-2025.pdf"
+     }
+    ]
+   },
+   {
+    "tipo": "cita",
+    "col": "a",
+    "k": "Lo que les digo hoy",
+    "cita": "En 2025 el reparto del ingreso mejoró en Antioquia más que en cualquier otro departamento de la tabla del DANE, y eso hay que reconocerlo. Aun así, ocho territorios de esa tabla siguen por encima y Boyacá empata con Antioquia.",
+    "txt": "El dato llega hasta el departamento y hasta la ciudad, y ahí se acaba. Necesitamos que el Gini de Medellín se publique comuna por comuna.",
+    "f": [
+     {
+      "t": "DANE, presentación de resultados de pobreza monetaria departamental 2025 (agosto de 2026)",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PMDepartamental-2025.pdf"
+     }
+    ]
+   }
+  ]
+ }
+}
