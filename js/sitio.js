@@ -72,5 +72,15 @@ $$('a[href="#carta"]').forEach(a=>a.addEventListener('click',abreCarta));if(loca
  escena('.vu',(q,r,h)=>{if(QUIETO){pasos[0][0].classList.add('v');return}if(q>.004)bajo=true;p=Math.min(1,q*1.04);dib();lem.style.setProperty('--h',(Math.max(0,q-.05)*62).toFixed(1));lem.style.setProperty('--o',Math.max(0,1-q*5).toFixed(2));pasos.forEach(([e,a,b])=>e.classList.toggle('v',q>=a&&q<b))});
  talla();addEventListener('resize',talla);
  setTimeout(()=>new IntersectionObserver((L,o)=>{if(L.some(x=>x.isIntersecting)){o.disconnect();viva=true;carga()}},{rootMargin:'40% 0px'}).observe($('.vu')),location.hash?900:0)}
+/* Casitas en la montaña que va antes de las noticias: se van prendiendo al bajar */
+$$('[data-casas]').forEach(el=>{const cv=document.createElement('canvas'),cx=cv.getContext('2d');el.append(cv);
+ const pts=s=>[...el.querySelector(s).getAttribute('d').matchAll(/L([\d.]+) ([\d.]+)/g)].map(m=>+m[2]),A=pts('.r1'),B=pts('.r2'),en=(P,x)=>{const k=Math.min(P.length-1,x*(P.length-1)),i=Math.floor(k);return P[i]+((P[i+1]??P[i])-P[i])*(k-i)};
+ let C=[],W=0,H=0,ult=-1;
+ const arma=()=>{const d=Math.min(devicePixelRatio||1,2);W=el.clientWidth;H=el.clientHeight;cv.width=W*d;cv.height=H*d;cx.setTransform(d,0,0,d,0,0);let z=7;const az=()=>(z=(z*16807)%2147483647)/2147483647;C=[];
+  const u=W<821?4:6,n=Math.round(W*H/(u*u)/1.5);for(let i=0;i<n;i++){const x=az(),f=az()**.75,m=.5+.5*Math.sin(x*23+1)*Math.sin(x*9+2);if(az()>(.06+.94*m*m)*(.25+.75*f))continue;const g=.6+.55*f;C.push({x,f,w:g*u*(.8+az()*.5),h:g*u*(.9+az()*.8),c:['#2B456B','#35517A','#4A5673','#6B5560','#23395B'][Math.floor(az()*5)],l:az(),t:az()})}
+  C.sort((a,b)=>a.f-b.f);ult=-1};
+ const dib=q=>{if(Math.abs(q-ult)<.004)return;ult=q;cx.clearRect(0,0,W,H);const e=H/180;C.forEach(c=>{const y1=(en(A,c.x)+q*46)*e,y=y1+7+c.f*Math.max(0,H-y1),x=c.x*W;if(y>(en(B,c.x)+(1-q)*34)*e)return;
+   const b=Math.min(1,(H-y)/(H*.16));if(b<=0)return;cx.globalAlpha=.9*b;cx.fillStyle=c.c;cx.fillRect(x,y-c.h,c.w,c.h);if(c.l<.62&&q>.12+c.t*.4){cx.globalAlpha=b;cx.fillStyle=c.l<.025?'#C6F432':c.l<.3?'#FFE9C4':'#FFC56E';const v=Math.max(1.4,c.w*.38);cx.fillRect(x+c.w*.3,y-c.h*.7,v,v)}})};
+ arma();addEventListener('resize',()=>{arma();pide()});ESC.push([el,(q,r,h)=>dib(QUIETO?.6:Math.min(1,Math.max(0,(h-r.top)/(h+r.height))))])});
 mirar();pide();
 }

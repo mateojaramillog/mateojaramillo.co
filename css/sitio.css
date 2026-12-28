@@ -171,3 +171,4 @@ form.fo{display:grid;gap:18px}.fo label{font-weight:700;font-size:16px;display:g
 .fila.gl{margin-inline:0;padding-inline:0;scroll-padding-left:0}
 @media(max-width:820px){.dt3{grid-template-columns:minmax(0,1fr);gap:10px;bottom:52px;justify-content:stretch}.dt3>div{display:grid;grid-template-columns:auto minmax(0,1fr);background:var(--noche)}.dt3 b{font-size:clamp(21px,6.2vw,30px);align-self:start;white-space:normal;max-width:5.6em;display:block;line-height:1}.dt3 .bx{padding:8px 12px;min-height:0;max-width:none}.dt3 p{font-size:15.5px}.dt3 small{font-size:12.5px;margin-top:3px}.hoja .dos{grid-template-columns:1fr}.otras a{grid-template-columns:1fr}.parr{grid-template-columns:1fr 1fr;gap:22px 14px}.parr .vi p{font-size:15.5px}}
 @media(prefers-reduced-motion:reduce){.vu{height:auto}.dt3{display:none}}
+.riz canvas{position:absolute;inset:0;width:100%;height:100%}
