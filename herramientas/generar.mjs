@@ -32,8 +32,8 @@ const hoja=({dir,tit,desc,img='/img/hero.jpg',tipo='article',fecha,miga,cuerpo,j
 <meta name="twitter:card" content="summary_large_image">
 ${fecha?`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'Article',headline:tit,datePublished:fecha,image:W+img,mainEntityOfPage:W+dir,author:{'@type':'Person',name:'Mateo Jaramillo Gallego',url:W+'/'}}).replace(/</g,'\\u003c')}</script>\n`:''}<link rel="preload" href="/fonts/anybody.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/familjen.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/css/marca.css?v=2">
-<link rel="stylesheet" href="/css/sitio.css?v=5">
+<link rel="stylesheet" href="/css/marca.css?v=3">
+<link rel="stylesheet" href="/css/sitio.css?v=6">
 </head>
 <body>
 ${menu}<main>
@@ -44,7 +44,7 @@ ${cuerpo}
 </main>
 
 ${pie}
-<script src="/js/marca.js?v=2"></script>
+<script src="/js/marca.js?v=3"></script>
 ${js}<script data-goatcounter="https://mateojaramillo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
@@ -62,12 +62,21 @@ pon('pildora/index.html',hoja({dir:'/pildora/',tipo:'website',tit:'Píldora diar
 
 /* Temas */
 FICHAS.forEach(f=>{const s=P.slug(f.preg),dir=`/temas/${s}/`,ot=FICHAS.filter(x=>x!==f).sort((a,b)=>(b.tema===f.tema)-(a.tema===f.tema)).slice(0,3);
- pon(dir.slice(1)+'index.html',hoja({dir,tit:f.preg,desc:f.esc.slice(0,2).map(x=>x[0]+': '+x[1]).join('. '),fecha:iso(f.fecha),miga:`<a href="/#temas">Temas de ciudad</a> / ${e(f.tema)}`,
+ pon(dir.slice(1)+'index.html',hoja({dir,tit:f.preg,desc:f.esc.slice(0,2).map(x=>x[0]+': '+x[1]).join('. '),fecha:iso(f.fecha),miga:`<a href="/temas/">Temas de ciudad</a> / ${e(f.tema)}`,
  cuerpo:`  <h1 class="pt">${e(f.preg)}</h1>\n  ${P.cuerpoFicha(f)}\n  <h2>Otros temas</h2>\n  <ul class="otras">${ot.map(x=>`<li><a href="/temas/${P.slug(x.preg)}/"><small>${e(x.tema)}</small>${e(x.preg)}</a></li>`).join('')}</ul>`}))});
 
+/* Todos los temas, con buscador */
+pon('temas/index.html',hoja({dir:'/temas/',tipo:'website',tit:'Temas de ciudad',desc:'Preguntas sobre Medellín y Antioquia respondidas con datos: niñez, vivienda, movilidad, salud, seguridad y presupuesto, con sus fuentes.',miga:'Temas de ciudad',js:'<script src="/js/temas.js?v=1"></script>\n',
+ cuerpo:`  <div class="cab"><h1>Temas de ciudad</h1><input class="bus" id="tBus" type="search" aria-label="Buscar un tema" placeholder="Buscá: arriendo, deuda, pólvora"></div>
+  <div class="tabs des" id="tBar" role="group" aria-label="Filtrar por tema">${['Todos',...new Set(FICHAS.map(f=>f.tema))].map((t,i)=>`<button class="tab" aria-pressed="${!i}">${e(t)}</button>`).join('')}</div>
+  <div class="tm" id="fichas">${FICHAS.map(f=>P.ficha(f,[P.slug(f.preg)])).join('')}</div>
+  <p class="lead" id="tNada" style="padding:30px 0" hidden>No hay temas con esa palabra todavía. Probá con otra o <a href="/#contacto">contanos qué tema querés que investiguemos</a>.</p>
+  <p class="af-m"><a href="/temas/vivienda/">Arriendos, casa propia y vivienda turística en Medellín</a><a href="/como-trabajo/">Cómo trabajo los datos</a><a href="/correcciones/">Correcciones</a></p>`}));mapa.push(['/temas/',FICHAS.map(f=>iso(f.fecha)).sort().at(-1)]);
+
 /* Carruseles */
+pon('carruseles/index.html',hoja({dir:'/carruseles/',tipo:'website',tit:'Carruseles',desc:'Las cifras que no cupieron en cada video, con sus fuentes, para leer y descargar.',miga:'Carruseles',cuerpo:`  <h1>Carruseles</h1>\n  <p class="lead">Las cifras que no cupieron en cada video, con sus fuentes, para leer y descargar.</p>\n  <ul class="otras">${CARR.map(c=>`<li><a href="/carruseles/${c.id}/"><small>${e(c.fecha)}</small>${e(c.titulo)}</a></li>`).join('')}</ul>`}));mapa.push(['/carruseles/',iso(CARR[0].fecha)]);
 CARR.forEach(c=>{const dir=`/carruseles/${c.id}/`,x=c.ext||'png',lam=i=>`${dir}${String(i).padStart(2,'0')}.${x}`;mapa.push([dir,iso(c.fecha)]);
- pon(dir.slice(1)+'index.html',hoja({dir,tit:c.titulo,desc:c.resumen,img:lam(1),fecha:iso(c.fecha),miga:`<a href="/#carruseles">Carruseles</a> / ${e(c.fecha)}`,
+ pon(dir.slice(1)+'index.html',hoja({dir,tit:c.titulo,desc:c.resumen,img:lam(1),fecha:iso(c.fecha),miga:`<a href="/carruseles/">Carruseles</a> / ${e(c.fecha)}`,
  cuerpo:`  <h1>${e(c.titulo)}</h1>\n  <p class="lead">${e(c.resumen)}</p>\n  <div class="ac"><a class="btn" href="${dir}carrusel.pdf" download="${e(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn b2" href="https://www.instagram.com/mateojaramillo.co/reel/${e(c.video)}/" target="_blank" rel="noopener">Ver el video</a>`:''}</div>\n  <div class="lams">${Array.from({length:c.n},(_,i)=>`<img src="${lam(i+1)}" alt="Lámina ${i+1} de ${c.n}: ${e(c.titulo)}" width="1080" height="1350" style="height:auto"${i>2?' loading="lazy"':''}>`).join('')}</div>\n  <h2>Fuentes</h2>\n  <ul class="fl">${c.fuentes.map(f=>`<li>${P.enl(f)}</li>`).join('')}</ul>`}))});
 
 /* Videos */
@@ -76,10 +85,12 @@ pon('videos/index.html',hoja({dir:'/videos/',tipo:'website',tit:'Videos sobre Me
 /* Fotos */
 const AR=d=>`<button class="ar" ${d}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d.includes('Anterior')||d.includes('anterior')?'M20 12H5M11 5l-7 7 7 7':'M4 12h15M13 5l7 7-7 7'}"/></svg></button>`;
 pon('recorrido/index.html',hoja({dir:'/recorrido/',tipo:'website',tit:'Mi recorrido',desc:'Fotos de los años de Mateo Jaramillo Gallego en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.',miga:'<a href="/#quien">Quién soy</a> / Mi recorrido',js:'<script src="/js/recorrido.js?v=1"></script>\n',
- cuerpo:`  <div class="cab"><div><h1>Mi recorrido</h1><p class="lead">Fotos de mis años en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.</p></div><div class="nav2">${AR('data-mv="gal,-1" aria-label="Anteriores"')}${AR('data-mv="gal,1" aria-label="Siguientes"')}</div></div>
+ cuerpo:`  <h1>Mi recorrido</h1>
+${lee('herramientas/recorrido.html')}
+  <div class="cab" style="margin-top:clamp(60px,8vw,110px)"><div><h2 style="margin-top:0">Las fotos</h2><p class="lead">Mis años en lo público: escuchando, en la calle, con mapas sobre la mesa y en los municipios.</p></div><div class="nav2">${AR('data-mv="gal,-1" aria-label="Anteriores"')}${AR('data-mv="gal,1" aria-label="Siguientes"')}</div></div>
   <div class="tabs des" id="galBar" role="group" aria-label="Filtrar fotos" style="margin-bottom:24px"></div>
   <div class="fila gl" id="gal" tabindex="0" aria-label="Fotos"></div>
-  <dialog id="lb"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="lb-n"><div class="nav2">${AR('id="lbP" aria-label="Foto anterior"')}${AR('id="lbS" aria-label="Foto siguiente"')}</div><form method="dialog"><button class="btn b2">Cerrar</button></form></div></dialog>`}));mapa.push(['/recorrido/','2026-12-28']);
+  <dialog id="lb"><img id="lbImg" alt=""><p id="lbTxt"></p><div class="lb-n"><div class="nav2">${AR('id="lbP" aria-label="Foto anterior"')}${AR('id="lbS" aria-label="Foto siguiente"')}</div><form method="dialog"><button class="btn b2">Cerrar</button></form></div></dialog>`}));mapa.push(['/recorrido/','2026-12-29']);
 
 /* Qué páginas existen, para que la portada solo enlace las que ya están */
 const temas=fs.readdirSync(path.join(R,'temas')).filter(d=>hayPag('temas/'+d));
@@ -90,7 +101,7 @@ pon('js/paginas-datos.js',`/* Lo escribe herramientas/generar.mjs */\nconst HAY=
 const mete=(id,html)=>{const a=ini.search(new RegExp(`<(div|p|h3)[^>]*id="${id}"`)),ab=ini.indexOf('>',a)+1,tag=ini.slice(a+1).match(/^\w+/)[0];if(a<0)throw Error('falta '+id);
  const M=`<!--g-->`,F=`<!--/g-->`;let fin=ini.startsWith(M,ab)?ini.indexOf(F,ab)+F.length:ab;if(!ini.startsWith(`</${tag}>`,fin))throw Error('contenido inesperado en '+id);ini=ini.slice(0,ab)+M+html+F+ini.slice(fin)};
 mete('nots',P.noticias(NOT.slice(0,3)));mete('pilFecha',e(PIL[0].dia));mete('pilTit',e(PIL[0].tit));mete('pilCards',P.pildora(PIL[0],true));
-mete('fichas',FICHAS.map(f=>P.ficha(f,temas)).join(''));mete('car',VIDS.slice(0,6).map(v=>P.video(v,IMG)).join(''));
+mete('fichas',FICHAS.slice(0,4).map(f=>P.ficha(f,temas)).join(''));mete('car',P.inicioVideos(VIDS,IMG,CARR));
 mete('crs',`<ul class="otras">${CARR.map(c=>`<li><a href="/carruseles/${c.id}/"><small>${e(c.fecha)}</small>${e(c.titulo)}</a></li>`).join('')}</ul>`);
 pon('index.html',ini);
 

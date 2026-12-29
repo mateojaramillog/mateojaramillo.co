@@ -14,29 +14,21 @@ pestanas($('#hoyBar'),['Todas','Medellín','Antioquia'],(i,t)=>{zN=t;todasN=fals
 const pildora=i=>{const p=PIL[i],e=$('#pilEnl'),hay=HAY.pil.includes(p.id);$('#pilFecha').textContent=p.dia;$('#pilTit').textContent=p.tit;$('#pilCards').innerHTML=PINTAR.pildora(p,hay);e.hidden=!hay;e.href=`/pildora/${p.id}/`;mirar()};
 pestanas($('#pilBar'),PIL.map(p=>p.id===new Date().toLocaleDateString('sv-SE',{timeZone:'America/Bogota'})?'Hoy':p.dia.replace(/^\S+ /,'').replace(/ de \d{4}$/,'')),i=>pildora(i));pildora(0);
 
-/* Temas */
-const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');let tSel='Todos';
-const fichas=()=>{const q=norm($('#tBus').value.trim());$('#fichas').innerHTML=FICHAS.filter(f=>(tSel==='Todos'||f.tema===tSel)&&(!q||norm(JSON.stringify(f)).includes(q))).map(f=>PINTAR.ficha(f,HAY.temas)).join('')||'<p class="lead" style="padding:30px 0">No hay temas con esa palabra todavía. Probá con otra o contanos qué tema querés que investiguemos.</p>'};
-pestanas($('#tBar'),['Todos',...new Set(FICHAS.map(f=>f.tema))],(i,t)=>{tSel=t;fichas()});$('#tBus').addEventListener('input',fichas);fichas();
+/* Temas: cuatro en la portada; el buscador y los demás están en /temas/ */
+$('#fichas').innerHTML=FICHAS.slice(0,4).map(f=>PINTAR.ficha(f,HAY.temas)).join('');$('#temMas').textContent=`Ver los ${FICHAS.length} temas`;
 
 /* Videos: las portadas giran un poco al pasar */
-$('#car').innerHTML=VIDS.slice(0,6).map(v=>PINTAR.video(v,IMG)).join('');$('#vidMas').textContent=`Ver los ${VIDS.length} videos`;
+$('#car').innerHTML=PINTAR.inicioVideos(VIDS,IMG,CARR);$('#vidMas').textContent=`Ver los ${VIDS.length} videos`;
 {const f=$('#car');let on=false;const gira=()=>{on=false;const m=innerWidth/2;[...f.children].forEach(v=>{const r=v.getBoundingClientRect();if(r.right<-300||r.left>innerWidth+300)return;v.style.setProperty('--g',(Math.max(-1,Math.min(1,(r.left+r.width/2-m)/m))*-24).toFixed(1))})};
  if(!QUIETO){f.addEventListener('scroll',()=>{if(!on){on=true;requestAnimationFrame(gira)}},{passive:true});addEventListener('resize',gira);gira();setTimeout(gira,400)}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-mv]');if(!b)return;const [id,d]=b.dataset.mv.split(',');const f=document.getElementById(id);f.scrollBy({left:d*f.clientWidth*.8,behavior:suave()})});
 
-/* Carruseles: uno grande a la vez y la lista de los demás. La dirección #c-<id> abre el que corresponde. */
+/* Carrusel grande: solo aparece cuando se llega por la dirección #c-<id>, que es a donde llevan las direcciones cortas. */
 const lam=(c,i)=>`carruseles/${c.id}/${String(i).padStart(2,'0')}.${c.ext||'png'}`;
-let act=0,todos=false;const CORTA=3;
+let act=-1;
 const FLE=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d>0?'M4 12h15M13 5l7 7-7 7':'M20 12H5M11 5l-7 7 7 7'}"/></svg>`;
-const carrusel=k=>{act=k;const c=CARR[k];
- $('#crs').innerHTML=`<article class="cr" id="c-${esc(c.id)}"><div><time>${esc(c.fecha)}</time><h3 class="dis t-m">${esc(c.titulo)}</h3><p class="lead">${esc(c.resumen)}</p><div class="ac"><a class="btn" href="carruseles/${esc(c.id)}/carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn b2" href="https://www.instagram.com/mateojaramillo.co/reel/${esc(c.video)}/" target="_blank" rel="noopener">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details><div class="nav2 mv"><button class="ar" data-mv="lams,-1" aria-label="Láminas anteriores">${FLE(-1)}</button><button class="ar" data-mv="lams,1" aria-label="Láminas siguientes">${FLE(1)}</button></div></div><div class="fila" id="lams" tabindex="0" aria-label="Láminas del carrusel">${Array.from({length:c.n},(_,i)=>`<figure class="la"><img src="${esc(lam(c,i+1))}" alt="Lámina ${i+1} de ${c.n}: ${esc(c.titulo)}" width="1080" height="1350"${i>1?' loading="lazy"':''}><a href="${esc(lam(c,i+1))}" download="${esc(c.id)}-${String(i+1).padStart(2,'0')}.${c.ext||'png'}">Descargar lámina ${i+1}</a></figure>`).join('')}</div></article>`;lista()};
-const lista=()=>{const L=CARR.map((c,k)=>[c,k]).filter(x=>todos||x[1]<=CORTA);
- $('#crl').innerHTML=L.map(([c,k])=>`<button data-k="${k}"${k===act?' aria-current="true"':''}><img src="${esc(lam(c,1))}" alt="" width="72" height="90" loading="lazy"><b>${esc(c.titulo)}</b><span>${esc(c.fecha)}</span></button>`).join('');
- const r=CARR.length-1-CORTA;$('#crMas').hidden=todos||r<1;$('#crMas').textContent=`Ver los ${r} carruseles anteriores`};
-$('#crl').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=CARR[+b.dataset.k];carrusel(+b.dataset.k);try{history.replaceState(null,'','#c-'+c.id)}catch(err){}$('.cr').scrollIntoView({block:'start',behavior:suave()})});
-$('#crMas').onclick=()=>{todos=true;lista()};
-carrusel(0);
+const carrusel=k=>{act=k;const c=CARR[k];$('#visor').hidden=false;
+ $('#crs').innerHTML=`<article class="cr" id="c-${esc(c.id)}"><div><time>${esc(c.fecha)}</time><h3 class="dis t-m">${esc(c.titulo)}</h3><p class="lead">${esc(c.resumen)}</p><div class="ac"><a class="btn" href="carruseles/${esc(c.id)}/carrusel.pdf" download="${esc(c.id)}.pdf">Descargar todo (PDF)</a>${c.video?`<a class="btn b2" href="https://www.instagram.com/mateojaramillo.co/reel/${esc(c.video)}/" target="_blank" rel="noopener">Ver el video</a>`:''}</div><details><summary>Fuentes</summary><ul>${c.fuentes.map(x=>`<li>${x.u?`<a href="${esc(x.u)}" target="_blank" rel="noopener">${esc(x.t)}</a>`:esc(x.t)}</li>`).join('')}</ul></details><div class="nav2 mv"><button class="ar" data-mv="lams,-1" aria-label="Láminas anteriores">${FLE(-1)}</button><button class="ar" data-mv="lams,1" aria-label="Láminas siguientes">${FLE(1)}</button></div></div><div class="fila" id="lams" tabindex="0" aria-label="Láminas del carrusel">${Array.from({length:c.n},(_,i)=>`<figure class="la"><img src="${esc(lam(c,i+1))}" alt="Lámina ${i+1} de ${c.n}: ${esc(c.titulo)}" width="1080" height="1350"${i>1?' loading="lazy"':''}><a href="${esc(lam(c,i+1))}" download="${esc(c.id)}-${String(i+1).padStart(2,'0')}.${c.ext||'png'}">Descargar lámina ${i+1}</a></figure>`).join('')}</div></article>`};
 const enlace=()=>{const h=decodeURIComponent(location.hash||'');if(h.indexOf('#c-')!==0)return;const k=CARR.findIndex(c=>'#c-'+c.id===h);if(k<0)return;if(k!==act||!$('.cr'))carrusel(k);const el=$('.cr'),va=()=>el.scrollIntoView({block:'start'});setTimeout(va,60);if(document.readyState!=='complete')addEventListener('load',va,{once:true})};
 addEventListener('hashchange',enlace);enlace();
 
@@ -57,14 +49,16 @@ document.addEventListener('click',e=>{if(e.target.closest('[data-dlg]')){const d
 const abreCarta=()=>{$('#cartaMas').open=true};
 $$('a[href="#carta"]').forEach(a=>a.addEventListener('click',abreCarta));if(location.hash==='#carta')abreCarta();
 
-/* La ciudad: cuadros de una sola toma en 3D que avanzan al bajar. Solo se descargan si la portada está a la vista; en celular, la mitad de los cuadros y casi todos cuando ya se empezó a bajar. */
+/* La ciudad: cuadros de una sola toma en 3D que avanzan al bajar. Solo se descargan si la portada está a la vista; se baja uno de cada dos cuadros en computador y uno de cada tres en celular, y casi todos cuando ya se empezó a bajar. */
 {const cv=$('#cv'),cx=cv.getContext('2d'),N=60,ini=$('.ini');
  const red=navigator.connection||{},poca=!!red.saveData||/2g|3g/.test(red.effectiveType||'');
  const vert=()=>innerHeight>innerWidth*1.05;let carp=vert()?'p':'h',F=[],p=0,ult=-1,viva=false,bajo=false,turno=0;
- const lotes=()=>{const s=poca?4:carp==='p'?2:1,T=[...Array(N).keys()].filter(i=>i%s===0||i===N-1),V=new Set();return[s*8,s*4,s*2,s].map(k=>T.filter(i=>!V.has(i)&&(i%k===0||i===N-1)&&V.add(i)))};
+ const lotes=()=>{const s=poca?4:carp==='p'?3:2,T=[...Array(N).keys()].filter(i=>i%s===0||i===N-1),V=new Set();return[s*8,s*4,s*2,s].map(k=>T.filter(i=>!V.has(i)&&(i%k===0||i===N-1)&&V.add(i)))};
  const trae=(c,i,t)=>new Promise(ok=>{const im=new Image();im.onload=async()=>{try{await im.decode()}catch(e){}if(t===turno){F[i]=im;dib(true)}ok()};im.onerror=ok;im.src=`img/ciudad/${c}/${String(i+1).padStart(2,'0')}.webp`});
  const carga=async()=>{const t=++turno,c=carp;F=[];if(QUIETO)return;const L=lotes();for(let k=0;k<L.length;k++){if(k>1&&!bajo&&(carp==='p'||poca))await new Promise(ok=>{const v=()=>{if(bajo||scrollY>20){removeEventListener('scroll',v);ok()}};addEventListener('scroll',v,{passive:true})});if(t!==turno)return;const cola=L[k].slice();await Promise.all([0,1,2,3,4,5].map(async()=>{while(cola.length&&t===turno)await trae(c,cola.shift(),t)}))}};
- const pon=(im,a)=>{const W=cv.width,H=cv.height,s=Math.max(W/im.naturalWidth,H/im.naturalHeight),w=im.naturalWidth*s,h=im.naturalHeight*s;cx.globalAlpha=a;cx.drawImage(im,(W-w)/2,H-h,w,h)};
+ /* en computador la ciudad arranca más abajo para que MEDELLÍN se lea completa, y vuelve a su sitio al bajar */
+ const baja=()=>carp==='h'?.17*Math.max(0,1-p*2.6):0;
+ const pon=(im,a)=>{const W=cv.width,H=cv.height,s=Math.max(W/im.naturalWidth,H/im.naturalHeight),w=im.naturalWidth*s,h=im.naturalHeight*s;cx.globalAlpha=a;cx.drawImage(im,(W-w)/2,H-h+baja()*H,w,h)};
  const dib=f=>{const x=p*(N-1);if(!f&&Math.abs(x-ult)<.01)return;let a=Math.floor(x),b=a+1;while(a>=0&&!F[a])a--;while(b<N&&!F[b])b++;if(a<0&&b>=N)return;ult=x;ini.classList.add('fuera');cx.clearRect(0,0,cv.width,cv.height);
   const r=(x-a)/(b-a);if(a<0||b>=N||b-a>4){pon(a<0||(b<N&&r>.5)?F[b]:F[a],1);return}pon(F[a],1);if(r>.02)pon(F[b],r)};
  const talla=()=>{const d=Math.min(devicePixelRatio||1,1.75),b=cv.getBoundingClientRect(),w=Math.round(b.width*d),h=Math.round(b.height*d);if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}const c=vert()?'p':'h';if(c!==carp){carp=c;ini.classList.remove('fuera');if(viva)carga()}dib(true)};

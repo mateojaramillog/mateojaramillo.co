@@ -17,7 +17,7 @@ a{color:var(--act)}button{font:inherit;color:inherit;cursor:pointer}
 .dis{font-family:var(--dis);font-weight:900;text-transform:uppercase;line-height:.9;letter-spacing:-.005em;text-wrap:balance}
 .t-l{font-size:clamp(46px,7.2vw,104px)}.t-m{font-size:clamp(30px,3.6vw,50px);line-height:.95}
 .lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--t2);max-width:58ch}
-.fu{font-size:15px;line-height:1.4;color:var(--t3)}.fu a{color:inherit;text-underline-offset:3px}
+.fu{font-size:16px;line-height:1.4;color:var(--t3)}.fu a{color:inherit;text-underline-offset:3px}
 .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:6px;border:0;font:700 17px/1 var(--tx);text-decoration:none;background:var(--ac);color:var(--sac);transition:transform .25s var(--ease)}
 .btn{white-space:nowrap}.btn:active{transform:scale(.97)}
@@ -48,3 +48,7 @@ a{color:var(--act)}button{font:inherit;color:inherit;cursor:pointer}
 dialog{border:0;border-radius:0;background:var(--sup);color:var(--texto);padding:clamp(22px,3vw,40px);max-width:min(94vw,720px);max-height:86dvh;overflow:auto}dialog::backdrop{background:#0A1422}
 dialog h3{font:900 32px/1 var(--dis);text-transform:uppercase;margin-bottom:14px}dialog h4{font:700 18px var(--tx);margin:22px 0 6px}dialog p,dialog li{font-size:16px;color:var(--texto2)}dialog p+p{margin-top:10px}dialog a{color:var(--lima)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* zona de toque de al menos 44 px en los enlaces sueltos */
+.pie .fu{align-items:center}.pie .fu a,.pie .fu .lnk{display:inline-flex;align-items:center;min-height:44px;min-width:44px}
+.fu{line-height:1.6}.fu a{padding-block:9px}
