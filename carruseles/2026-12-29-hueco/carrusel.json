@@ -1,0 +1,114 @@
+{
+  "id": "2026-12-29-hueco",
+  "fecha": "29 de diciembre de 2026",
+  "titulo": "El Hueco pierde gente",
+  "resumen": "Cuántas visitas al día perdió El Hueco en diez años, cuántos empleos salen de ahí, qué tan barato sale frente a Temu, qué cambia con el IVA desde enero y cuántos créditos recibió el comercio del Centro.",
+  "video": "Dhf-mvGhPOz",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "El Hueco, Centro de Medellín",
+      "titulo": [
+        "300.000",
+        "visitas menos",
+        "cada día"
+      ],
+      "bajo": "que hace diez años, según el cálculo de los mismos comerciantes. Es cerca de una de cada cinco.",
+      "f": "Somos El Hueco, vía El Colombiano (dic. 2026)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que hay en juego",
+      "titulo": "De ahí vive mucha gente",
+      "items": [
+        {
+          "num": "70.000",
+          "txt": "empleos directos salen de El Hueco en una temporada normal, y unos 300.000 indirectos. En fin de año pueden duplicarse o triplicarse.",
+          "f": "Gremio de comerciantes, vía El Colombiano (dic. 2026)"
+        },
+        {
+          "num": "17.000",
+          "txt": "negocios, entre locales y bodegas, funcionan en El Hueco.",
+          "f": "Somos El Hueco, vía El Colombiano (dic. 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Mismo producto, en miles de pesos",
+      "titulo": "El Centro contra Temu",
+      "filas": [
+        [
+          "Freidora de aire, en el Centro",
+          "260",
+          true
+        ],
+        [
+          "Freidora de aire, en Temu",
+          "394,8",
+          false
+        ],
+        [
+          "Sombrilla, en el Centro",
+          "30",
+          true
+        ],
+        [
+          "Sombrilla, en Temu",
+          "70,6",
+          false
+        ]
+      ],
+      "nota": "La freidora costaba $260.000 en el Centro y $394.847 en Temu. El Colombiano comparó 15 productos y los 15 salieron más baratos en bodegas del Centro, entre 15,9 % y 73,5 %; el precio de la sombrilla en Temu era de promoción.",
+      "f": "El Colombiano, 20 de diciembre de 2026"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Desde el 1 de enero de 2027",
+      "titulo": "Lo de afuera paga IVA",
+      "items": [
+        {
+          "num": "19 %",
+          "txt": "de IVA empiezan a pagar las compras por internet que llegan de afuera por hasta 200 dólares, las cuales antes no lo pagaban. Así lo dejó la Ley de Rescate Fiscal.",
+          "f": "El Heraldo, 22 de diciembre de 2026"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que ya hizo la Alcaldía",
+      "titulo": "Créditos para el Centro",
+      "items": [
+        {
+          "num": "28.350",
+          "txt": "créditos del Banco Distrital recibieron comerciantes y emprendedores del Centro entre 2024 y mayo de 2026. Eso se reconoce.",
+          "f": "Alcaldía de Medellín, 16 de junio de 2026"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que, además del crédito, la Alcaldía les ayude a los negocios del Centro a vender por internet: fotos, catálogo y envíos.",
+        "Que se mida cada año cuánta gente llega al Centro, para no depender solo del cálculo del gremio."
+      ],
+      "pregunta": "¿Vos hace cuánto no vas a El Hueco, y por qué? Mandáselo a quien tiene un negocio en el Centro."
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "El Colombiano, 20 de diciembre de 2026: bodegas del Centro le compiten a Temu con precios hasta 73 % más baratos (15 productos, 300.000 visitas menos al día, 70.000 empleos directos y 17.000 negocios, con cifras de Somos El Hueco)",
+      "u": "https://www.elcolombiano.com/negocios/bodegas-centro-medellin-compiten-con-temu-DJ45085644"
+    },
+    {
+      "t": "El Heraldo, 22 de diciembre de 2026: IVA del 19 % para compras de hasta 200 dólares desde el 1 de enero de 2027",
+      "u": "https://www.elheraldo.co/colombia/2026/12/22/cuanto-costara-comprar-en-shein-y-temu-en-2027-con-el-nuevo-iva-del-19-esto-se-sabe/"
+    },
+    {
+      "t": "Alcaldía de Medellín, 16 de junio de 2026: comerciantes y emprendedores del Centro impulsan sus negocios con créditos del Banco Distrital (28.350 créditos entre 2024 y mayo de 2026)",
+      "u": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/comerciantes-y-emprendedores-del-centro-de-medellin-impulsan-sus-negocios-con-creditos-del-banco-distrital/"
+    }
+  ]
+}
