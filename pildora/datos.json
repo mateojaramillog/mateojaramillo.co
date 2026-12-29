@@ -525,5 +525,70 @@
     ]
    }
   ]
+ },
+ "2026-12-29": {
+  "id": "2026-12-29",
+  "dia": "Martes 29 de diciembre de 2026",
+  "tit": "Con corte al 28 de diciembre, Medellín lleva 247 homicidios y 326 personas muertas en las vías: por primera vez la vía mata más que el homicidio, y pasa porque el homicidio bajó mientras la cifra de las vías se quedó casi quieta",
+  "cards": [
+   {
+    "tipo": "num",
+    "col": "n",
+    "k": "Medellín, personas muertas en siniestros viales en 2026, con corte al 28 de diciembre",
+    "num": "326",
+    "bajo": "personas muertas en las vías; 181 de ellas iban en moto",
+    "txt": "Las de moto son el 55,5 % (división propia) y es la cifra de motociclistas más alta registrada en la ciudad. Son personas muertas, no siniestros ni heridos, y el año todavía no cierra. Se mide así.",
+    "f": [
+     {
+      "t": "Infobae, con cifras del Sisc y del Observatorio de Movilidad de Medellín (29 de diciembre de 2026)",
+      "u": "https://www.infobae.com/colombia/2026/12/29/medellin-registra-menos-de-300-homicidios-por-primera-vez-en-50-anos-mientras-las-muertes-viales-superan-esa-cifra/"
+     },
+     {
+      "t": "Minuto30, con cifras del Sisc y del Observatorio de Movilidad de Medellín (29 de diciembre de 2026)",
+      "u": "https://www.minuto30.com/medellin-menos-de-300-homicidios-2026-muertes-viales/2466875/"
+     }
+    ]
+   },
+   {
+    "tipo": "cmp",
+    "col": "v",
+    "k": "Medellín, personas muertas en las vías",
+    "filas": [
+     [
+      "2024",
+      314
+     ],
+     [
+      "2026, con corte al 28 de diciembre",
+      326
+     ]
+    ],
+    "bajo": "personas muertas en siniestros viales",
+    "txt": "La ciudad subió 3,8 % entre 2024 y 2026 (cuenta propia), mientras el país subió 21,5 % entre enero y octubre frente a 2025. La tasa de Medellín queda cerca de 12,9 por cada 100.000 habitantes con la proyección del DANE, por debajo de las 16 de Colombia en 2024. Se compara así.",
+    "f": [
+     {
+      "t": "Infobae, con cifras del Sisc y del Observatorio de Movilidad de Medellín (29 de diciembre de 2026)",
+      "u": "https://www.infobae.com/colombia/2026/12/29/medellin-registra-menos-de-300-homicidios-por-primera-vez-en-50-anos-mientras-las-muertes-viales-superan-esa-cifra/"
+     },
+     {
+      "t": "El Nuevo Siglo, con el consolidado 2024 de la Agencia Nacional de Seguridad Vial (16 de noviembre de 2026)",
+      "u": "https://www.elnuevosiglo.com.co/nacion/colombia-tiene-el-tercer-indice-de-mortalidad-vial-en-sudamerica"
+     }
+    ]
+   },
+   {
+    "tipo": "cita",
+    "col": "a",
+    "k": "Lo que les digo hoy",
+    "cita": "En Medellín ya mueren más personas en las vías que asesinadas, y eso pasa porque el homicidio bajó, mientras la cifra de las vías se quedó donde estaba.",
+    "txt": "Los 247 homicidios son la cifra más baja desde 1976 y eso se reconoce primero. Necesitamos que la vía se trate como se trató el homicidio, con metas públicas por comuna y un responsable con nombre. Se cuida así.",
+    "f": [
+     {
+      "t": "Infobae, con cifras del Sisc y del Observatorio de Movilidad de Medellín (29 de diciembre de 2026)",
+      "u": "https://www.infobae.com/colombia/2026/12/29/medellin-registra-menos-de-300-homicidios-por-primera-vez-en-50-anos-mientras-las-muertes-viales-superan-esa-cifra/"
+     }
+    ]
+   }
+  ]
  }
 }
