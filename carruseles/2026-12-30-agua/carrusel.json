@@ -1,0 +1,149 @@
+{
+  "id": "2026-12-30-agua",
+  "fecha": "30 de diciembre de 2026",
+  "titulo": "El recargo del agua y la cuenta promedio",
+  "resumen": "Cuánta agua gasta una cuenta residencial de Medellín, desde dónde cobra EPM el recargo de enero, cuánto le piden ahorrar a cada casa y qué tan lejos quedó el ahorro de la meta.",
+  "video": "DhikicVMu6V",
+  "color": "blanco",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Agua en Medellín",
+      "titulo": [
+        "10,49",
+        "metros cúbicos",
+        "al mes"
+      ],
+      "bajo": "consume una cuenta residencial promedio de Medellín. Desde enero, EPM cobra recargo a partir de 14.",
+      "f": "Superservicios, julio a diciembre de 2025"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Desde las facturas de enero de 2027",
+      "titulo": "El recargo por pasarse",
+      "items": [
+        {
+          "num": "14 m³",
+          "txt": "al mes es la meta para cada cuenta residencial en Medellín y el Valle de Aburrá; en Rionegro y El Retiro es 13.",
+          "f": "El Colombiano, diciembre de 2026"
+        },
+        {
+          "num": "20 a 100 %",
+          "txt": "más paga cada metro cúbico por encima de la meta: 20 % en estrato 1 y 100 % en estratos 5 y 6. Las familias de más de cuatro personas pueden pedir una meta propia.",
+          "f": "MiOriente, diciembre de 2026"
+        }
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Litros al día por cuenta residencial",
+      "titulo": "Lo que piden y lo que cobran",
+      "filas": [
+        [
+          "Hasta donde piden bajar (Piedras Blancas)",
+          "253",
+          false
+        ],
+        [
+          "Lo que gasta la cuenta promedio",
+          "345",
+          true
+        ],
+        [
+          "Desde donde empieza el recargo",
+          "460",
+          false
+        ]
+      ],
+      "nota": "Cálculo propio con un mes de 30,4 días: 10,49 m³ son cerca de 345 litros diarios y 14 m³, unos 460. La meta de ahorro para quien se surte de Piedras Blancas es de 92 litros al día. Es por cuenta de acueducto, no por persona.",
+      "f": "Superservicios, EPM vía Minuto30"
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Litros ahorrados por familia el 29 de diciembre",
+      "titulo": "Lejos de la meta",
+      "filas": [
+        [
+          "Piedras Blancas, ahorro",
+          "5",
+          true
+        ],
+        [
+          "Piedras Blancas, meta",
+          "92",
+          false
+        ],
+        [
+          "La Fe, ahorro",
+          "24",
+          true
+        ],
+        [
+          "La Fe, meta",
+          "70",
+          false
+        ],
+        [
+          "Riogrande II, ahorro",
+          "1",
+          true
+        ],
+        [
+          "Riogrande II, meta",
+          "70",
+          false
+        ]
+      ],
+      "nota": "Los tres sistemas que surten al Valle de Aburrá quedaron por debajo de su meta diaria.",
+      "f": "EPM, vía Minuto30 (30 de diciembre de 2026)"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Por qué hay que ahorrar igual",
+      "titulo": "La escasez es real",
+      "items": [
+        {
+          "num": "47 %",
+          "txt": "de lo esperado fue el aporte de ríos y quebradas en los últimos nueve meses de 2026, según el gerente de EPM. La empresa advirtió racionamiento para el primer trimestre de 2027.",
+          "f": "Infobae, 28 de diciembre de 2026"
+        },
+        {
+          "num": "10,75 m³",
+          "txt": "al mes fue el promedio por cuenta residencial en Colombia en el mismo semestre; Medellín quedó apenas por debajo.",
+          "f": "Superservicios, julio a diciembre de 2025"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que EPM publique cuántas cuentas pasan de 14 metros cúbicos, por estrato y por comuna, antes de cobrar el recargo.",
+        "Que la tubería nueva para el nororiente esté lista en febrero y que los cortes, si llegan, se avisen con días de anticipación, barrio por barrio."
+      ],
+      "pregunta": "¿En tu casa quién se demora más en la ducha? Mandáselo a quien paga la factura del agua."
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "Superintendencia de Servicios Públicos Domiciliarios, boletín de seguimiento al consumo de agua potable, segundo semestre de 2025 (10,49 m³ en Medellín y 10,75 m³ en Colombia por suscriptor residencial)",
+      "u": "https://www.superservicios.gov.co/sites/default/files/inline-files/Boletin-seguimiento-comportamiento-consumos-acueducto-II-semestre-2025.pdf"
+    },
+    {
+      "t": "El Colombiano: cobro adicional de EPM por exceso de consumo desde las facturas de enero de 2027",
+      "u": "https://www.elcolombiano.com/medellin/si-no-ahorra-de-agua-pagara-mas-cobro-por-exceso-en-medellin-MO44792916"
+    },
+    {
+      "t": "MiOriente: topes de consumo, porcentajes por estrato y excepciones del cobro adicional",
+      "u": "https://mioriente.com/medellin/topes-consumo-agua-rionegro-medellin/"
+    },
+    {
+      "t": "Minuto30, 30 de diciembre de 2026: el ahorro de agua del 29 de diciembre quedó lejos de las metas de EPM",
+      "u": "https://www.minuto30.com/epm-ahorro-agua-29-diciembre-metas-medellin/2467089/"
+    },
+    {
+      "t": "Infobae, 28 de diciembre de 2026: EPM advierte racionamiento a comienzos de 2027 en Medellín, el Valle de Aburrá y Rionegro",
+      "u": "https://www.infobae.com/colombia/2026/12/28/racionamiento-a-comienzos-del-2027-en-medellin-el-valle-de-aburra-y-rionegro-esta-es-la-advertencia-que-hizo-epm/"
+    }
+  ]
+}

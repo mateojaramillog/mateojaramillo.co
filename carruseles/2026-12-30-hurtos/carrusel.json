@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-30-hurtos",
+  "fecha": "30 de diciembre de 2026",
+  "titulo": "Te roban distinto: así cambió el robo en 2026",
+  "resumen": "Cuántas denuncias de hurto hubo en Medellín hasta el 11 de diciembre, qué modalidades subieron y bajaron, en qué comunas pesa la escopolamina y cuántos celulares se recuperaron.",
+  "video": "DhjUO4VJC1Q",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Hurto a personas en Medellín, 2026",
+      "titulo": [
+        "Un robo",
+        "cada 23",
+        "minutos"
+      ],
+      "bajo": "22.003 denuncias entre el 1 de enero y el 11 de diciembre: una cada 22,6 minutos (cuenta propia).",
+      "f": "Alcaldía de Medellín, balance de la semana 50"
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Denuncias hasta el 11 de diciembre",
+      "titulo": "Lo que subió",
+      "filas": [
+        [
+          "Raponazo, 2025",
+          "2.115",
+          false
+        ],
+        [
+          "Raponazo, 2026",
+          "2.972",
+          true
+        ],
+        [
+          "Escopolamina, 2025",
+          "451",
+          false
+        ],
+        [
+          "Escopolamina, 2026",
+          "708",
+          true
+        ]
+      ],
+      "nota": "El raponazo subió 41 % y el robo con escopolamina, 57 %.",
+      "f": "Alcaldía de Medellín, balance de la semana 50 de 2026"
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Denuncias hasta el 11 de diciembre",
+      "titulo": "Lo que bajó",
+      "filas": [
+        [
+          "Atraco, 2025",
+          "8.037",
+          false
+        ],
+        [
+          "Atraco, 2026",
+          "6.591",
+          true
+        ],
+        [
+          "Con arma de fuego, 2025",
+          "3.192",
+          false
+        ],
+        [
+          "Con arma de fuego, 2026",
+          "2.303",
+          true
+        ]
+      ],
+      "nota": "El atraco bajó 18 % y el robo con arma de fuego, 28 %. En total hubo 6 % menos denuncias: 22.003 frente a 23.502.",
+      "f": "Alcaldía de Medellín, balance de la semana 50 de 2026"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Robos con escopolamina en 2026, a comienzos de agosto",
+      "titulo": "Donde está la rumba",
+      "items": [
+        {
+          "num": "108",
+          "txt": "casos en El Poblado (comuna 14).",
+          "f": "Sisc, vía Infobae (8 de agosto de 2026)"
+        },
+        {
+          "num": "106",
+          "txt": "casos en Laureles-Estadio (comuna 11).",
+          "f": "Sisc, vía Infobae (8 de agosto de 2026)"
+        },
+        {
+          "num": "80",
+          "txt": "casos en La Candelaria (comuna 10).",
+          "f": "Sisc, vía Infobae (8 de agosto de 2026)"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "La respuesta, hasta el 11 de diciembre",
+      "titulo": "Menos recuperados",
+      "items": [
+        {
+          "num": "486",
+          "txt": "celulares recuperados en 2026, frente a 1.225 en el mismo corte de 2025: 60 % menos.",
+          "f": "Alcaldía de Medellín, balance de la semana 50"
+        },
+        {
+          "num": "1.015",
+          "txt": "capturas por hurto a personas, frente a 1.171 en 2025: 13 % menos.",
+          "f": "Alcaldía de Medellín, balance de la semana 50"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Más control en paraderos, estaciones y zonas de rumba, donde más crecieron el raponazo y la escopolamina.",
+        "Que se persiga al que compra celulares robados, porque sin comprador no hay negocio."
+      ],
+      "pregunta": "¿A vos o a alguien de tu casa lo robaron este año? Mandáselo a quien va a salir de rumba el 31."
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "Alcaldía de Medellín, balance delictivo y operativo de la semana 50 de 2026 (corte 11 de diciembre): denuncias por modalidad, capturas y celulares recuperados",
+      "u": "https://www.medellin.gov.co/es/wp-content/uploads/2026/12/Balance-delictivo-y-operativo-semana-50-2026.pdf"
+    },
+    {
+      "t": "Infobae, 8 de agosto de 2026: comunas de Medellín donde más roban con escopolamina, con datos del Sisc",
+      "u": "https://www.infobae.com/colombia/2026/08/08/estas-son-las-comunas-de-medellin-donde-mas-roban-usando-escopolamina-el-poblado-encabeza-la-lista/"
+    }
+  ]
+}
