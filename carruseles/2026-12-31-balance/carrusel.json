@@ -1,0 +1,138 @@
+{
+  "id": "2026-12-31-balance",
+  "fecha": "31 de diciembre de 2026",
+  "titulo": "2026 en cifras: la nota la ponés vos",
+  "resumen": "Lo que mejoró y lo que empeoró en Medellín en 2026: pobreza, homicidios, desempleo, precios, extorsión y niños, con el dato más reciente de cada uno.",
+  "video": "DhngBNvpwqi",
+  "color": "noche",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Medellín, balance de 2026",
+      "titulo": [
+        "¿Fue un",
+        "buen año?"
+      ],
+      "bajo": "Seis cifras del año, con lo bueno y lo malo. La nota de 1 a 10 la ponés vos.",
+      "f": "DANE, Sisc y Alcaldía de Medellín"
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Pobreza monetaria, de cada 100 personas",
+      "titulo": "Menos pobreza",
+      "filas": [
+        [
+          "Medellín y su área, 2024",
+          "22,1",
+          false
+        ],
+        [
+          "Medellín y su área, 2025",
+          "16,7",
+          true
+        ],
+        [
+          "Antioquia, 2025",
+          "19,2",
+          false
+        ],
+        [
+          "Colombia, 2025",
+          "28,0",
+          false
+        ]
+      ],
+      "nota": "En el país bajó de 31,8 en 2024 a 28,0 en 2025.",
+      "f": "DANE, pobreza monetaria 2025, y El Tiempo"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Homicidios en Medellín",
+      "titulo": "Menos muertes",
+      "items": [
+        {
+          "num": "249",
+          "txt": "homicidios al 30 de diciembre de 2026; en todo 2025 fueron 328.",
+          "f": "Sisc, vía Blu Radio"
+        },
+        {
+          "num": "271",
+          "txt": "homicidios hubo en 1976: para encontrar una cifra tan baja como la de 2026 hay que irse 50 años atrás.",
+          "f": "Sisc, vía Blu Radio"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Trabajo y precios",
+      "titulo": "El bolsillo",
+      "items": [
+        {
+          "num": "7,4 %",
+          "txt": "de desempleo en Medellín en el trimestre de agosto a octubre de 2026.",
+          "f": "DANE, vía El Colombiano"
+        },
+        {
+          "num": "7,17 %",
+          "txt": "subieron los precios en Medellín en un año, a noviembre; en el país, 6,62 %.",
+          "f": "DANE, vía ABC Economía"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Lo que empeoró",
+      "titulo": "Lo que pesa",
+      "items": [
+        {
+          "num": "997",
+          "txt": "denuncias por extorsión hasta el 11 de diciembre, frente a 929 en el mismo corte de 2025: 7 % más.",
+          "f": "Alcaldía de Medellín, semana 50"
+        },
+        {
+          "num": "20.627",
+          "txt": "menores de 18 años menos en Medellín que en 2024: de 542.424 a 521.797.",
+          "f": "DANE, proyecciones de población"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que lo bueno también se sienta en el arriendo, en el mercado y en la tienda del barrio."
+      ],
+      "pregunta": "¿Qué nota le ponés a Medellín en 2026, de 1 a 10?"
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "DANE, pobreza monetaria 2025, presentación de resultados (junio de 2026): incidencia por ciudad y línea de pobreza por persona",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PM-2025.pdf"
+    },
+    {
+      "t": "El Tiempo, pobreza monetaria por departamentos con cifras del DANE (13 de agosto de 2026)",
+      "u": "https://www.eltiempo.com/economia/sectores/choco-el-departamento-en-el-que-el-65-3-de-sus-habitantes-viven-en-condicion-de-pobreza-monetaria-3578234"
+    },
+    {
+      "t": "Blu Radio, Medellín cerraría 2026 con menos de 300 homicidios, con datos del Sisc al 30 de diciembre",
+      "u": "https://www.bluradio.com/regiones/antioquia/medellin-acabara-el-2026-con-menos-de-300-homicidios-la-cifra-mas-baja-en-50-anos-rg10"
+    },
+    {
+      "t": "Alcaldía de Medellín, balance delictivo y operativo de la semana 50 de 2026 (corte 11 de diciembre): homicidios y extorsión",
+      "u": "https://www.medellin.gov.co/es/wp-content/uploads/2026/12/Balance-delictivo-y-operativo-semana-50-2026.pdf"
+    },
+    {
+      "t": "El Colombiano, desempleo de octubre de 2026 y de Medellín en el trimestre de agosto a octubre",
+      "u": "https://www.elcolombiano.com/negocios/desempleo-colombia-octubre-2026-MB44237685"
+    },
+    {
+      "t": "ABC Economía, inflación de Medellín a noviembre de 2026 con datos del DANE (9 de diciembre de 2026)",
+      "u": "https://abceconomia.co/2026/12/09/inflacion-medellin-noviembre-2026-ipc-dane/"
+    },
+    {
+      "t": "DANE, Proyecciones de Población 2018 a 2042, anexo municipal (cálculos propios)",
+      "u": "https://www.dane.gov.co/files/censo2018/proyecciones-de-poblacion/Municipal/PPED-AreaSexoEdadMun-2018-2042_VP.xlsx"
+    }
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "id": "2026-12-31-costo",
+  "fecha": "31 de diciembre de 2026",
+  "titulo": "¿Te alcanza para vivir en Medellín?",
+  "resumen": "Cuánto necesita una familia de cuatro para no ser pobre en Medellín según el DANE, cuánto queda el mínimo en 2027, cuánto subieron los precios acá frente al país y qué dice la ley sobre el aumento del arriendo.",
+  "video": "DhlpDKDBgEV",
+  "color": "lima",
+  "laminas": [
+    {
+      "tipo": "portada",
+      "antes": "Costo de vida en Medellín",
+      "titulo": [
+        "¿Te",
+        "alcanza",
+        "el mínimo?"
+      ],
+      "bajo": "Una familia de cuatro que vive de un salario mínimo queda debajo de la línea de pobreza del DANE.",
+      "f": "DANE, pobreza monetaria 2025"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Línea de pobreza monetaria, Medellín y su área, 2025",
+      "titulo": "La raya del DANE",
+      "items": [
+        {
+          "num": "$600.972",
+          "txt": "al mes por persona: por debajo de eso, el DANE cuenta a la persona como pobre en Medellín.",
+          "f": "DANE, pobreza monetaria 2025"
+        },
+        {
+          "num": "$2.403.888",
+          "txt": "al mes para una familia de cuatro (cuenta propia: cuatro veces la línea por persona).",
+          "f": "DANE, cálculo propio"
+        }
+      ]
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Familia de cuatro que vive de un mínimo, pesos al mes",
+      "titulo": "Lo que entra",
+      "items": [
+        {
+          "num": "$2.222.000",
+          "txt": "es el mínimo con auxilio de transporte desde enero de 2027 ($1.927.746 más $294.254), con un aumento de 10,1 % del salario.",
+          "f": "Portafolio, decretos del mínimo de 2027"
+        },
+        {
+          "num": "$181.888",
+          "txt": "siguen faltando al mes frente a la línea de pobreza de 2025 de una familia de cuatro en Medellín (cuenta propia).",
+          "f": "DANE y Portafolio, cálculo propio"
+        }
+      ]
+    },
+    {
+      "tipo": "comparacion",
+      "antes": "Inflación anual a noviembre de 2026",
+      "titulo": "Subió más acá",
+      "filas": [
+        [
+          "Armenia",
+          "7,83 %",
+          false
+        ],
+        [
+          "Santa Marta",
+          "7,48 %",
+          false
+        ],
+        [
+          "Medellín",
+          "7,17 %",
+          true
+        ],
+        [
+          "Colombia",
+          "6,62 %",
+          false
+        ]
+      ],
+      "nota": "Medellín quedó de quinta entre 23 ciudades; por encima también están Bucaramanga (7,28 %) y Pereira (7,26 %).",
+      "f": "DANE, vía ABC Economía"
+    },
+    {
+      "tipo": "cifras",
+      "antes": "Arriendo de vivienda urbana, lo que dice la ley",
+      "titulo": "Tu arriendo",
+      "items": [
+        {
+          "num": "12",
+          "txt": "meses tiene que cumplir tu contrato con el mismo precio para que te lo puedan subir; la fecha es la del contrato, no el 1 de enero.",
+          "f": "Ley 820 de 2003, artículo 20"
+        },
+        {
+          "num": "1 %",
+          "txt": "del valor comercial del inmueble es lo máximo que puede costar el arriendo de un mes.",
+          "f": "Ley 820 de 2003, artículo 18"
+        }
+      ]
+    },
+    {
+      "tipo": "cierre",
+      "titulo": "Lo que necesitamos",
+      "puntos": [
+        "Que antes del alza de enero publiquen la cuenta completa del pasaje: cuánto cuesta de verdad y cuánto pone la ciudad para bajarlo.",
+        "Una línea de orientación al arrendatario, con abogado, para enero."
+      ],
+      "pregunta": "¿Qué es lo que más te pesa cada mes: el arriendo, el mercado o los pasajes?"
+    }
+  ],
+  "fuentes": [
+    {
+      "t": "DANE, pobreza monetaria 2025, presentación de resultados (junio de 2026): incidencia por ciudad y línea de pobreza por persona",
+      "u": "https://www.dane.gov.co/files/operaciones/PM/pres-PM-2025.pdf"
+    },
+    {
+      "t": "Portafolio, salario mínimo y auxilio de transporte de 2027 (15 de diciembre de 2026)",
+      "u": "https://www.portafolio.co/economia/gobierno/salario-minimo-2027-quedo-en-2-222-000-con-auxilio-de-transporte-tras-aumento-de-10-508374"
+    },
+    {
+      "t": "ABC Economía, inflación de Medellín a noviembre de 2026 con datos del DANE (9 de diciembre de 2026)",
+      "u": "https://abceconomia.co/2026/12/09/inflacion-medellin-noviembre-2026-ipc-dane/"
+    },
+    {
+      "t": "Ley 820 de 2003, artículos 18 y 20, en el gestor normativo de la Función Pública",
+      "u": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=8738"
+    }
+  ]
+}
